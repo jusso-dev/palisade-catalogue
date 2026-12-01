@@ -51,8 +51,11 @@ def verify(folder):
         if folder.name == "two-checks-held-out" and not row.get("install_check_id"):
             raise ValueError("missing completed installation receipt")
     by_key = {key(r): r for r in labels}
+    matched = report["matched"]
+    if type(matched) is not int or not 0 <= matched <= n:
+        raise ValueError("matched count must be an integer within the observed cohort")
     sample = report["sample"]
-    if len(sample) != min(200, report["matched"]) or len(set(map(key, sample))) != len(
+    if len(sample) != min(200, matched) or len(set(map(key, sample))) != len(
         sample
     ):
         raise ValueError("invalid sampled-match count")

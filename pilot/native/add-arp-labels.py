@@ -20,13 +20,13 @@ def write(path, value):
 def add_labels(captures, evidence, folders, prepared):
     entries = {
         r["id"]: r["catalogue_id"]
-        for line in evidence.read_text().splitlines()
+        for line in evidence.read_text(encoding="utf-8").splitlines()
         if (r := json.loads(line))
     }
     refs = {}
     for folder in folders:
         for file in folder.glob("*.json"):
-            r = json.loads(file.read_text())
+            r = json.loads(file.read_text(encoding="utf-8"))
             refs[r["installer_sha256"]] = r
     by_code, by_fields = defaultdict(list), defaultdict(list)
     for r in refs.values():
@@ -69,10 +69,10 @@ def add_labels(captures, evidence, folders, prepared):
                 raw[r["device"], r["installation"]] = r
     existing = {
         (l["device"], l["application"]): l
-        for l in json.loads((prepared / "labels.json").read_text())
+        for l in json.loads((prepared / "labels.json").read_text(encoding="utf-8"))
     }
     audit = []
-    for l in json.loads((prepared / "reference-ledger.json").read_text()):
+    for l in json.loads((prepared / "reference-ledger.json").read_text(encoding="utf-8")):
         key = (l["device"], l["application"])
         r = raw[key]
         if r["source"] != "uninstall_registry":

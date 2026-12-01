@@ -137,13 +137,13 @@ if __name__ == "__main__":
         raise ValueError("software report differs from its immutable Git blob")
     catalogue = {
         r["id"]: r["catalogue_id"]
-        for line in args.evidence.read_text().splitlines()
+        for line in args.evidence.read_text(encoding="utf-8").splitlines()
         if (r := json.loads(line))
     }
     labels, ledger = inspect(
         args.report,
         args.report_url,
-        json.loads(args.labels.read_text()),
+        json.loads(args.labels.read_text(encoding="utf-8")),
         args.capture,
         catalogue,
     )

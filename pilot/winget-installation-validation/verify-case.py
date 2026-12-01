@@ -91,7 +91,11 @@ def verify(receipt):
     check_id = int(receipt["check_id"])
     head = receipt["pull_head"]
     path = receipt["manifest_path"]
-    if not re.fullmatch("[0-9a-f]{40}", head) or not path.startswith("manifests/"):
+    if (
+        not re.fullmatch("[0-9a-f]{40}", head)
+        or not path.startswith("manifests/")
+        or any(part in ("", ".", "..") for part in path.split("/"))
+    ):
         raise ValueError("invalid pinned manifest")
     check = json.loads(
         download(
@@ -136,11 +140,21 @@ def verify(receipt):
     except urllib.error.HTTPError as error:
         if error.code not in (403, 404, 429, 502, 503):
             raise
-        blob_url = (
-            "https://api.github.com/repos/microsoft/winget-pkgs/git/blobs/"
-            + receipt["manifest_blob"]
+        contents_url = (
+            "https://api.github.com/repos/microsoft/winget-pkgs/contents/"
+            + urllib.parse.quote(path)
+            + "?ref="
+            + head
         )
-        raw = base64.b64decode(json.loads(download(blob_url))["content"])
+        source = json.loads(download(contents_url))
+        if (
+            source.get("type") != "file"
+            or source.get("path") != path
+            or source.get("sha") != receipt["manifest_blob"]
+            or source.get("encoding") != "base64"
+        ):
+            raise ValueError("manifest at the checked commit and path differs")
+        raw = base64.b64decode(source["content"])
     git_blob = b"blob " + str(len(raw)).encode() + b"\0" + raw
     if hashlib.sha1(git_blob).hexdigest() != receipt["manifest_blob"]:
         raise ValueError("installer manifest blob differs")
