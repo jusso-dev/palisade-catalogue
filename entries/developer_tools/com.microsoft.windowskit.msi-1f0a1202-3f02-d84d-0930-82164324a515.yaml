@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-1f0a1202-3f02-d84d-0930-82164324a515
+name: Windows SDK ARM Headers Libs Metadata
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1F0A1202-3F02-D84D-0930-82164324A515}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20SDK%20ARM%20Headers%20Libs%20Metadata-x86_en-us.msi

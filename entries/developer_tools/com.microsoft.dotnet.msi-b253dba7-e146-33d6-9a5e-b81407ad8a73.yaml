@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-b253dba7-e146-33d6-9a5e-b81407ad8a73
+name: Microsoft.NET.Workload.Mono.Toolchain.net8.Manifest (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{B253DBA7-E146-33D6-9A5E-B81407AD8A73}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/e2d15b2ce4a5efbe953b4a8eabac3b63089c74c05b131f97920692ad6efe11ab/68b3981b549d46d635b130f56802ac14-x86.msi

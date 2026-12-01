@@ -2,6 +2,10 @@
 
 This is a separately licensed, offline catalogue of Windows application and component identities and optional exact-file deny suggestions. An identity match supplies a suggestion for an administrator. All entries in 0.2.0 are marked `unassessed: true`. Risk and business ratings require independent research.
 
+Version 0.6.0 adds 155 verified Windows SDK and Driver Kit component identities from six signed Microsoft setup manifests. The archived Server 2022 replay matches 506/707 registrations with 198/200 sample IDs agreeing. [Kit survey](windows-server-kits/README.md) · [Coverage and precision](windows-server-kits/retrospective/README.md)
+
+Version 0.5.0 adds 217 .NET components from separately signed Microsoft MSI releases for Visual Studio 2022. The Server 2022 replay matches 433/707 registrations with 198/200 sampled labels confirmed. [Release survey](dotnet-visual-studio/README.md) · [Retrospective results and disagreements](dotnet-visual-studio/retrospective/README.md)
+
 Version 0.4.0 adds 154 verified CPython component identities from 158 separately signed MSI files distributed in 15 official Windows setup bundles. On the previously published Server 2022 image, the catalogue matches 355/707 registrations and all 200 sampled identities have confirming independent labels. [Vendor evidence](cpython-windows/README.md) · [Retrospective results](cpython-windows/retrospective/README.md)
 
 Version 0.3.1 adds nine verified Microsoft .NET runtime component identities and records the signed Manufacturer fields of 522 prior MSI releases for independent registration labelling. [.NET runtime evidence](dotnet-runtime/README.md) · [Registration fields](registration-fields/README.md) · [Native replay, 200/200 sample labels confirmed](registration-fields/retrospective/README.md)

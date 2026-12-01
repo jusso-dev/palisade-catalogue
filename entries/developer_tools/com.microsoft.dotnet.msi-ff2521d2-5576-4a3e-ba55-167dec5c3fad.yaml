@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-ff2521d2-5576-4a3e-ba55-167dec5c3fad
+name: Microsoft .NET 9.0 Templates 9.0.321 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{FF2521D2-5576-4A3E-BA55-167DEC5C3FAD}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/b3b0539f5a599a4a15a0ad0f2cccef94b1e6b6018f85b620a8719ee23c9c32d6/dotnet-90templates-9.0.321-servicing.26528.10-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-a21262a9-3105-3c6b-57d6-fc7cfd2d3205
+name: Windows Driver Kit ARM64 Headers and Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A21262A9-3105-3C6B-57D6-FC7CFD2D3205}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20ARM64%20Headers%20and%20Libs-x86_en-us.msi

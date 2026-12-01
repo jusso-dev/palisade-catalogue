@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-05f3413e-12d3-51fc-d57e-9fb95f14c834
+name: Windows Team Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{05F3413E-12D3-51FC-D57E-9FB95F14C834}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20Team%20Extension%20SDK%20Contracts-x86_en-us.msi

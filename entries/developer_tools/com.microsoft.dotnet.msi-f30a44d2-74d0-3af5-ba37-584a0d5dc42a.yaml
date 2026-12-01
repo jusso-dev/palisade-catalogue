@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-f30a44d2-74d0-3af5-ba37-584a0d5dc42a
+name: Microsoft.NETCore.App.Runtime.Mono.iossimulator-arm64 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{F30A44D2-74D0-3AF5-BA37-584A0D5DC42A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/7b96c80048d24860110b89010348de658847eeef3f08115a2b0ab1a78701fd89/b725b09ba94fd2c673d02f6783a1f431-x64.msi

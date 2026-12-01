@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-edfd0fd9-54b8-7004-d3cb-e85dc34f568e
+name: Microsoft .NET Core 2.1 Templates 8.0.200 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{EDFD0FD9-54B8-7004-D3CB-E85DC34F568E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/08a4ab04-9c33-4f0a-9f52-4dbda1c0246f/e8add4bc25bab75b81f697a5e7709b987fbf7bb24ffce46fe6761ba686296b2f/dotnet-21templates-8.0.200-rtm.24069.25-win-x86.msi

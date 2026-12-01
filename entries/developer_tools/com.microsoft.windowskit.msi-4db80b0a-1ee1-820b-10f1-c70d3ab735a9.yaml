@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-4db80b0a-1ee1-820b-10f1-c70d3ab735a9
+name: Network Monitor Parsers
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{4DB80B0A-1EE1-820B-10F1-C70D3AB735A9}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Network%20Monitor%20Parsers-x86_en-us.msi

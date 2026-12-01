@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-4cba730f-f78f-3317-8c61-a6ec0641d474
+name: Microsoft.NET.Runtime.WebAssembly.Sdk (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{4CBA730F-F78F-3317-8C61-A6EC0641D474}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/00e7ec7c2469f0046f12ef5be4d15bd950391e300c17607e2eafe11f396f5411/b864f0fedb2934a3589643b00a2de2dd-x64.msi

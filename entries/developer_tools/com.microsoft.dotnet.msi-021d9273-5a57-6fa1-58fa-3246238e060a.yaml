@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-021d9273-5a57-6fa1-58fa-3246238e060a
+name: Microsoft .NET AppHost Pack - 7.0.20 (x64_x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{021D9273-5A57-6FA1-58FA-3246238E060A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/9531ed9014a92233fbe720321a2dbca7bd63984eab62c0a1293177d6557daed7/dotnet-apphost-pack-7.0.20-win-x64_x86.msi

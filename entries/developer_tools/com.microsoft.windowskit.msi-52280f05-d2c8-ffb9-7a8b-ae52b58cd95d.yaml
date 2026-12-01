@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-52280f05-d2c8-ffb9-7a8b-ae52b58cd95d
+name: WinRT Intellisense Desktop - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{52280F05-D2C8-FFB9-7A8B-AE52B58CD95D}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/WinRT%20Intellisense%20Desktop%20-%20en-us-x86_en-us.msi

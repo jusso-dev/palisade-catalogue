@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-7c335796-5887-4544-2945-35cb76cd11d8
+name: Microsoft .NET AppHost Pack - 9.0.23 (x64_arm64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{7C335796-5887-4544-2945-35CB76CD11D8}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/5b0d201829a9c033d3bd710e77bef39d8d9d334c0875b4d22b8b33b80c593445/dotnet-apphost-pack-9.0.23-win-x64_arm64.msi

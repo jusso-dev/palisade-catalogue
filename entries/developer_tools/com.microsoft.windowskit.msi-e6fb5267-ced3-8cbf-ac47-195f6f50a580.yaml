@@ -1,0 +1,15 @@
+id: com.microsoft.windowskit.msi-e6fb5267-ced3-8cbf-ac47-195f6f50a580
+name: WPTx86 (OnecoreUAP)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{E6FB5267-CED3-8CBF-AC47-195F6F50A580}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/d05f36da-93d2-4b21-9f1a-555b094f7469/KIT_BUNDLE_WINDOWSSDK_MEDIACREATION/Installers/WPTx86%20%28OnecoreUAP%29-x86_en-us.msi
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/WPTx86%20%28OnecoreUAP%29-x86_en-us.msi

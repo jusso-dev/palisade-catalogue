@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-1e4dcb72-6647-38ea-826f-44e2f18b6693
+name: Microsoft.NET.Runtime.MonoAOTCompiler.Task (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{1E4DCB72-6647-38EA-826F-44E2F18B6693}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/cb50cd5278e0400be592dcad023eaa904243bcca3ac4fefe1d908d890397b823/Microsoft.MonoAOTCompiler.Task.6.0.36-x64.msi

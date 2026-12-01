@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-3465a8c9-cad8-a01b-929d-c657dc769eef
+name: Windows Driver Kit Visual Studio Dev16 Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{3465A8C9-CAD8-A01B-929D-C657DC769EEF}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Driver%20Kit%20Visual%20Studio%20Dev16%20Content-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-20714a9d-0aef-731e-446f-39b0ec811fec
+name: Windows Driver Kit Binaries OnecoreUAP
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{20714A9D-0AEF-731E-446F-39B0EC811FEC}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20Binaries%20OnecoreUAP-x86_en-us.msi

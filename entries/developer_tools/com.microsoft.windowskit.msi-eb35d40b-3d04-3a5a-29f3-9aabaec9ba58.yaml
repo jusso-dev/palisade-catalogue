@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-eb35d40b-3d04-3a5a-29f3-9aabaec9ba58
+name: Windows SDK Desktop Libs arm
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{EB35D40B-3D04-3A5A-29F3-9AABAEC9BA58}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20SDK%20Desktop%20Libs%20arm-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cfddf108-1bce-3f49-ad92-2446307f7224
+name: Microsoft ASP.NET Core 6.0.36 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CFDDF108-1BCE-3F49-AD92-2446307F7224}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/98006181ef6bbc6851567adcb0e88ce4047af86b4c3c15809576fe8f52fd0149/aspnetcore-runtime-6.0.36-servicing.24516.4-win-x64.msi

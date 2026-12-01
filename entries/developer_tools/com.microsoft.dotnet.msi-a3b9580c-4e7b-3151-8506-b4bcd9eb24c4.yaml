@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-a3b9580c-4e7b-3151-8506-b4bcd9eb24c4
+name: Microsoft.NET.Runtime.MonoTargets.Sdk (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{A3B9580C-4E7B-3151-8506-B4BCD9EB24C4}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/701ba5469b9be30ff9dda33ce9d33e7c521840ea47b54e5a139f25de7dbe838e/Microsoft.MonoTargets.Sdk.6.0.36-x64.msi

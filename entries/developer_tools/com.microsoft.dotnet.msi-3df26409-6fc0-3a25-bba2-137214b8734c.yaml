@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-3df26409-6fc0-3a25-bba2-137214b8734c
+name: Microsoft.Maui.Controls.Xaml (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{3DF26409-6FC0-3A25-BBA2-137214B8734C}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/899808bb55db08586c47a6d1cd60b7980e95d9acb1dd1b841fc6bbd97ae67910/d595e3dd5442b0f4b9b65e4d6b64b8a6-x64.msi

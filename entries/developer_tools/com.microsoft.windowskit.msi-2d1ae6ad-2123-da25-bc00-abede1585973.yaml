@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-2d1ae6ad-2123-da25-bc00-abede1585973
+name: Imaging Tools Support
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{2D1AE6AD-2123-DA25-BC00-ABEDE1585973}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Imaging%20Tools%20Support-x86_en-us.msi

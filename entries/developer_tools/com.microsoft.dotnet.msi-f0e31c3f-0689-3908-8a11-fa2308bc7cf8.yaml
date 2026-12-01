@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-f0e31c3f-0689-3908-8a11-fa2308bc7cf8
+name: Microsoft.NETCore.App.Runtime.Mono.ios-arm64 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{F0E31C3F-0689-3908-8A11-FA2308BC7CF8}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/7f13964e3a8ede8095c36dc327576ae023788c9b698910e0f9d7898fa04df876/1b0a1a5c1e2cd3a168b5d1b5b744d1c3-x86.msi

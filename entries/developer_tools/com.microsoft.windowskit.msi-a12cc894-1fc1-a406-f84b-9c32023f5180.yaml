@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-a12cc894-1fc1-a406-f84b-9c32023f5180
+name: Windows IoT Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A12CC894-1FC1-A406-F84B-9C32023F5180}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20IoT%20Extension%20SDK-x86_en-us.msi

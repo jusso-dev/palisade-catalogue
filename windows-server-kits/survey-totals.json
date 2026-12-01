@@ -1,0 +1,16 @@
+{
+  "eligible_bytes": 173821952,
+  "eligible_references": 315,
+  "excluded_references": {
+    "MSI lacks the required Microsoft signing chain": 6,
+    "over per-MSI size limit": 8,
+    "upgrade family has competing titles or existing identity scopes": 21
+  },
+  "existing_files": 111,
+  "existing_identities": 74,
+  "individual_package_references": 323,
+  "new_files": 175,
+  "new_identities": 155,
+  "signed_distinct_files": 305,
+  "signed_measurements": 309
+}

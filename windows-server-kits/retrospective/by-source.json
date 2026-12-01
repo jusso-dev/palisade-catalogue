@@ -1,0 +1,48 @@
+{
+  "new_matches": [
+    {
+      "kit": "sdk",
+      "observed_version": "10.1.17763.132",
+      "reference": "correct",
+      "count": 45
+    },
+    {
+      "kit": "sdk",
+      "observed_version": "10.1.26100.9457",
+      "reference": "unresolved",
+      "count": 2
+    },
+    {
+      "kit": "wdk",
+      "observed_version": "10.1.26100.4202",
+      "reference": "correct",
+      "count": 26
+    }
+  ],
+  "unresolved": [
+    [
+      "WPTx64 (OnecoreUAP)",
+      "10.1.26100.9457",
+      "{C075DEA9-7BB6-E24B-A6A2-5097B8C35464}",
+      "Microsoft",
+      "com.microsoft.windowskit.msi-a2e2b335-ab27-5579-289b-af697684d70f",
+      "new"
+    ],
+    [
+      "Microsoft UniversalWindowsPlatform SDK",
+      "15.9.16",
+      "{C756420B-C91C-4410-8092-F49C24CEF594}",
+      "Microsoft",
+      "com.microsoft.visualstudio.msi-c94381db-3c75-4efa-8544-7c23a9b9af14",
+      "old"
+    ],
+    [
+      "WPT Redistributables",
+      "10.1.26100.9457",
+      "{D108F8C6-2E33-53DE-E6B5-7ECAD00CB834}",
+      "Microsoft",
+      "com.microsoft.windowskit.msi-43158adb-4ae4-a83c-5fe8-293469d8feec",
+      "new"
+    ]
+  ]
+}

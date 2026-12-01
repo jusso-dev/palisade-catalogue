@@ -1,0 +1,417 @@
+{
+  "bundles": [
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x64)",
+        "DisplayVersion": "8.0.34.36622",
+        "ProductCode": "{ad51a5f8-4382-41e1-b4fe-642823c0e79c}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "cd57fd46bed9134f61b735ebc94592fa3872c6ba2c3562326a8eb47cf139ca75",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_8.0.34_win_x64.msi",
+          "name": "Microsoft .NET Runtime - 8.0.34 (x64)",
+          "product_code": "{250BD575-2087-42A0-A81F-5BC767693F8A}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "221f80d1341f58760906b05f2e38fced453c76bf894b47a830cde2bca22cf999",
+          "upgrade_code": "{C6E8D9F3-5EE1-5E3F-8EE5-88CE4CA2FC86}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_hostfxr_8.0.34_win_x64.msi",
+          "name": "Microsoft .NET Host FX Resolver - 8.0.34 (x64)",
+          "product_code": "{D2F6C079-094E-458D-B1D0-0E2732220026}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "d144e98e921e4ea3264115462c5d12d7a39746b206d92595293749d5d049d279",
+          "upgrade_code": "{CABF2161-5A2E-6EB5-393B-81BCFEBCF8B4}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_host_8.0.34_win_x64.msi",
+          "name": "Microsoft .NET Host - 8.0.34 (x64)",
+          "product_code": "{68C3B885-1746-4EB8-B41E-01D2E6831C0E}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "4123d11339095ff94c88c3054c289801b8c961777e325788935c2a6bcb345415",
+          "upgrade_code": "{CE2F188D-5310-7B4A-C28A-D972DF275F77}",
+          "version": "64.136.61665"
+        }
+      ],
+      "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+      "rid": "win-x64",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.8"
+    },
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x86)",
+        "DisplayVersion": "8.0.34.36622",
+        "ProductCode": "{a592aea8-949e-49d6-8336-3c21d1e0670e}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "7309f41a395eacced0520801fbf0ec832bee108bba334f5a019cb3fc0efc0e7c",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_8.0.34_win_x86.msi",
+          "name": "Microsoft .NET Runtime - 8.0.34 (x86)",
+          "product_code": "{14F529A6-34A5-47AD-BE39-9FF79FB5E94F}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089",
+          "upgrade_code": "{E09F08AB-58A1-715B-0CC0-FD1A54BFBA59}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "b89f8f6bf4f50250528995fd16e228f1b24ee0017d8f87b0c756c1b85b82f58c",
+          "member": "dotnet_hostfxr_8.0.34_win_x86.msi",
+          "name": "Microsoft .NET Host FX Resolver - 8.0.34 (x86)",
+          "product_code": "{2EAB926D-F041-4B43-95CD-10D107669326}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "8e74f812ab74c3bff77a69e512012433e1722f75c425a8b140f4fdcaed5e35dc",
+          "upgrade_code": "{D94A7D04-530D-5FBC-8484-ADB639791D6B}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "b89f8f6bf4f50250528995fd16e228f1b24ee0017d8f87b0c756c1b85b82f58c",
+          "member": "dotnet_host_8.0.34_win_x86.msi",
+          "name": "Microsoft .NET Host - 8.0.34 (x86)",
+          "product_code": "{DEA3F243-1559-49A4-AF19-A454117591C4}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "e16fd5310a1a76a53803bbf6958e639eb7016b2eef9c99eca7bb89454bf3d9ac",
+          "upgrade_code": "{81559E51-5527-6216-48DD-92E5F2C5A1A4}",
+          "version": "64.136.61665"
+        }
+      ],
+      "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+      "rid": "win-x86",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.8"
+    },
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 8.0.34 (arm64)",
+        "DisplayVersion": "8.0.34.36622",
+        "ProductCode": "{ba9303e2-c580-4cd6-8697-653a5a8e58f8}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "5569a82cba262fa2b51b300c6e512d73b03958e5711758d063ef96a743ee707b",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_8.0.34_win_arm64.msi",
+          "name": "Microsoft .NET Runtime - 8.0.34 (arm64)",
+          "product_code": "{68E18159-EBE3-4355-866B-E375DF583D4E}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "7108eab6e4c8d114fb627b64460f8eccadf368e5ba24acca0663ee289a69dd7b",
+          "upgrade_code": "{EA0242C7-5C53-6514-DF4F-49D709F60A58}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_hostfxr_8.0.34_win_arm64.msi",
+          "name": "Microsoft .NET Host FX Resolver - 8.0.34 (arm64)",
+          "product_code": "{5EA41BCD-C3BC-4296-A9A4-0CD175CE5ED1}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "3be92d481edcb07abc99257a4f2817bbad2fdbd1c2660e8e4af3a425573aea1e",
+          "upgrade_code": "{A524D166-5857-77B5-F7F1-020036C6BDF5}",
+          "version": "64.136.61665"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_host_8.0.34_win_arm64.msi",
+          "name": "Microsoft .NET Host - 8.0.34 (arm64)",
+          "product_code": "{13F97AE0-2261-47B1-9172-1B5559258E25}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "e45f1843e3e12ebd890f3436cdfd9e6b93cc63975067f0a266ca94cb0afd9831",
+          "upgrade_code": "{6D452F4D-57BC-4CBF-BBB6-307892103991}",
+          "version": "64.136.61665"
+        }
+      ],
+      "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+      "rid": "win-arm64",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.8"
+    },
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x64)",
+        "DisplayVersion": "9.0.23.36622",
+        "ProductCode": "{e78317c7-7063-4845-9b5f-7220851b2610}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "4b808b4c5e35ad8d2d3f5462fb6015a865c8123a265c642c25be3500d8cc79d9",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_9.0.23_win_x64.msi",
+          "name": "Microsoft .NET Runtime - 9.0.23 (x64)",
+          "product_code": "{9FA4387B-5C6D-4E93-9183-8182ED8A7B67}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447",
+          "upgrade_code": "{CD8B8569-5AF2-78E7-D50E-6ACBC6D9659C}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_hostfxr_9.0.23_win_x64.msi",
+          "name": "Microsoft .NET Host FX Resolver - 9.0.23 (x64)",
+          "product_code": "{1ED16CB7-7C22-48FF-B185-82827A0F9F13}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "ae9d06f2790dd1a3d61babea9e3de63797ce136ae4c805fdfb3d82287c07e835",
+          "upgrade_code": "{76306AA6-5890-71B9-55D7-B3872CF33689}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_host_9.0.23_win_x64.msi",
+          "name": "Microsoft .NET Host - 9.0.23 (x64)",
+          "product_code": "{BF93A517-6E70-40A2-AD44-85EBDAA030CB}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "89bb52d9e2049552d312908a13abc31c523fd3398364a01b3c3d714acf048b36",
+          "upgrade_code": "{1C05917F-5A6A-74F1-A9E1-2D8055DB9581}",
+          "version": "72.92.61664"
+        }
+      ],
+      "leaf_sha256": "b89f8f6bf4f50250528995fd16e228f1b24ee0017d8f87b0c756c1b85b82f58c",
+      "rid": "win-x64",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.9"
+    },
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x86)",
+        "DisplayVersion": "9.0.23.36622",
+        "ProductCode": "{dab5afdd-f340-4e5f-b97a-d96e725bc480}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "5eddbb8ede5f3839048304d1c927ee9f5c89a92377ac236b7bf0ec28554ab2f4",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_9.0.23_win_x86.msi",
+          "name": "Microsoft .NET Runtime - 9.0.23 (x86)",
+          "product_code": "{26486247-1655-421E-8657-945FEB224108}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450",
+          "upgrade_code": "{3A19F78E-5997-4567-D493-5A848029F01D}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_hostfxr_9.0.23_win_x86.msi",
+          "name": "Microsoft .NET Host FX Resolver - 9.0.23 (x86)",
+          "product_code": "{6571410D-2406-4971-BD93-FA445361BCD8}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "e06023b56c792a9f2f762ce5bb3d0d7c1d30b8b634206b1b58212862e7f9543a",
+          "upgrade_code": "{C79545F6-5157-75A1-EA4C-A6940EDA5F6D}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "b89f8f6bf4f50250528995fd16e228f1b24ee0017d8f87b0c756c1b85b82f58c",
+          "member": "dotnet_host_9.0.23_win_x86.msi",
+          "name": "Microsoft .NET Host - 9.0.23 (x86)",
+          "product_code": "{7467A532-3F20-46AC-9FA7-8C424D750A8B}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "d3f60e370170b85cb1b29f874960568c93c096a9179d579941467ca3699f900d",
+          "upgrade_code": "{DD1938F8-5255-54DE-AD9C-33A19E2B2536}",
+          "version": "72.92.61664"
+        }
+      ],
+      "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+      "rid": "win-x86",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.9"
+    },
+    {
+      "bundle_arp": {
+        "DisplayName": "Microsoft .NET Runtime - 9.0.23 (arm64)",
+        "DisplayVersion": "9.0.23.36622",
+        "ProductCode": "{871860da-c775-454b-a489-9426a3e81f94}",
+        "Publisher": "Microsoft Corporation"
+      },
+      "bundle_sha256": "2086b4b3d655cf79c892bf0f781a336b45ca952bb4a578b07ab655998f64ef70",
+      "components": [
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_runtime_9.0.23_win_arm64.msi",
+          "name": "Microsoft .NET Runtime - 9.0.23 (arm64)",
+          "product_code": "{F0B8B67A-5CC6-4A33-8F44-A18DE64D6875}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "bef6e32616af3b62a462a871680f83d9c5f330002c814306ac0388e95f03917f",
+          "upgrade_code": "{A7924616-5A25-54A3-1E32-B04B31A9E763}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_hostfxr_9.0.23_win_arm64.msi",
+          "name": "Microsoft .NET Host FX Resolver - 9.0.23 (arm64)",
+          "product_code": "{54AAF16B-3EEC-420D-96A3-0044FCC13476}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "157248303f287c44ad70fbc31990c349c25f693f3793f8ff49536696e1fa2af5",
+          "upgrade_code": "{08441E23-5DF4-4B56-77FE-F9ED32260E0E}",
+          "version": "72.92.61664"
+        },
+        {
+          "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+          "member": "dotnet_host_9.0.23_win_arm64.msi",
+          "name": "Microsoft .NET Host - 9.0.23 (arm64)",
+          "product_code": "{EDFB1D25-134F-4314-817F-41257B477004}",
+          "publisher": "Microsoft Corporation",
+          "sha256": "e66dc222c84e2f34a4ddebd79fdcaa7b2f496a9d161feb4eeca2e3c2b015799f",
+          "upgrade_code": "{0C98787F-5617-6585-9651-E68418C8CE4D}",
+          "version": "72.92.61664"
+        }
+      ],
+      "leaf_sha256": "35e68cd82f647085ef7da13ce37929fa2d298fae6cb1d41c66a00709d00c8eae",
+      "rid": "win-arm64",
+      "root_sha256": "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61",
+      "winget": "Microsoft.DotNet.Runtime.9"
+    }
+  ],
+  "registration_disagreements": {
+    "development/arm64": [
+      {
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "bundle_arp": {
+          "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x86)",
+          "DisplayVersion": "8.0.34.36622",
+          "ProductCode": "{a592aea8-949e-49d6-8336-3c21d1e0670e}",
+          "Publisher": "Microsoft Corporation"
+        },
+        "observed_display_version": "64.136.61665",
+        "observed_product_code": "{14F529A6-34A5-47AD-BE39-9FF79FB5E94F}",
+        "observed_title": "Microsoft .NET Runtime - 8.0.34 (x86)",
+        "original_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha-46607389974-1-arm64",
+          "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+          "source": "Native ARP name and declared publisher, installed version independently recorded in https://github.com/actions/runner-images/blob/4b32fc18432d37096d974a1aa41f8c75846c0532/images/windows/Windows11-VS2026-Arm64-Readme.md#L389"
+        },
+        "scope": "embedded MSI registration",
+        "signed_registration_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha-46607389974-1-arm64",
+          "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+          "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+        },
+        "source_bundle_sha256": "7309f41a395eacced0520801fbf0ec832bee108bba334f5a019cb3fc0efc0e7c",
+        "source_msi_sha256": "79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089"
+      }
+    ],
+    "development/x64": [
+      {
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "bundle_arp": {
+          "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x86)",
+          "DisplayVersion": "8.0.34.36622",
+          "ProductCode": "{a592aea8-949e-49d6-8336-3c21d1e0670e}",
+          "Publisher": "Microsoft Corporation"
+        },
+        "observed_display_version": "64.136.61665",
+        "observed_product_code": "{14F529A6-34A5-47AD-BE39-9FF79FB5E94F}",
+        "observed_title": "Microsoft .NET Runtime - 8.0.34 (x86)",
+        "original_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha-46607389974-1-x64",
+          "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+          "source": "Native ARP name and declared publisher, installed version independently recorded in https://github.com/actions/runner-images/blob/364102af37642ee1cce42a8886cc375fadaeb5d4/images/windows/Windows2025-VS2026-Readme.md#L452"
+        },
+        "scope": "embedded MSI registration",
+        "signed_registration_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha-46607389974-1-x64",
+          "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+          "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+        },
+        "source_bundle_sha256": "7309f41a395eacced0520801fbf0ec832bee108bba334f5a019cb3fc0efc0e7c",
+        "source_msi_sha256": "79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089"
+      }
+    ],
+    "held-out-windows-2022": [
+      {
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "bundle_arp": {
+          "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x86)",
+          "DisplayVersion": "8.0.34.36622",
+          "ProductCode": "{a592aea8-949e-49d6-8336-3c21d1e0670e}",
+          "Publisher": "Microsoft Corporation"
+        },
+        "observed_display_version": "64.136.61665",
+        "observed_product_code": "{14F529A6-34A5-47AD-BE39-9FF79FB5E94F}",
+        "observed_title": "Microsoft .NET Runtime - 8.0.34 (x86)",
+        "original_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+          "source": "Native ARP name and declared publisher, installed version independently recorded in https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489"
+        },
+        "scope": "embedded MSI registration",
+        "signed_registration_reference": {
+          "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+          "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+        },
+        "source_bundle_sha256": "7309f41a395eacced0520801fbf0ec832bee108bba334f5a019cb3fc0efc0e7c",
+        "source_msi_sha256": "79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089"
+      },
+      {
+        "application": "arp:a56e50cc98cbb288c4bc76a1e60b2e97dbc951d61f771fd8e7c67452fd912d59",
+        "bundle_arp": {
+          "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x64)",
+          "DisplayVersion": "9.0.23.36622",
+          "ProductCode": "{e78317c7-7063-4845-9b5f-7220851b2610}",
+          "Publisher": "Microsoft Corporation"
+        },
+        "observed_display_version": "72.92.61664",
+        "observed_product_code": "{9FA4387B-5C6D-4E93-9183-8182ED8A7B67}",
+        "observed_title": "Microsoft .NET Runtime - 9.0.23 (x64)",
+        "original_reference": {
+          "application": "arp:a56e50cc98cbb288c4bc76a1e60b2e97dbc951d61f771fd8e7c67452fd912d59",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+          "source": "Native ARP name and declared publisher, installed version independently recorded in https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489"
+        },
+        "scope": "embedded MSI registration",
+        "signed_registration_reference": {
+          "application": "arp:a56e50cc98cbb288c4bc76a1e60b2e97dbc951d61f771fd8e7c67452fd912d59",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "com.microsoft.dotnet.msi-cd8b8569-5af2-78e7-d50e-6acbc6d9659c",
+          "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447/dotnet-runtime-9.0.23-win-x64.msi"
+        },
+        "source_bundle_sha256": "4b808b4c5e35ad8d2d3f5462fb6015a865c8123a265c642c25be3500d8cc79d9",
+        "source_msi_sha256": "bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447"
+      },
+      {
+        "application": "arp:b38ad8652b6766395a01a21d6c96b334da980088ab27cfbc7b40a7caf2f5409b",
+        "bundle_arp": {
+          "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x86)",
+          "DisplayVersion": "9.0.23.36622",
+          "ProductCode": "{dab5afdd-f340-4e5f-b97a-d96e725bc480}",
+          "Publisher": "Microsoft Corporation"
+        },
+        "observed_display_version": "72.92.61664",
+        "observed_product_code": "{26486247-1655-421E-8657-945FEB224108}",
+        "observed_title": "Microsoft .NET Runtime - 9.0.23 (x86)",
+        "original_reference": {
+          "application": "arp:b38ad8652b6766395a01a21d6c96b334da980088ab27cfbc7b40a7caf2f5409b",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+          "source": "Native ARP name and declared publisher, installed version independently recorded in https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489"
+        },
+        "scope": "embedded MSI registration",
+        "signed_registration_reference": {
+          "application": "arp:b38ad8652b6766395a01a21d6c96b334da980088ab27cfbc7b40a7caf2f5409b",
+          "device": "gha/win22/20261123.376.1/x64",
+          "entry": "com.microsoft.dotnet.msi-3a19f78e-5997-4567-d493-5a848029f01d",
+          "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450/dotnet-runtime-9.0.23-win-x86.msi"
+        },
+        "source_bundle_sha256": "5eddbb8ede5f3839048304d1c927ee9f5c89a92377ac236b7bf0ec28554ab2f4",
+        "source_msi_sha256": "c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450"
+      }
+    ]
+  }
+}

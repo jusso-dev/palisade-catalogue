@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-289fd827-2e88-3123-a34f-862bd012fda5
+name: Microsoft.Maui.Graphics.Win2D.WinUI.Desktop (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{289FD827-2E88-3123-A34F-862BD012FDA5}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/72f46412d237636efa2b688dfb5cac95b012de118a992c983a5245d9ca072a3a/50850006d66223fe349cac67913501a4-x86.msi

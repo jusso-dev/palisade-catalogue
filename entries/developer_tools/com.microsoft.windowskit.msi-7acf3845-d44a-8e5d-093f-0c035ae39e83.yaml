@@ -1,0 +1,15 @@
+id: com.microsoft.windowskit.msi-7acf3845-d44a-8e5d-093f-0c035ae39e83
+name: Windows Driver Framework ARM Headers and Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{7ACF3845-D44A-8E5D-093F-0C035AE39E83}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20Driver%20Framework%20ARM%20Headers%20and%20Libs-x86_en-us.msi
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Driver%20Framework%20ARM%20Headers%20and%20Libs-x86_en-us.msi

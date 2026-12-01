@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-5f05c889-9b3e-35c3-bfdd-079ca08c587b
+name: Microsoft.Maui.Core (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{5F05C889-9B3E-35C3-BFDD-079CA08C587B}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/3e1902f5eb8a67c58e903f32692a5e46f9f8db1015fe77681a17f53fd8e7d01d/56d8a38f1459143f7bc799fc5bba0577-x86.msi

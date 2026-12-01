@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-d895c6c5-5a3e-a48b-78ff-a027ba5bd7d5
+name: OneCoreUap_DrvCat_WDK_Kit_Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{D895C6C5-5A3E-A48B-78FF-A027BA5BD7D5}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/OneCoreUap_DrvCat_WDK_Kit_Content-x86_en-us.msi

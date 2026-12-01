@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-f355901d-aabc-a21d-545d-c9e9963e0831
+name: Windows SDK Modern Versioned Developer Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{F355901D-AABC-A21D-545D-C9E9963E0831}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20Modern%20Versioned%20Developer%20Tools-x86_en-us.msi

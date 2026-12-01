@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-1e0fee1b-1948-aa10-5b8c-e4eaf357ab14
+name: Windows Driver Kit ARM64 Headers and Libs OnecoreUAP
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1E0FEE1B-1948-AA10-5B8C-E4EAF357AB14}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20ARM64%20Headers%20and%20Libs%20OnecoreUAP-x86_en-us.msi

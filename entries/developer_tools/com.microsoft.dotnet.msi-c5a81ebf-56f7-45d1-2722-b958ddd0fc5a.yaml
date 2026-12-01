@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-c5a81ebf-56f7-45d1-2722-b958ddd0fc5a
+name: Microsoft .NET AppHost Pack - 6.0.36 (x86_x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{C5A81EBF-56F7-45D1-2722-B958DDD0FC5A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/4d15a93c6dac82c9812b18c92f91cd0d9de0c1adb10ecb14082433f45206160a/dotnet-apphost-pack-6.0.36-win-x86_x64.msi

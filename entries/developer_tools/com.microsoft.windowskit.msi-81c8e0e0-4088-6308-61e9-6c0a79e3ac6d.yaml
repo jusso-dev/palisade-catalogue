@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-81c8e0e0-4088-6308-61e9-6c0a79e3ac6d
+name: Application Verifier x86 External Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{81C8E0E0-4088-6308-61E9-6C0A79E3AC6D}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Application%20Verifier%20x86%20External%20Package-x86_en-us.msi

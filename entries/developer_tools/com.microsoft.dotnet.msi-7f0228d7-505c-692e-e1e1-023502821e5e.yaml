@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-7f0228d7-505c-692e-e1e1-023502821e5e
+name: Microsoft .NET Runtime - 6.0.36 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{7F0228D7-505C-692E-E1E1-023502821E5E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/b1fdb52ff94b7c108fd8f7a6c50d2b0b9d50dda690b94d1c618c7faa27967363/dotnet-runtime-6.0.36-win-x86.msi

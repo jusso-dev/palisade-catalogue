@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-9e3b3fd8-17f0-3361-b4a8-139028b266b9
+name: Aspire.Hosting.Sdk (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{9E3B3FD8-17F0-3361-B4A8-139028B266B9}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/4d6f92b0-80e9-4424-b82b-224e4880060e/befdbcd8e8c6d413e9ef96ec0c4a46b9c4db4e172a3ed6aa563ccd10331b9791/2e7e8ffe103ccec3b653b12f2f476393-x64.msi

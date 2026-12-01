@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-7777cd1e-c4f8-7509-c9ee-93b631d67cd3
+name: Windows Driver Kit Binaries
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{7777CD1E-C4F8-7509-C9EE-93B631D67CD3}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20Driver%20Kit%20Binaries-x86_en-us.msi

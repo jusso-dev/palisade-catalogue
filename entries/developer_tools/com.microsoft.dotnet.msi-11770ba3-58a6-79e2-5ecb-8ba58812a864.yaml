@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-11770ba3-58a6-79e2-5ecb-8ba58812a864
+name: Microsoft Windows Desktop Runtime - 8.0.34 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{11770BA3-58A6-79E2-5ECB-8BA58812A864}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/5e02d1eea15060348c36b072597662234880bd2e436e7f030498b7f9194c6609/windowsdesktop-runtime-8.0.34-win-x64.msi

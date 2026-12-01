@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-13164399-5938-39f9-936f-49a04ee2ce90
+name: Microsoft ASP.NET Core 6.0.36 Targeting Pack (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{13164399-5938-39F9-936F-49A04EE2CE90}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/0022593fc16a553d4d8002ac05a43a32927c5d261671fa356aacb3a5a0248bd4/aspnetcore-targeting-pack-6.0.36-servicing.24516.4-win-x86.msi

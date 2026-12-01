@@ -1,0 +1,49 @@
+{
+  "collector_sha256": "5732769c79dc6e055e32392974317ab09473526975a5305ae8c5d667abf8f4dc",
+  "device": "gha/win22/20261123.376.1/x64",
+  "dispatch_utc": "2026-12-01T21:59:17Z",
+  "evaluation_performed": false,
+  "github_artifact_receipts": [
+    {
+      "digest": "sha256:b1944388e335d3eb0d4a2ded718e01c16532ebdd5f48f2b9364ffb8edb4efd26",
+      "id": 15547223936,
+      "name": "held-out-windows-inventory",
+      "size_in_bytes": 228871
+    },
+    {
+      "digest": "sha256:c5c5213722cf76ca10e5488673655672477d1910bffdad6e92318db0e17573ae",
+      "id": 15544643191,
+      "name": "pinned-inspector",
+      "size_in_bytes": 1959102
+    }
+  ],
+  "inspector_sha256": "11f38b858909c0f858332a038c6da775276c41997ed974e82e0a38acd3b6ccd4",
+  "inventory_rows_opened": false,
+  "jobs": [
+    {
+      "completed_at": "2026-12-01T22:05:29Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jusso-dev/palisade-catalogue/actions/runs/46754877663/job/143027627927",
+      "id": 143027627927,
+      "name": "build-inspector"
+    },
+    {
+      "completed_at": "2026-12-01T22:30:12Z",
+      "conclusion": "success",
+      "html_url": "https://github.com/jusso-dev/palisade-catalogue/actions/runs/46754877663/job/143031594039",
+      "id": 143031594039,
+      "name": "observe-stock-image"
+    }
+  ],
+  "labels_generated": false,
+  "outcome": "ineligible_duplicate_image",
+  "previous_device": "gha/win22/20261123.376.1/x64",
+  "previous_provenance": "../held-out-windows-2022/provenance.json",
+  "protocol_commit": "4470ba7d31dbbb2a183e9538539ff8bfa56cc5c4",
+  "provenance_member_sha256": "f2a2b52425a0dd777431a87601c5632aac0d414f25539734bec3bb085beab6f7",
+  "reason": "ineligible image: a newer independent Windows Server 2022 image release is required",
+  "run_attempt": 1,
+  "run_id": 46754877663,
+  "workflow_conclusion": "success",
+  "workflow_url": "https://github.com/jusso-dev/palisade-catalogue/actions/runs/46754877663"
+}

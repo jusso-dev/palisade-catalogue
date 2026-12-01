@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-4a3442e5-e045-801c-c0b4-46f224d7509f
+name: Minimal WLPC Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{4A3442E5-E045-801C-C0B4-46F224D7509F}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Minimal%20WLPC%20Content-x86_en-us.msi

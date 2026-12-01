@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-95c7f989-f104-3145-afc8-8480576e68e5
+name: Microsoft.NETCore.App.Runtime.Mono.browser-wasm (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{95C7F989-F104-3145-AFC8-8480576E68E5}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/88161e33-0b31-4b97-bb4c-c4c5068ea41b/3023611a347755364499f58c34cc5166e0efe1c297df7d1359c0c9992f9ead5d/Microsoft.Mono.browser-wasm.7.0.20-x64.msi

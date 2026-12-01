@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-1c05917f-5a6a-74f1-a9e1-2d8055db9581
+name: Microsoft .NET Host - 9.0.23 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{1C05917F-5A6A-74F1-A9E1-2D8055DB9581}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/89bb52d9e2049552d312908a13abc31c523fd3398364a01b3c3d714acf048b36/dotnet-host-9.0.23-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-644ad3bc-5eab-79f5-3ab8-194a50c652d5
+name: Microsoft .NET Runtime - 7.0.20 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{644AD3BC-5EAB-79F5-3AB8-194A50C652D5}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/de4e331d7013bdc18dc9e348965ef6d10994cbd6c28a1ef41e148d5b573f1da4/dotnet-runtime-7.0.20-win-x86.msi

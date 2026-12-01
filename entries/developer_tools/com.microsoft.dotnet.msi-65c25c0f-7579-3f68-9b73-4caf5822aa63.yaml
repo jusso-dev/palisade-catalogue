@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-65c25c0f-7579-3f68-9b73-4caf5822aa63
+name: Microsoft.NETCore.App.Runtime.Mono.maccatalyst-x64 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{65C25C0F-7579-3F68-9B73-4CAF5822AA63}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/8286bdec4b9a48684dab7ced5b4f425a9f0b0704bd5c6fa3ac1232c8f78efbc8/d42aa023de4f698baaf9aacdb451bb69-x86.msi

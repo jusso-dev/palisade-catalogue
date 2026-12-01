@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-b2afff7d-f1f1-1068-930b-8790c2ef30c3
+name: Windows OEM Preproduction Desktop Policies)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{B2AFFF7D-F1F1-1068-930B-8790C2EF30C3}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20OEM%20Preproduction%20Desktop%20Policies%29-x86_en-us.msi

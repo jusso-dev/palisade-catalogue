@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-76306aa6-5890-71b9-55d7-b3872cf33689
+name: Microsoft .NET Host FX Resolver - 9.0.23 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{76306AA6-5890-71B9-55D7-B3872CF33689}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/ae9d06f2790dd1a3d61babea9e3de63797ce136ae4c805fdfb3d82287c07e835/dotnet-hostfxr-9.0.23-win-x64.msi

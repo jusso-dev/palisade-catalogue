@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-3e10d015-59bb-3822-95f5-821987c4aeac
+name: WinRT Intellisense Mobile - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{3E10D015-59BB-3822-95F5-821987C4AEAC}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/WinRT%20Intellisense%20Mobile%20-%20en-us-x86_en-us.msi

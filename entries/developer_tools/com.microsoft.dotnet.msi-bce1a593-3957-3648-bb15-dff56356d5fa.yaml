@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-bce1a593-3957-3648-bb15-dff56356d5fa
+name: Microsoft.NET.Sdk.Aspire.Manifest-8.0.100 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{BCE1A593-3957-3648-BB15-DFF56356D5FA}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/4d6f92b0-80e9-4424-b82b-224e4880060e/9a6379081a579c0b9bb7c9e290189f51c712d0100e1581e5dafb9b817b3ffb3f/7bdd89fa015679c6d39dbc54ab7f51c7-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-485a98fa-6deb-38e8-b0a3-7b9dfa401b9a
+name: Microsoft.Maui.Controls.Core (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{485A98FA-6DEB-38E8-B0A3-7B9DFA401B9A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/68d1d910c587bbe8fe872f2fde4ef061d90063cf0c6ae90b5dd5473ab390a5d4/2f3d8678b594628c4a961cbcde21da11-x64.msi

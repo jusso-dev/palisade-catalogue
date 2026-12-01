@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-9f89f4ec-55d7-765d-4aa0-c7bd4d18a4f0
+name: Microsoft Windows Desktop Targeting Pack - 8.0.34 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{9F89F4EC-55D7-765D-4AA0-C7BD4D18A4F0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/b2790ad55776fb834bb6eee45116d74c58846c98938ad2f4a13a35ade2e72c96/windowsdesktop-targeting-pack-8.0.34-win-x86.msi

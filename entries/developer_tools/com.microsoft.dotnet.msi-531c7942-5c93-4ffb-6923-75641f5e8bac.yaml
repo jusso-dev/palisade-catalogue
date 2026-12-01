@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-531c7942-5c93-4ffb-6923-75641f5e8bac
+name: Microsoft Windows Desktop Targeting Pack - 9.0.23 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{531C7942-5C93-4FFB-6923-75641F5E8BAC}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/dc1f4f5abcf299af53a170858a321ecec3bd80a4007c24afc480bc29897533ab/windowsdesktop-targeting-pack-9.0.23-win-x86.msi

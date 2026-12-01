@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cdf79beb-56cb-7f74-a46b-aa71da4a7d7f
+name: Microsoft .NET Targeting Pack - 6.0.36 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CDF79BEB-56CB-7F74-A46B-AA71DA4A7D7F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/8fa24e13d95778df39b7b5c646310f58c9806de69b37c7b991b04832234dacc7/dotnet-targeting-pack-6.0.36-win-x64.msi

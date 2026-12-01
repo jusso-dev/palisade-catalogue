@@ -1,0 +1,15 @@
+id: com.microsoft.windowskit.msi-fe777d5e-2a96-fb49-4323-fe16eb074e14
+name: OA3Tool
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FE777D5E-2A96-FB49-4323-FE16EB074E14}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/OA3Tool-x86_en-us.msi
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/OA3Tool-x86_en-us.msi

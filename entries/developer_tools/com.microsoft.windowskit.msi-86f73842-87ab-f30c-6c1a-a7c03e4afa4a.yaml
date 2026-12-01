@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-86f73842-87ab-f30c-6c1a-a7c03e4afa4a
+name: OneCoreUap_WDTF_Headers_and_Libs_Kit_Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{86F73842-87AB-F30C-6C1A-A7C03E4AFA4A}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/OneCoreUap_WDTF_Headers_and_Libs_Kit_Content-x86_en-us.msi

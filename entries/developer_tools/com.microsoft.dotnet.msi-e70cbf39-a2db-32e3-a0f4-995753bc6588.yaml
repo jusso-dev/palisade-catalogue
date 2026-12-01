@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-e70cbf39-a2db-32e3-a0f4-995753bc6588
+name: Microsoft.Maui.Controls (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{E70CBF39-A2DB-32E3-A0F4-995753BC6588}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/1e939f270aaed3d2e517662cf2f6b86f7a024fc052d6f3b647c6c6ffdac683f5/658f01be9a744e695af86d3ca417ae78-x64.msi

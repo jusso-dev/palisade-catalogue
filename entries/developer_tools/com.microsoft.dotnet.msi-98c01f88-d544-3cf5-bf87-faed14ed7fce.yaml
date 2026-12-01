@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-98c01f88-d544-3cf5-bf87-faed14ed7fce
+name: Microsoft.NETCore.App.Runtime.Mono.tvos-arm64 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{98C01F88-D544-3CF5-BF87-FAED14ED7FCE}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/1d00062123c747b51d7eb8bfc9c92ef53726b2477e26853b3fa45540bd991e51/bb7c85cb026a8ed6f119c5efb388b88c-x64.msi

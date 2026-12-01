@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-7fdfa15a-548b-4f66-2ebc-ec87c813ed8a
+name: Microsoft Windows Desktop Runtime - 6.0.36 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{7FDFA15A-548B-4F66-2EBC-EC87C813ED8A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/f40827ff39f4da04777d3720f4bb69e31a3999db2b0a6e80ca453f8e173424c2/windowsdesktop-runtime-6.0.36-win-x86.msi

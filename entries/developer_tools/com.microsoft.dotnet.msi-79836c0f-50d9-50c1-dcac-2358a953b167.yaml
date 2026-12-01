@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-79836c0f-50d9-50c1-dcac-2358a953b167
+name: Microsoft Windows Desktop Targeting Pack - 6.0.36 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{79836C0F-50D9-50C1-DCAC-2358A953B167}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/01e2c4bd04e5c34b2a554c1fc6305a1b281861e095347990319692dd6aab2371/windowsdesktop-targeting-pack-6.0.36-win-x86.msi

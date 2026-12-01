@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-a16a746c-9c71-aad7-27fa-0d358ec246ee
+name: Windows SDK ARM Desktop Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A16A746C-9C71-AAD7-27FA-0D358EC246EE}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20SDK%20ARM%20Desktop%20Tools-x86_en-us.msi

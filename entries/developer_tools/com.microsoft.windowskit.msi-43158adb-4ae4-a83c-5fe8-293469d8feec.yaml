@@ -1,0 +1,16 @@
+id: com.microsoft.windowskit.msi-43158adb-4ae4-a83c-5fe8-293469d8feec
+name: WPT Redistributables
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{43158ADB-4AE4-A83C-5FE8-293469D8FEEC}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/WPT%20Redistributables-x86_en-us.msi
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/WPT%20Redistributables-x86_en-us.msi
+- https://download.microsoft.com/download/d05f36da-93d2-4b21-9f1a-555b094f7469/KIT_BUNDLE_WINDOWSSDK_MEDIACREATION/Installers/WPT%20Redistributables-x86_en-us.msi

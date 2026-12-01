@@ -20,7 +20,6 @@ def normalized(value):
 def run(observations, inventory, existing):
     entries = [json.loads(line) for line in (HERE / "installers.jsonl").read_text().splitlines()]
     by_product = defaultdict(list)
-    by_bytes = {entry["sha256"]: entry for entry in entries}
     for row in entries:
         key = (row["product_code"], row["version"], normalized(row["installer_product"]), normalized(row["manufacturer"]))
         by_product[key].append(row)
@@ -40,6 +39,13 @@ def run(observations, inventory, existing):
         labels.setdefault(key, {"device": key[0], "application": key[1], "entry": source["catalogue_id"],
                                 "source": f"Exact ARP ProductCode, version, title and Manufacturer from "
                                           f"separately signed PSF setup {source['url']} and MSI {source['sha256']}"})
+    witnessed = corroborate(inventory, entries)
+    return [labels[key] for key in sorted(labels)], witnessed
+
+
+def corroborate(inventory, releases):
+    """Fill an absent MSI signature bit only for observed bytes matching every signed identity field."""
+    by_bytes = {entry["sha256"]: entry for entry in releases}
     witnessed = 0
     for observation in inventory:
         for file in observation["files"]:
@@ -63,7 +69,7 @@ def run(observations, inventory, existing):
                 raise ValueError("byte-identical MSI disagrees with captured identity fields")
             msi["signature_valid"] = True
             witnessed += 1
-    return [labels[key] for key in sorted(labels)], witnessed
+    return witnessed
 
 
 if __name__ == "__main__":

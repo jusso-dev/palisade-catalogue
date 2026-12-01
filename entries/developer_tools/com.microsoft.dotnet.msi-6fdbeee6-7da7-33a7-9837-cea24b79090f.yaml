@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-6fdbeee6-7da7-33a7-9837-cea24b79090f
+name: Microsoft.NETCore.App.Runtime.Mono.tvossimulator-x64 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{6FDBEEE6-7DA7-33A7-9837-CEA24B79090F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/aa5ae393be793cfbfde37a14968a529991e418929b1ae8b6b0b83a8f3a94f461/65912b72572f470551fb0f0742c3db7a-x86.msi

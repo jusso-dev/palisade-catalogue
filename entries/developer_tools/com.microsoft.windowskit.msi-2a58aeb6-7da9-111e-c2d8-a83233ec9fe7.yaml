@@ -1,0 +1,16 @@
+id: com.microsoft.windowskit.msi-2a58aeb6-7da9-111e-c2d8-a83233ec9fe7
+name: Windows Driver Kit Downlevel Dev14 Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{2A58AEB6-7DA9-111E-C2D8-A83233EC9FE7}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20Downlevel%20Dev14%20Content-x86_en-us.msi
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Driver%20Kit%20Downlevel%20Dev14%20Content-x86_en-us.msi
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20Driver%20Kit%20Downlevel%20Dev14%20Content-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cd8b8569-5af2-78e7-d50e-6acbc6d9659c
+name: Microsoft .NET Runtime - 9.0.23 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CD8B8569-5AF2-78E7-D50E-6ACBC6D9659C}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447/dotnet-runtime-9.0.23-win-x64.msi

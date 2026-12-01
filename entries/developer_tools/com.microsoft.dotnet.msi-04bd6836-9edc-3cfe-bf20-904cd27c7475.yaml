@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-04bd6836-9edc-3cfe-bf20-904cd27c7475
+name: Microsoft.Maui.Controls.Compatibility (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{04BD6836-9EDC-3CFE-BF20-904CD27C7475}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/5625d77865e4b2f523ee7d883f77b4211508e31b020134f04851ea9966f09117/8879ffe515b729428bb106426f9c2a6a-x64.msi

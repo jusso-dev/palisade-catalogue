@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-18efd362-362c-3dae-a67c-e58bc15ab086
+name: Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.android-x64 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{18EFD362-362C-3DAE-A67C-E58BC15AB086}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/9b8723430815c8cbc2d05bdf9fbe461fb74b93de95fbd344fa6cc30546c4ae8e/18b7b2c6302f6fbde00aeb4baf72f016-x64.msi

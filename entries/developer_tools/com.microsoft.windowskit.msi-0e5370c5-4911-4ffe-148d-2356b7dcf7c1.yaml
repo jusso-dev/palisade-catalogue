@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-0e5370c5-4911-4ffe-148d-2356b7dcf7c1
+name: Windows Mobile Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{0E5370C5-4911-4FFE-148D-2356B7DCF7C1}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20Mobile%20Extension%20SDK%20Contracts-x86_en-us.msi

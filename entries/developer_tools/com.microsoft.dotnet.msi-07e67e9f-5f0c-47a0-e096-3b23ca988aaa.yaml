@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-07e67e9f-5f0c-47a0-e096-3b23ca988aaa
+name: Microsoft .NET Core 3.1 Templates 8.0.200 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{07E67E9F-5F0C-47A0-E096-3B23CA988AAA}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/08a4ab04-9c33-4f0a-9f52-4dbda1c0246f/3fd595ce21183868493293c76711afe6ec114a1296fdbe246485e22c48e49a64/dotnet-31templates-8.0.200-rtm.24069.25-win-x64.msi

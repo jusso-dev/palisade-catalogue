@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cd83561c-33e7-3d6a-b65e-f9ac53b84af0
+name: Microsoft.Maui.Graphics (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CD83561C-33E7-3D6A-B65E-F9AC53B84AF0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/2db0d4817709a98140703fa687a69c5b9a70bc0ff0ece9834b8c19d1665d2689/ab01df3485ace9649efd3996da9c4dc7-x86.msi
