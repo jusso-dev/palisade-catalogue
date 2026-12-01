@@ -1,0 +1,28 @@
+{
+  "bundles": [
+    {
+      "rid": "win-arm64",
+      "sha256": "07398de5cc8ea84791b71c4ee80114e1f8a79b9a19ae1e63d60b2950ff8c4009",
+      "sha512": "c219645e53b5f2b7daac7be141b6e3dcbaebf9fa4bfaa8020d28818279aefc785be49e084c56854f6beafc99ac0001496352eaafdc3c7cdfe6aa6005c4cdad5d",
+      "size": 28471616,
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-arm64.exe"
+    },
+    {
+      "rid": "win-x64",
+      "sha256": "59b0da003d18b76e8dcc0dc05bf7e54a0e6e83e7c569d57e1ee5c270664bb128",
+      "sha512": "c202a6721d66f49086e087a58e31c448062b0718fdd66b31807d7b2b31673adae5d3ccb36fc7451e113172ce59913d6c8034a35d5cc1cf6b079d5b544f1f425b",
+      "size": 30661872,
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x64.exe"
+    },
+    {
+      "rid": "win-x86",
+      "sha256": "781e1d683d205f9016720bed788be8df2ea6c6dbeabcfe744713ae3421f98b17",
+      "sha512": "4f38cf2bfa253505fb3952479347be26135d22ece4ff486b48954401dc3060a45b0dd4ee9d3d359bc7e15acc896b3ae8798ac10095105291bf906e2d6d4bab1b",
+      "size": 28381384,
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x86.exe"
+    }
+  ],
+  "metadata_sha256": "d3ac6f2c438776fa684836855fcf87abf6f38336dd65a0f40591204e39e407ee",
+  "metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/10.0/releases.json",
+  "release": "10.0.15"
+}

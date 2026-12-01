@@ -1,0 +1,15 @@
+id: com.microsoft.dotnet.msi-a1f48a8a-5e6a-5dfe-eb00-8c32b7486d4d
+name: Microsoft .NET Host - 10.0.15 (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- .NET runtime installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{A1F48A8A-5E6A-5DFE-EB00-8C32B7486D4D}'
+unassessed: true
+references:
+- https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x64.exe
+- https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/10.0/releases.json

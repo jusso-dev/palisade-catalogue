@@ -1,0 +1,15 @@
+id: com.microsoft.dotnet.msi-f868bc9b-5f24-473b-8954-747741adc988
+name: Microsoft .NET Host FX Resolver - 10.0.15 (x86)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- .NET runtime installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{F868BC9B-5F24-473B-8954-747741ADC988}'
+unassessed: true
+references:
+- https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x86.exe
+- https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/10.0/releases.json

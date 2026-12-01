@@ -1,0 +1,15 @@
+id: com.microsoft.dotnet.msi-36f656a2-52f9-6cd2-d21c-72c1ff86f172
+name: Microsoft .NET Runtime - 10.0.15 (arm64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- .NET runtime installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{36F656A2-52F9-6CD2-D21C-72C1FF86F172}'
+unassessed: true
+references:
+- https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-arm64.exe
+- https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/10.0/releases.json

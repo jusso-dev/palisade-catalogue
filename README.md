@@ -2,6 +2,8 @@
 
 This is a separately licensed, offline catalogue of Windows application and component identities and optional exact-file deny suggestions. An identity match supplies a suggestion for an administrator. All entries in 0.2.0 are marked `unassessed: true`. Risk and business ratings require independent research.
 
+Version 0.3.1 adds nine verified Microsoft .NET runtime component identities and records the signed Manufacturer fields of 522 prior MSI releases for independent registration labelling. [.NET runtime evidence](dotnet-runtime/README.md) · [Registration fields](registration-fields/README.md) · [Native replay, 200/200 sample labels confirmed](registration-fields/retrospective/README.md)
+
 Version 0.3.0 adds 228 independently corroborated Windows SDK component identities from 282 signed MSI files and four signed Microsoft setup manifests. The catalogue now contains 676 product or component identities and one optional advisory deny. [SDK evidence and reproduction](windows-sdk/README.md) · [Native replay, 272/707 matched](windows-sdk/retrospective/README.md)
 
 Version 0.2.1 adds sourced risk and business ratings for six CPython releases and exact Windows version mappings for two reviewed CVEs. The remaining 442 product and component identities and the advisory deny entry await independent assessment. [CPython review and reproduction](ratings/cpython.md)

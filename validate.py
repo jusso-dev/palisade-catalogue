@@ -77,6 +77,32 @@ def sdk_releases(root):
     return rows
 
 
+def dotnet_releases(root):
+    directory = root / "dotnet-runtime"
+    source = json.loads((directory / "sources.json").read_text())
+    if not re.fullmatch(r"https://raw\.githubusercontent\.com/dotnet/core/[0-9a-f]{40}/release-notes/10\.0/releases\.json", source["metadata_url"]):
+        raise ValueError("expected pinned .NET release metadata")
+    bundles = {b["sha256"]: b for b in source["bundles"]}
+    if {b["rid"] for b in bundles.values()} != {"win-arm64", "win-x64", "win-x86"} or len(bundles) != 3:
+        raise ValueError("incomplete Windows runtime cohort")
+    for digest, bundle in bundles.items():
+        expected = f"https://builds.dotnet.microsoft.com/dotnet/Runtime/{source['release']}/dotnet-runtime-{source['release']}-{bundle['rid']}.exe"
+        if (bundle["url"] != expected or not re.fullmatch("[0-9a-f]{64}", digest)
+                or not re.fullmatch("[0-9a-f]{128}", bundle["sha512"]) or not 0 < bundle["size"] <= 32 * 1024**2):
+            raise ValueError("unverified .NET runtime source")
+    rows = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    packages = set()
+    for row in rows:
+        bundle = bundles[row["bundle_sha256"]]
+        key = (bundle["rid"], row["bundle_package"])
+        if (key in packages or row["rid"] != bundle["rid"] or row["url"] != bundle["url"]
+                or row["signer_cn"] != ".NET" or row["root_sha256"] != "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61"
+                or row["catalogue_id"] != "com.microsoft.dotnet.msi-" + row["upgrade_code"].strip("{}").lower()):
+            raise ValueError("invalid .NET MSI component evidence")
+        packages.add(key)
+    return rows
+
+
 def validate(root):
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     factors = set(schema["$defs"]["RiskFactors"]["properties"])
@@ -108,7 +134,15 @@ def validate(root):
                 or "/" + row["sha256"] + "/" not in url.path or not url.path.lower().endswith(".msi")
                 or row["signer_cn"] != "Microsoft Corporation"):
             raise ValueError("expected a content-addressed Microsoft Visual Studio installer")
-    for row in [*vs_rows, *sdk_releases(root)]:
+    sdk_rows = sdk_releases(root)
+    cohort = {r["sha256"] for r in vs_rows if r["size"] <= 1024**2} | {r["sha256"] for r in sdk_rows}
+    manufacturers = json.loads((root / "registration-fields/manufacturers.json").read_text())
+    if not manufacturers or any(not name.strip() or not hashes for name, hashes in manufacturers.items()):
+        raise ValueError("missing signed MSI manufacturer evidence")
+    measured = [digest for values in manufacturers.values() for digest in values]
+    if len(set(measured)) != len(measured) or not set(measured) <= cohort:
+        raise ValueError("duplicate or out-of-cohort MSI manufacturer evidence")
+    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root)]:
         entry_id = row["catalogue_id"]
         digest = row["sha256"]
         if row["id"] != digest or digest in digests or entry_id in ledger:
@@ -153,7 +187,8 @@ def validate(root):
             row = releases[0]
             identifier = expected_identity(row)
             reference = row["url"]
-            if entry["vendor"] != row["signer_cn"] or any(
+            vendor = "Microsoft Corporation" if entry_id.startswith("com.microsoft.dotnet.msi-") else row["signer_cn"]
+            if entry["vendor"] != vendor or any(
                 expected_identity(item) != identifier
                 or item["installer_product"].strip().casefold() != entry["name"].strip().casefold()
                 for item in releases
