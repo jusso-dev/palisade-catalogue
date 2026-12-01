@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e9d39ced-4dbb-3f1f-9871-edd08a352ed3
+name: Visual C++ Library ATL X86 Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E9D39CED-4DBB-3F1F-9871-EDD08A352ED3}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/0f047cfc271de69134dc922ae2b1d35fc5e2ffbbca17e6e7e1285fa24349b230/VC_ATL.X86.msi

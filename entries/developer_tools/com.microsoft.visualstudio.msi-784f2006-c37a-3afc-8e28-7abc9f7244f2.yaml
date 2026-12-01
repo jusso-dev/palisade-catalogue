@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-784f2006-c37a-3afc-8e28-7abc9f7244f2
+name: Visual C++ Compiler/Tools X86 Base Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{784F2006-C37A-3AFC-8E28-7ABC9F7244F2}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/4699b866b78d217ae3fae60f94ac166eb1dc84f697b36d9c741fd1f6996f56f7/VC_Tools.Core.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-972b8c74-a836-3cf0-b52c-ac51b630e02e
+name: Visual C++ Library ATL ARM Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{972B8C74-A836-3CF0-B52C-AC51B630E02E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/74b114e7c24e2e1942705ed2de0f71a7b25ff3723485e3e73b63937300f2cbe4/VC_ATL.ARM.msi

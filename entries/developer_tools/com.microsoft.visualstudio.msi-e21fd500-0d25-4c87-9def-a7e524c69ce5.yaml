@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e21fd500-0d25-4c87-9def-a7e524c69ce5
+name: vs_minshellarm64msi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E21FD500-0D25-4C87-9DEF-A7E524C69CE5}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/2d2d5f4183fd3e20809bb21de65dbc57fdb4ef4d9a3562e3f4b09a21ce04e231/Microsoft.VisualStudio.MinShell.arm64.Msi.msi

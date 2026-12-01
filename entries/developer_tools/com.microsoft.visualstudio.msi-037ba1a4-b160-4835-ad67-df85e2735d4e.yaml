@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-037ba1a4-b160-4835-ad67-df85e2735d4e
+name: vs_ssmsprotocolselectormsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{037BA1A4-B160-4835-AD67-DF85E2735D4E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/460e95f41464fe52712f7eb6a21003e1651e9be6317f86d088194e7be436f3db/Microsoft.VisualStudio.SSMSProtocolSelector.Msi.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-85ed3918-f853-316c-aaea-233e25904bd8
+name: vstf_testcontrollerpkg
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{85ED3918-F853-316C-AAEA-233E25904BD8}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/41595f2a0d6c4d1e0b748011e65cf812b6c07a36108d03289ccfa30f9ee37e82/Microsoft.VisualStudio.TestTools.TestController.Msi.msi

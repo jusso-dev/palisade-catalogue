@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-a03b6aaa-09b0-3bf8-b306-c64da5584377
+name: Microsoft .NET Framework 4.7.1 SDK
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{A03B6AAA-09B0-3BF8-B306-C64DA5584377}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/0624179cff21f83f4b138b832e5dd30ff0650c005fd391e4329ba5751f435e3a/sdk_tools471.msi

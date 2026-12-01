@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7ce60269-ce5c-48da-aac4-db821e49548c
+name: vs_BlendMsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7CE60269-CE5C-48DA-AAC4-DB821E49548C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/7bf4d90c7f01baa8300a01559e6fb888ae63a28c8140c216efb4f4618e0695a7/Microsoft.VisualStudio.Blend.Msi.msi

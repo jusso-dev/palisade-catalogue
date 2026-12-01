@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-2bb587dc-b13d-48c2-a4e0-6523821bce7d
+name: Microsoft Portable Library Multi-Targeting Pack
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2BB587DC-B13D-48C2-A4E0-6523821BCE7D}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/7c861f9ed8ad0f80178feee32bfc30b483fd143b6540a0acd8573048d9544463/portablelibrary_dtp_sfx.msi

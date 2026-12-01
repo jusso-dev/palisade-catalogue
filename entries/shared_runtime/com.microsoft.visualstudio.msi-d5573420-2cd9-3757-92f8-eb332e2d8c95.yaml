@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d5573420-2cd9-3757-92f8-eb332e2d8c95
+name: Visual C++ Library CRT ARM OneCore For Desktop Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D5573420-2CD9-3757-92F8-EB332E2D8C95}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/7b99de0c935e61ae7769b952b85d1cc27a694b5089eed555a765fcc6aabcf0e8/VC_CRT.ARM.OneCoreDesktop.msi

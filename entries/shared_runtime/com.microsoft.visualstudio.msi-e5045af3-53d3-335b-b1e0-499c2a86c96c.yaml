@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e5045af3-53d3-335b-b1e0-499c2a86c96c
+name: Microsoft .NET Framework 4.8 SDK
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E5045AF3-53D3-335B-B1E0-499C2A86C96C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/33ce7103-7284-4a6b-9efc-a889c13bdcbb/61c76da293738f93fd0176837e5e70bf414903ecb527a7fc25fc7c862066f5bc/sdk_tools48.msi

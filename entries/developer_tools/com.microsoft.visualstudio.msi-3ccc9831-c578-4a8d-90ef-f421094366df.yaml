@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-3ccc9831-c578-4a8d-90ef-f421094366df
+name: sptools_Microsoft.VisualStudio.Vsto.Msi.Resources
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3CCC9831-C578-4A8D-90EF-F421094366DF}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a598ff6d-373f-45b1-bee0-d0518ea3b9d3/35e7e6df399aa251695be0292c8c8f19faf582221beb790842d913c8cfe8091d/Microsoft.VisualStudio.Vsto.Msi.Resources.msi

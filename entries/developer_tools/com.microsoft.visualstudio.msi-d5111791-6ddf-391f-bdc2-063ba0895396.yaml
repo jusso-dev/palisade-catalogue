@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d5111791-6ddf-391f-bdc2-063ba0895396
+name: Visual C++ MSBuild X64 Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D5111791-6DDF-391F-BDC2-063BA0895396}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/3fe4c3543707c0d997bafc9cb986c1835e9f35dd3a3fd055cae038407dc13eb3/VC_Tools.MSBuild.X64.msi

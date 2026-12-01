@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c186e810-3fbd-3d37-ac73-a23a4d095c12
+name: Visual C++ Library ATL Headers Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C186E810-3FBD-3D37-AC73-A23A4D095C12}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/84fdafbdceac517ecd289b541d316c0b2d50db952204e9c29e5865f36df143bb/VC_ATL.Headers.msi

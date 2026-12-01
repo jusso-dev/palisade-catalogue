@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-bdd35c68-6249-3f4f-b36d-5aa54c8d73e4
+name: Visual C++ Library CRT Redist Resource Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BDD35C68-6249-3F4F-B36D-5AA54C8D73E4}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/48f139fa13099d2f385e38fcb64025c68df720181efb0a430b120c0fc7cee809/VC_CRT.Redist.Res.msi

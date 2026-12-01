@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1bf9197e-26f2-3df1-9590-9a87319b11fa
+name: Visual C++ Compiler/Tools Premium X86 ARM Cross Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1BF9197E-26F2-3DF1-9590-9A87319B11FA}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/85fb48ebb0fa235805d46028dabbc172f8ae322030718883862d958f354b032c/VC_PremTools.X86.ARM.msi

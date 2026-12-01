@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e071376c-1977-39d0-9b36-532fb97efc9b
+name: vs_Graphics_Singletonx64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E071376C-1977-39D0-9B36-532FB97EFC9B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/e175f3ebb11d57c17c0afd8be2270c8c4856819fa40c42f5b03814f928fc2a15/Microsoft.VisualStudio.Graphics.Msi.x64.msi

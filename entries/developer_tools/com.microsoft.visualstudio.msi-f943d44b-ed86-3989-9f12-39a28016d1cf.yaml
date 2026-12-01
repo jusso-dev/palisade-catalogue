@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f943d44b-ed86-3989-9f12-39a28016d1cf
+name: Windows Espc Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F943D44B-ED86-3989-9F12-39A28016D1CF}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/aea71a65d35d42c10b298be695b06aa03c482ea8706010fe8d63e0bf3a9e8b1c/Windows_Espc.Res.msi

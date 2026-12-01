@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c4b71948-d2a2-3a32-bbe1-e3a3053fcc08
+name: Visual C++ Library ATL Source Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C4B71948-D2A2-3A32-BBE1-E3A3053FCC08}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/72e9e8fd0c16596ac4466ea6c3d4cdc72a1d42c7af1f2fadd9b5ab28bcea692b/VC_ATL.Source.msi

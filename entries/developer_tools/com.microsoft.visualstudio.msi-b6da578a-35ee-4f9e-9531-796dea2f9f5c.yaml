@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b6da578a-35ee-4f9e-9531-796dea2f9f5c
+name: Microsoft System CLR Types for SQL Server 2019
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B6DA578A-35EE-4F9E-9531-796DEA2F9F5C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/dc0eaf19-655c-4f4c-b222-1a1c61046c8f/adb3a406d64f355d8403aa59524c65a8c4be571c6430990cf6b303dc7011d8b5/SQLSysClrTypes.msi

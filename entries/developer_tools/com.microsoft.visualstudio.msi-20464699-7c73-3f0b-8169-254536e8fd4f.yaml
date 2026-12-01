@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-20464699-7c73-3f0b-8169-254536e8fd4f
+name: Visual C++ Compiler/Tools X86 X64 Cross Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{20464699-7C73-3F0B-8169-254536E8FD4F}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/f4ffbadd304652cdc5eaa3d11c3a9836221d6e63f5111fe13333afd61242c634/VC_Tools.X86.X64.msi

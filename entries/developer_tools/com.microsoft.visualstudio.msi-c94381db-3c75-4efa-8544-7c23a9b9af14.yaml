@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c94381db-3c75-4efa-8544-7c23a9b9af14
+name: Microsoft UniversalWindowsPlatform SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C94381DB-3C75-4EFA-8544-7C23A9B9AF14}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/c4b27e41-82a3-4588-81a8-bc08fb69eac0/d513f9d8e94f4c9a5da6ce76e77641a76bd804aa20b189fa7fa9dec2a32d4bb3/netfx_NETCoreUWP.msi

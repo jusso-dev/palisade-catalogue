@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-13f4ed73-06e4-4262-b51c-d03870340cc3
+name: vs_loadtestexceladdinmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{13F4ED73-06E4-4262-B51C-D03870340CC3}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/dcc6ca65e7a3743d51a3667dc545239025db7e952570a6c915a9cfdfb30cbbd9/Microsoft.VisualStudio.TestTools.WebLoadTest.ExcelAddin.Msi.msi

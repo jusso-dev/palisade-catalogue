@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-3934739b-7cc2-4c66-8103-06b1647f9f41
+name: Microsoft .NET Framework Cumulative Intellisense Pack for Visual Studio (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3934739B-7CC2-4C66-8103-06B1647F9F41}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f33785ca-afdb-403b-a9aa-1465b7c2737c/d3b145f761e9b3958d733950619f020a54e51e70c9e87410bcc0de20d572f571/netfx_mtpacklp.msi

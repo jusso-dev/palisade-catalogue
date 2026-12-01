@@ -1,0 +1,93 @@
+name: Collect held-out Windows inventory
+on:
+  workflow_dispatch:
+    inputs:
+      catalogue_commit:
+        description: Frozen catalogue Git commit at the selected ref
+        required: true
+        type: string
+permissions:
+  contents: read
+env:
+  PALISADE_COMMIT: bff4340dd18228556f3eca5b5694ad00e107a8ea
+jobs:
+  build-inspector:
+    runs-on: windows-2022
+    timeout-minutes: 90
+    steps:
+      - name: Check frozen catalogue revision
+        shell: pwsh
+        env:
+          EXPECTED_REVISION: ${{ inputs.catalogue_commit }}
+        run: |
+          if ($env:EXPECTED_REVISION -notmatch '^[0-9a-f]{40}$' -or $env:EXPECTED_REVISION -cne $env:GITHUB_SHA) {
+            throw 'Select the frozen catalogue revision at dispatch.'
+          }
+      - uses: actions/checkout@11bd71901bbe5b1630ceea73d27597364c9af683 # v4.2.2
+        with:
+          repository: jusso-dev/palisade
+          ref: bff4340dd18228556f3eca5b5694ad00e107a8ea
+          persist-credentials: false
+      - name: Build pinned file inspector
+        shell: pwsh
+        run: |
+          $env:CARGO_TARGET_DIR = Join-Path $PWD 'target'
+          cargo build --locked --release -p palisade-cli --bin pal
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          New-Item -ItemType Directory -Path inspector | Out-Null
+          Copy-Item target/release/pal.exe inspector/pal.exe
+          Copy-Item .github/scripts/collect-windows-pilot.ps1 inspector/collect.ps1
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: pinned-inspector
+          path: inspector/
+          retention-days: 7
+          if-no-files-found: error
+
+  observe-stock-image:
+    needs: build-inspector
+    runs-on: windows-2022
+    timeout-minutes: 90
+    steps:
+      - uses: actions/download-artifact@d3f86a106a0bac45b974a628896c90dbdf5c8093 # v4.3.0
+        with:
+          name: pinned-inspector
+          path: inspector/
+      - name: Collect installed applications and signed file identities
+        shell: powershell
+        run: |
+          $ErrorActionPreference = 'Stop'
+          $roots = New-Item -ItemType Directory -Path (Join-Path $env:RUNNER_TEMP 'public-roots')
+          $output = New-Item -ItemType Directory -Path (Join-Path $PWD 'observations')
+          $anchorCount = 0
+          foreach ($cert in (Get-ChildItem Cert:\LocalMachine\Root, Cert:\CurrentUser\Root | Sort-Object Thumbprint -Unique)) {
+            [IO.File]::WriteAllBytes((Join-Path $roots.FullName ($cert.Thumbprint + '.cer')), $cert.RawData)
+            $anchorCount += 1
+          }
+          if ($anchorCount -eq 0) { throw 'No public trust anchors available.' }
+          $device = "gha/$env:ImageOS/$env:ImageVersion/x64"
+          $inventory = Join-Path $output.FullName 'inventory.jsonl'
+          & .\inspector\collect.ps1 -DeviceId $device -OutputFile $inventory -Pal (Resolve-Path .\inspector\pal.exe).Path -AnchorDir $roots.FullName
+          $header = Get-Content -LiteralPath $inventory -TotalCount 1 | ConvertFrom-Json
+          if ($header.device -ne $device -or $header.observation_count -lt 1) { throw 'Incomplete native inventory.' }
+          $provenance = [ordered]@{
+            catalogue_commit = $env:GITHUB_SHA
+            inspector_commit = $env:PALISADE_COMMIT
+            inspector_sha256 = (Get-FileHash .\inspector\pal.exe).Hash.ToLowerInvariant()
+            collector_sha256 = (Get-FileHash .\inspector\collect.ps1).Hash.ToLowerInvariant()
+            inventory_sha256 = (Get-FileHash $inventory).Hash.ToLowerInvariant()
+            run_id = $env:GITHUB_RUN_ID
+            run_attempt = $env:GITHUB_RUN_ATTEMPT
+            device = $device
+            observed_registrations = $header.observation_count
+            public_trust_anchors = $anchorCount
+          }
+          $provenance | ConvertTo-Json | Set-Content -Encoding UTF8 (Join-Path $output.FullName 'provenance.json')
+          $provenance | ConvertTo-Json
+          exit 0
+      - uses: actions/upload-artifact@ea165f8d65b6e75b540449e92b4886f43607fa02 # v4.6.2
+        with:
+          name: held-out-windows-inventory
+          path: observations/
+          retention-days: 90
+          if-no-files-found: error

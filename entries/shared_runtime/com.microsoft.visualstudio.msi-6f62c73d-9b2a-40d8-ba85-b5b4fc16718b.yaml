@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-6f62c73d-9b2a-40d8-ba85-b5b4fc16718b
+name: Microsoft .NET Framework 4.7.2 Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{6F62C73D-9B2A-40D8-BA85-B5B4FC16718B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/a973a256f92ddb1bc876995dc3a4427d9b09060b58d7b361b383f7283c3b2434/netfx_472mtpack.msi

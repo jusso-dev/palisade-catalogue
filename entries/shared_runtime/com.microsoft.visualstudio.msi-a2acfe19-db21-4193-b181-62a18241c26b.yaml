@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-a2acfe19-db21-4193-b181-62a18241c26b
+name: Microsoft .NET Framework 4.8.1 Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{A2ACFE19-DB21-4193-B181-62A18241C26B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f33785ca-afdb-403b-a9aa-1465b7c2737c/782eeff8106e1dbcf01ca0a67232a5d4e0fe5116d2ada8b4c47f47e4f1e561f4/netfx_481mtpack.msi

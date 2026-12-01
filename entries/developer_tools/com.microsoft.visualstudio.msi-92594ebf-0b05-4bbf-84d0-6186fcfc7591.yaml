@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-92594ebf-0b05-4bbf-84d0-6186fcfc7591
+name: IIS 10.0 Express
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{92594EBF-0B05-4BBF-84D0-6186FCFC7591}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1a039b0e-e740-4bd7-bf7d-c423dba836e8/06742114c5a20e3c7fe26fc658f6ccdfbf5b89376319c5943757dc0076178fef/iisexpress_arm64_en-us.msi

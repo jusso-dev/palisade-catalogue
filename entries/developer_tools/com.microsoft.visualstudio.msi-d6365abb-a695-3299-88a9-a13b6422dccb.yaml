@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d6365abb-a695-3299-88a9-a13b6422dccb
+name: DiagnosticsHub_CollectionService
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D6365ABB-A695-3299-88A9-A13B6422DCCB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/16035cdd-2bb5-42a8-93f4-4024443d9239/ca118910b5a73cc9304eefd74f3472f2f05f8518a209903a7d28e2d2ce16dcb3/Microsoft.DiagnosticsHub.Collection.Service.Msi.x86.msi

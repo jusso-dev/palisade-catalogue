@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c85be10c-2863-4daa-bd4f-052ac4f7f440
+name: vs_clickoncebootstrappermsires
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C85BE10C-2863-4DAA-BD4F-052AC4F7F440}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/88dae028cfdd2dc15fc1911646410611f5a6a207496a3e881bc691a557d57b4b/Microsoft.ClickOnce.BootStrapper.Msi.Resources.msi

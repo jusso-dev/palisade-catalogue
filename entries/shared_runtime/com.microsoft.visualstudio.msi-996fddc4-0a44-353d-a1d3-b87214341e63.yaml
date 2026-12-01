@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-996fddc4-0a44-353d-a1d3-b87214341e63
+name: Microsoft ASP.NET Core 2.1.30 Shared Framework (x86)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{996FDDC4-0A44-353D-A1D3-B87214341E63}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bdbe0b8d-5390-4111-abd8-b6e21e2f1a3c/a3aff0dd991ef8f6344cb222b36cf45f67e3482fb642de454a74d3d9a53a1f96/aspnetcore-runtime-2.1.30-win-x86.msi

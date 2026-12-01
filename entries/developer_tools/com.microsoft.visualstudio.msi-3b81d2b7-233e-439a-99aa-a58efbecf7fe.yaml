@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-3b81d2b7-233e-439a-99aa-a58efbecf7fe
+name: vs_minshellinteropx64msi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3B81D2B7-233E-439A-99AA-A58EFBECF7FE}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/a99ab01c62b2898e113be96d0b12ad4e36b2098551de9e42cf41ff5bbf64add2/Microsoft.VisualStudio.MinShell.Interop.x64.Msi.msi

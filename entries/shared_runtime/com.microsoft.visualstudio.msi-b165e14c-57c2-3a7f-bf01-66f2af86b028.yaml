@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b165e14c-57c2-3a7f-bf01-66f2af86b028
+name: Visual C++ Library CRT X86 OneCore For Desktop Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B165E14C-57C2-3A7F-BF01-66F2AF86B028}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/29fcbdc085f8b49be4900d22d8cc7411a701c321e6b23c7027a42558f5ce144b/VC_CRT.X86.OneCoreDesktop.msi

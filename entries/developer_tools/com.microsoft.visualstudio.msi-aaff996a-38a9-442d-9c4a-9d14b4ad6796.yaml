@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-aaff996a-38a9-442d-9c4a-9d14b4ad6796
+name: vs_cuitextensionmsi17
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{AAFF996A-38A9-442D-9C4A-9D14B4AD6796}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/f06191cf6de8d955113873969563c71472da9c350f2dbb8b37c9d02f06450170/Microsoft.VisualStudio.TestTools.CodedUITest.Extension.Msi.msi

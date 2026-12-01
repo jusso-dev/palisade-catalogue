@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-4f86fc02-159d-470a-aa53-748b3327ef07
+name: Microsoft Portable Library Multi-Targeting Pack Language Pack - enu
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4F86FC02-159D-470A-AA53-748B3327EF07}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/929c264dae3d78844c5a99f98ec5b33b591e99d5b79f6880116d33ed172fb68a/portablelibrary_dtplp_sfx.msi

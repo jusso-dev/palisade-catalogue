@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-92fa5e25-3aeb-4d60-8e7a-8f1433fa93af
+name: Microsoft ODBC Driver 18 for SQL Server (ARM64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{92FA5E25-3AEB-4D60-8E7A-8F1433FA93AF}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1a3f7ee8-40b3-467a-bca3-18a23a5e9a6c/fc61b5a9c52b4bb62e0c735f275e7579ede0a62e0e4b60811ef4a63ea55ac52b/msodbcsql.msi

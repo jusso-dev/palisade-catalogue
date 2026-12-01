@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-a6712af6-d30b-4b3b-b3af-d5813017e3b2
+name: vs_devenx64vmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{A6712AF6-D30B-4B3B-B3AF-D5813017E3B2}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/7ddf37f94360a1415af0516fdfe7fd319ad58929807f2c82bd9a7d321810c30c/Microsoft.VisualStudio.Devenv.x64.Msi.msi

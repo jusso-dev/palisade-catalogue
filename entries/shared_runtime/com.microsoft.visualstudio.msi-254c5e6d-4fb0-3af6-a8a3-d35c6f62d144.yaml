@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-254c5e6d-4fb0-3af6-a8a3-d35c6f62d144
+name: Visual C++ CRT Headers Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{254C5E6D-4FB0-3AF6-A8A3-D35C6F62D144}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/5178b1ba276add766d3c61f08f0925cbf51355c977ac319cec642d29db37bf42/VC_CRT.Headers.msi

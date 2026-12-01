@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-be7ff383-55fe-3c8e-a63b-82b860c97390
+name: Visual C++ Compiler/Tools Premium X86 X64 Cross Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BE7FF383-55FE-3C8E-A63B-82B860C97390}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/398fdb85b4b6ec7375dba3959aa82629204dec8fbbb1cec33e1214bd3e447358/VC_PremTools.X86.X64.msi

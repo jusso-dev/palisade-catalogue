@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-9eb0723c-9dc5-398a-9885-34e317c19319
+name: Visual C++ Library PGO X86 Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9EB0723C-9DC5-398A-9885-34E317C19319}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/5ee8c2019a5fb326e0ef6caf96559e609a14edaaf3bf565c624b7c1745aa1857/VC_PGO.X86.msi

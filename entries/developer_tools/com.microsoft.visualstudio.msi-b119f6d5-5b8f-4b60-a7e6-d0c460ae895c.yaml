@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b119f6d5-5b8f-4b60-a7e6-d0c460ae895c
+name: vs_cuitextensionmsi17_x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B119F6D5-5B8F-4B60-A7E6-D0C460AE895C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/f6341775d57960cee4be570e739e2b590b6e8a20865f0eaa124410372c60cd5e/Microsoft.VisualStudio.TestTools.CUIT.Ext.Msi.x64.msi

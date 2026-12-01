@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-90d2f3f7-69e3-3338-a2ef-ff616df76a87
+name: Microsoft .NET Framework 4.6 Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{90D2F3F7-69E3-3338-A2EF-FF616DF76A87}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/4301af732935346b07412d6fd6884b530913aa83f844b31aa860c5502dadaa7a/netfx_46mtpack.msi

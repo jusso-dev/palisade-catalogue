@@ -1,7 +1,9 @@
 """Validate the catalogue schema and every entry against its recorded vendor evidence."""
 import json
 import re
+from collections import defaultdict
 from pathlib import Path
+from urllib.parse import urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator
@@ -59,19 +61,42 @@ def validate(root):
             if not re.fullmatch("[0-9a-f]{64}", row[field]):
                 raise ValueError(f"{entry_id}: invalid {field}")
         ledger[entry_id] = row
+    components = defaultdict(list)
+    digests = set()
+    codes = {}
+    for line in (root / "visual-studio" / "installers.jsonl").read_text(encoding="utf-8").splitlines():
+        row = json.loads(line)
+        entry_id = row["catalogue_id"]
+        digest = row["sha256"]
+        url = urlsplit(row["url"])
+        if row["id"] != digest or digest in digests or entry_id in ledger:
+            raise ValueError(f"{entry_id}: duplicate component evidence")
+        digests.add(digest)
+        if (url.scheme != "https" or url.hostname != "download.visualstudio.microsoft.com"
+                or "/" + digest + "/" not in url.path or not url.path.lower().endswith(".msi")):
+            raise ValueError(f"{entry_id}: expected a content-addressed Microsoft installer")
+        if row["signer_cn"] != "Microsoft Corporation" or row["kind"] != "signed_installer" or row["size"] <= 0:
+            raise ValueError(f"{entry_id}: invalid Microsoft signer or installer")
+        for field in ("sha256", "signer_dn_sha256", "leaf_sha256", "leaf_tbs_sha256", "root_sha256"):
+            if not re.fullmatch("[0-9a-f]{64}", row[field]):
+                raise ValueError(f"{entry_id}: invalid {field}")
+        if codes.setdefault(row["product_code"], entry_id) != entry_id:
+            raise ValueError(f"{entry_id}: ambiguous component ProductCode")
+        components[entry_id].append(row)
     for line in (root / "advisories" / "deny-hashes.jsonl").read_text(encoding="utf-8").splitlines():
         row = json.loads(line)
         entry_id = row["catalogue_id"]
-        if entry_id in advisories or entry_id in ledger:
+        if entry_id in advisories or entry_id in ledger or entry_id in components:
             raise ValueError(f"{entry_id}: duplicate advisory identity")
         if row["evidence_type"] != "published_whole_file_sha256" or not re.fullmatch("[0-9a-f]{64}", row["sha256"]):
             raise ValueError(f"{entry_id}: invalid advisory digest")
         if not row["source"].startswith("https://") or not row["publication"].strip():
             raise ValueError(f"{entry_id}: missing published source")
-        if any(sample["sha256"] == row["sha256"] for sample in ledger.values()):
+        if row["sha256"] in digests or any(sample["sha256"] == row["sha256"] for sample in ledger.values()):
             raise ValueError(f"{entry_id}: advisory overlaps a vendor release")
         advisories[entry_id] = row
     product_count = len(ledger)
+    component_count = len(components)
     advisory_count = len(advisories)
     for path in sorted((root / "entries").glob("*/*")):
         entry = read_yaml(path)
@@ -84,6 +109,17 @@ def validate(root):
             reference = advisory["source"]
             if entry["category"] != "known_malicious" or entry.get("recommended_rules") != ["deny_hash"]:
                 raise ValueError(f"{entry_id}: malicious digest requires an optional exact-hash deny")
+        elif entry_id in components:
+            releases = components.pop(entry_id)
+            row = releases[0]
+            identifier = expected_identity(row)
+            reference = row["url"]
+            if entry["vendor"] != row["signer_cn"] or any(
+                expected_identity(item) != identifier
+                or item["installer_product"].strip().casefold() != entry["name"].strip().casefold()
+                for item in releases
+            ):
+                raise ValueError(f"{entry_id}: installer product mismatch")
         else:
             row = ledger.pop(entry_id)
             identifier = expected_identity(row)
@@ -100,14 +136,15 @@ def validate(root):
         elif "risk" not in entry or "business_value" not in entry:
             raise ValueError(f"{entry_id}: reviewed entries require both ratings")
         entries.append(entry)
-    if ledger or advisories or not entries:
+    if ledger or advisories or components or not entries:
         raise ValueError("entries and evidence must be nonempty and correspond one to one")
     header = read_yaml(root / "catalogue.yaml")
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate({**header, "entries": entries})
     assessed = sum(not entry.get("unassessed", False) for entry in entries)
-    print(f"{product_count} verified signed-product identities, {advisory_count} advisory deny entries, {assessed} assessed")
+    print(f"{product_count} WinGet product identities, {component_count} Microsoft component identities, "
+          f"{advisory_count} advisory deny entries, {assessed} assessed")
 
 
 if __name__ == "__main__":

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f76cedaf-1f4c-3430-b124-4851662761ae
+name: Microsoft ASP.NET Core 7.0.20 Targeting Pack (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F76CEDAF-1F4C-3430-B124-4851662761AE}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/9f17cb289ed5fdfbde6df7856626ade5830454ee0db196ec3a081d572ac8e1d1/aspnetcore-targeting-pack-7.0.20-servicing.24269.7-win-x64.msi

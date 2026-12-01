@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-816b218f-4ecd-351e-a416-6ecfb8899ffb
+name: vs_minshellmsires
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{816B218F-4ECD-351E-A416-6ECFB8899FFB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/48bb70c6339af6aeb6e4f61b7e1bb6f6bc306bd9c0d8247c6017ba793cde3ae5/Microsoft.VisualStudio.MinShell.Msi.Resources.msi

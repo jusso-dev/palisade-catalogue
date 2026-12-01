@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-9836c7f5-89e4-3c93-a694-950bdee3edc2
+name: Microsoft ASP.NET Core 9.0.23 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9836C7F5-89E4-3C93-A694-950BDEE3EDC2}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/aa0b0635d9c6411ba8d43f7163c1051d1924d25e30535d86fe328298eaffaf4d/aspnetcore-runtime-9.0.23-servicing.26523.13-win-x64.msi

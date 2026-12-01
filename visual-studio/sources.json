@@ -1,0 +1,40 @@
+{
+  "sources": {
+    "Visual Studio 2022": {
+      "advertised_bytes": 30447538,
+      "advertised_digest": "da49c304df0fff4e75c20849171840a06840e845ce814104d709dfb5cd461668",
+      "channel": "https://aka.ms/vs/17/release/channel",
+      "channel_sha256": "44a3e7dc44486c945abdc1fae97e7e22de4d05e80f03b00e9302ba4b72c3e0e3",
+      "discovery_url": "https://download.visualstudio.microsoft.com/download/pr/95995f57-8355-4ff5-8d90-a7e1669fb3b3/da49c304df0fff4e75c20849171840a06840e845ce814104d709dfb5cd461668/VisualStudio.vsman",
+      "discovery_version": "17.14.37906.3",
+      "observed_bytes": 17959942,
+      "observed_digest": "d1d8109899558618035724949673f69f8c1b5704f542a2e76f31d87e425d5710"
+    },
+    "Visual Studio 2026": {
+      "advertised_bytes": 31964369,
+      "advertised_digest": "cc6841a1e5de4eadb9d1dec5c4d75dfe081c2e6b39981c220b6e69c50b557f39",
+      "channel": "https://aka.ms/vs/18/stable/channel",
+      "channel_sha256": "438bbe003e8d7785e944a76470ee17c592ea2f6c9225b70d609e42283f0c161d",
+      "discovery_url": "https://download.visualstudio.microsoft.com/download/pr/646c5a89-4d3a-4f43-985e-9c4c6771f304/cc6841a1e5de4eadb9d1dec5c4d75dfe081c2e6b39981c220b6e69c50b557f39/VisualStudio.vsman",
+      "discovery_version": "18.12.12412.261",
+      "observed_bytes": 18805701,
+      "observed_digest": "a7194b79768c80787eff90ff29f70d26f6bc89547a87ee21ab0e10cd6663d08f"
+    }
+  },
+  "survey": {
+    "accepted_msi_files": 310,
+    "examined_vendor_files": 944,
+    "excluded_upgrade_codes": {
+      "existing_catalogue_upgrade_code": 3,
+      "multiple_discovery_package_ids": 4,
+      "multiple_signed_titles": 6
+    },
+    "new_catalogue_identities": 257,
+    "rejected_vendor_files": {
+      "missing trusted Microsoft installer signature": 168,
+      "payload digest or length mismatch": 441
+    },
+    "verified_distinct_upgrade_codes": 270,
+    "verified_msi_files": 335
+  }
+}

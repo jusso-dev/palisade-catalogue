@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-bb90c5bb-ce34-3f48-998a-df274899f142
+name: Visual C++ Library CRT ARM Store Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BB90C5BB-CE34-3F48-998A-DF274899F142}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/ac534eebca3a3e46255b64be14d6dc0d604f59af5493b6115fcc35e2bdfc713e/VC_CRT.ARM.Store.msi

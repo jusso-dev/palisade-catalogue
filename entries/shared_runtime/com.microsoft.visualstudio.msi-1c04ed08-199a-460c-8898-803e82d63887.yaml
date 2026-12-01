@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1c04ed08-199a-460c-8898-803e82d63887
+name: Visual C++ Library CRT ARM64 Appx Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1C04ED08-199A-460C-8898-803E82D63887}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/9c7c5afab1fd7caa861beee40e7c88367905406404ba811faed66bd1f43ffec1/VC_CRT.Desktop.Appx.arm64.msi

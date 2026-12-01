@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-8794c4cc-5158-649a-ee1b-4c48d2cbde8c
+name: Microsoft .NET AppHost Pack - 5.0.17 (x64_arm)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8794C4CC-5158-649A-EE1B-4C48D2CBDE8C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/512d34e9-9511-444e-8124-e1a50e53ab07/5924b38c0a2e55836884cfcee9615385f1f0eeaf91675cdf88d439742c850e69/dotnet-apphost-pack-5.0.17-win-x64_arm.msi

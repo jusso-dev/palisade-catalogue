@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e30d664d-99fc-3bd0-890a-7ee142390e3a
+name: vstf_testagentpkg
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E30D664D-99FC-3BD0-890A-7EE142390E3A}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/5110b4e419b641afa04c21336e1dfc93292be33afd951f20688c968e3bf78c96/Microsoft.VisualStudio.TestTools.TestAgent.Msi.msi

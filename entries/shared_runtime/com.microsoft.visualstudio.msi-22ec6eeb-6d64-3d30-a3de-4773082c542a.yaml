@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-22ec6eeb-6d64-3d30-a3de-4773082c542a
+name: Visual C++ Library CRT Source Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{22EC6EEB-6D64-3D30-A3DE-4773082C542A}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/c0c5fa3dc67f851f11a587b3436aa975946878e1f7c614d15658382490431485/VC_CRT.Source.msi

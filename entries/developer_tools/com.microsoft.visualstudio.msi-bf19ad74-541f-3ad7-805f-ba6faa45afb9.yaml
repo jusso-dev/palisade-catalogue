@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-bf19ad74-541f-3ad7-805f-ba6faa45afb9
+name: Visual C++ Library MFC MBCS Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BF19AD74-541F-3AD7-805F-BA6FAA45AFB9}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/a2d063262ce47f5d490c62a40b71eb744cc61251d98f30b8613980a7a4d2d30f/VC_MFC.MBCS.msi

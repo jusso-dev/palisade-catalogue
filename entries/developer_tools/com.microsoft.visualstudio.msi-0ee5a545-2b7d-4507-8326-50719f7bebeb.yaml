@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-0ee5a545-2b7d-4507-8326-50719f7bebeb
+name: vs_devenvsharedmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0EE5A545-2B7D-4507-8326-50719F7BEBEB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/3d144d57ee6f8bb53c3c7b99413a901f966e2c8eaaf185262f1ab4d8ffc31cdc/Microsoft.VisualStudio.Devenv.Shared.Msi.msi

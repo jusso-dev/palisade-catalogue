@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7caade7d-3382-37c0-9ff4-48e3f2a528cc
+name: Visual C++ Compiler/Tools Premium X86 Native Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7CAADE7D-3382-37C0-9FF4-48E3F2A528CC}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/898f12ea140d0ad661f8680c946c13868e51e2d35decc2f1da5a022d7d38f947/VC_PremTools.X86.Nat.msi

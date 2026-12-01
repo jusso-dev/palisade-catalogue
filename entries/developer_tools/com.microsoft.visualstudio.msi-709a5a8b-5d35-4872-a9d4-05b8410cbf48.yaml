@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-709a5a8b-5d35-4872-a9d4-05b8410cbf48
+name: vs_cuitcommoncoremsi17
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{709A5A8B-5D35-4872-A9D4-05B8410CBF48}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/feb74b2cb4d7bff65de984cc389068cce2aea2847e9552d51c4655a111085da8/Microsoft.VisualStudio.TestTools.CodedUITest.Common.Msi.msi

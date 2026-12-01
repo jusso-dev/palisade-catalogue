@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-391994fb-417f-4f64-9ee5-b9cbd1974599
+name: vs_SQLClickOnceBootstrappermsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{391994FB-417F-4F64-9EE5-B9CBD1974599}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/3e3742195b1941d6a27c1a711d5fc0376a51c6b89c4b52b043724cdc774fe303/Microsoft.SQL.ClickOnceBootstrapper.Msi.msi

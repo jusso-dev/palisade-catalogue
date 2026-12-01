@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-2b2f3b7d-bedb-3c31-b866-28a1cc107a23
+name: Visual C++ Library CRT ARM Desktop Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2B2F3B7D-BEDB-3C31-B866-28A1CC107A23}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/15553d418f71ed7254a21058723d892170a930f44224f42476946772b7803a2f/VC_CRT.ARM.Desktop.msi

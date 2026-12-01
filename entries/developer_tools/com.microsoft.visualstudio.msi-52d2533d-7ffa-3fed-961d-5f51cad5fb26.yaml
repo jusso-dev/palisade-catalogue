@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-52d2533d-7ffa-3fed-961d-5f51cad5fb26
+name: Microsoft Windows Communication Foundation Diagnostic Pack for x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{52D2533D-7FFA-3FED-961D-5F51CAD5FB26}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/b23da5f50b1c57f4c3b865cb3f74ee3fb3e61c1061144649f5ae6f50962b5e91/Microsoft.VisualStudio.WCF.DiagnosticPack.Msi.msi

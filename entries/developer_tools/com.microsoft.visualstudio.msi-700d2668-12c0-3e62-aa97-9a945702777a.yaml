@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-700d2668-12c0-3e62-aa97-9a945702777a
+name: Visual C++ Compiler/Tools X86 Native Resource Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{700D2668-12C0-3E62-AA97-9A945702777A}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/a71b6ec05a9a612b23168e023ab209f9eb40d1a67b4738a688a6b9d4684688a0/VC_Tools.X86.Nat.Res.msi

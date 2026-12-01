@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-5c6f5296-ac5d-40fd-ae20-3c5e2e704077
+name: vs_clickoncesigntoolmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5C6F5296-AC5D-40FD-AE20-3C5E2E704077}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/0ca9de275901d0accc1418f257649ff6d6565cc3839d69207e20869a67291186/Microsoft.ClickOnce.SignTool.Msi.msi

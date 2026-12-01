@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-72a4afde-27d9-4a94-a584-958444aaa6f2
+name: vs_githubprotocolhandlermsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{72A4AFDE-27D9-4A94-A584-958444AAA6F2}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/998f812c-60c8-4e45-99bd-99290a4ca8f7/080377c02605f03d7519d7dc6303b0431c4855f437ffe880dd46958651f6ce41/Microsoft.VisualStudio.GitHubProtocolHandler.Msi.msi

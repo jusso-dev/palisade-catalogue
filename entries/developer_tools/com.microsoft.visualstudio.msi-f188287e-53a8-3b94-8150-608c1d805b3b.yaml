@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f188287e-53a8-3b94-8150-608c1d805b3b
+name: vs_communitymsires
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F188287E-53A8-3B94-8150-608C1D805B3B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/9f5fe2655a179f6dff1622c028e20781579b42f934b6c77894f410c967e302c7/Microsoft.VisualStudio.Community.Msi.Resources.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-5d991f6d-92a6-4ec2-9cfd-6075dccd6f62
+name: Microsoft .NET Framework 4.6.2 Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5D991F6D-92A6-4EC2-9CFD-6075DCCD6F62}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/2a844b85a06034e020eb08d90249159dfe6f0ab8b57d24b15766de34f7179ccd/netfx_462mtpack.msi

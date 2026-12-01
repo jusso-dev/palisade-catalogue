@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-409e2b4d-07c2-496f-8d18-15dcc920091b
+name: vs_minshellinteropsharedmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{409E2B4D-07C2-496F-8D18-15DCC920091B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/0f5aec74cfb87ff37ea434750c5341a582f0aedcde1e5d7b175a4e49208415b6/Microsoft.VisualStudio.MinShell.Interop.Shared.Msi.msi

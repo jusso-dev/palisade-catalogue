@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-38b47944-7b05-3d75-8d74-9829da622738
+name: Visual C++ Compiler/Tools Premium X64 Base Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{38B47944-7B05-3D75-8D74-9829DA622738}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/1038a22b81c086565497a776e845442e56c32f2b9e73355ce2cd03509797a474/VC_PremTools.x64.Base.msi

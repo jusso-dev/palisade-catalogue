@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-936df2d2-0e30-316f-a255-1854d6003b9b
+name: icecap_collection_neutral
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{936DF2D2-0E30-316F-A255-1854D6003B9B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/32d23649a58f7418adfc10fca36450a6030886754f568a1a2189018948e64f42/Microsoft.Icecap.Collection.Msi.msi

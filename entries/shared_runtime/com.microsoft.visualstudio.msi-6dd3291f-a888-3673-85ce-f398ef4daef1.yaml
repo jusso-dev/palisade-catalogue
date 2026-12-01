@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-6dd3291f-a888-3673-85ce-f398ef4daef1
+name: Microsoft .NET Framework 4.7.2 SDK
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{6DD3291F-A888-3673-85CE-F398EF4DAEF1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/24b9ccbb19530c275b4242400a9673a57192b5297f46e2fd683c1a34a86c33d0/sdk_tools472.msi

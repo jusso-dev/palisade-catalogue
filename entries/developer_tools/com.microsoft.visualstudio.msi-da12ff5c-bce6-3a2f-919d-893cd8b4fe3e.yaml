@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-da12ff5c-bce6-3a2f-919d-893cd8b4fe3e
+name: Microsoft Help Viewer 2.3
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DA12FF5C-BCE6-3A2F-919D-893CD8B4FE3E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/a62f2e07999a83639001e342c86d31031c58291aca91ddacd7814adc9878b9a8/help3_vs_net.msi

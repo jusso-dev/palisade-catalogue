@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-0df555e2-5507-792f-9cc8-bfd699412c9d
+name: Microsoft .NET Core AppHost Pack - 3.1.32 (x86_arm)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0DF555E2-5507-792F-9CC8-BFD699412C9D}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/e2b1b5a2-ddde-4fcb-8e44-37bc59f97d64/a5d8c47fa7ff77c59b4ee6a7e4bb12cf0c03bbf0008b10cc69e15009d7ff779d/dotnet-apphost-pack-3.1.32-win-x86_arm.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-4d94e3b0-1cc6-470f-814a-e842c12b151c
+name: Microsoft .NET Framework 4.8 Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4D94E3B0-1CC6-470F-814A-E842C12B151C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/33ce7103-7284-4a6b-9efc-a889c13bdcbb/67865eed54de0733aa605eebb4e3a10c675b4dc9bc5b5641c6734d3c9ac761a3/netfx_48mtpack.msi

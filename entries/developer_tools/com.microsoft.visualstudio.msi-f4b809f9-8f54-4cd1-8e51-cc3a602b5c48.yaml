@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f4b809f9-8f54-4cd1-8e51-cc3a602b5c48
+name: Microsoft Web Deploy 4.0
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F4B809F9-8F54-4CD1-8E51-CC3A602B5C48}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bed73383-3947-49c5-b1d0-5d4868d6b372/7b34ef985b516d8a6ebc1854200a5b916900df589d18dc4f62f9e7421a35f730/webdeploy_x86_en-US.msi

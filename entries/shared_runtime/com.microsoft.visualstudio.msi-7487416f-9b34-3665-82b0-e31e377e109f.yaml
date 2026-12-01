@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7487416f-9b34-3665-82b0-e31e377e109f
+name: Microsoft ASP.NET Core 5.0.17 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7487416F-9B34-3665-82B0-E31E377E109F}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/512d34e9-9511-444e-8124-e1a50e53ab07/d6f6c8067673365ec3e352d97c3a87c5544f2214d8070c10c112956eb6a8037e/aspnetcore-runtime-5.0.17-servicing.22215.7-win-x64.msi

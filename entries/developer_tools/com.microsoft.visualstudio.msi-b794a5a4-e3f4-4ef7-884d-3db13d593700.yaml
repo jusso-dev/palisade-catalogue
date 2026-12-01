@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b794a5a4-e3f4-4ef7-884d-3db13d593700
+name: vs_minshellinteroparm64msi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B794A5A4-E3F4-4EF7-884D-3DB13D593700}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/0fc728be9448cf57042ecac089e1ad57b0de3d5300d39966a708947f2e182c7a/Microsoft.VisualStudio.MinShell.Interop.arm64.Msi.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-88669592-2981-41b0-a38b-25cb6480abe9
+name: vstf_testagentpkg_x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{88669592-2981-41B0-A38B-25CB6480ABE9}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/792132c236e1a33c173e315782acc054050ffc27fe5f3e48dcb0eec62171e512/Microsoft.VisualStudio.TestTools.TestAgent.Msi.x64.msi

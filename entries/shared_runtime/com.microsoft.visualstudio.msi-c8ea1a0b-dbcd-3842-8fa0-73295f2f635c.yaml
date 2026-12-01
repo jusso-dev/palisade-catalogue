@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c8ea1a0b-dbcd-3842-8fa0-73295f2f635c
+name: Visual C++ Library CRT X86 Redist Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C8EA1A0B-DBCD-3842-8FA0-73295F2F635C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/ed5dc7b5c894d6bc8c5a843c4115a33926a7080406ede329132aee842ac965a2/VC_CRT.Redist.X86.msi

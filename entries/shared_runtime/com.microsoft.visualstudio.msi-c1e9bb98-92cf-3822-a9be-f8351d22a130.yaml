@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c1e9bb98-92cf-3822-a9be-f8351d22a130
+name: Microsoft ASP.NET Core 8.0.34 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C1E9BB98-92CF-3822-A9BE-F8351D22A130}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/4a784933959fea18c678537162668e6b82a0d54cbc826bd4363912e5bbc70f85/aspnetcore-runtime-8.0.34-servicing.26523.11-win-x64.msi

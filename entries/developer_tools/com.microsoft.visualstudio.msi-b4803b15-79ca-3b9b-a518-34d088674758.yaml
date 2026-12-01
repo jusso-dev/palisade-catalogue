@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b4803b15-79ca-3b9b-a518-34d088674758
+name: Visual C++ Compiler/Tools X86 Base Resource Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B4803B15-79CA-3B9B-A518-34D088674758}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/c65acd914380cb98324601001f1b17767a3cd1bb4733ec1f6807cc45e12a8d5a/VC_Tools.X86.Base.Res.msi
