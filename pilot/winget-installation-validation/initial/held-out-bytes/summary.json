@@ -1,0 +1,37 @@
+{
+  "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
+  "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "counts": {
+    "validations": 127,
+    "replayed": 103,
+    "unavailable": 9,
+    "seed_bytes_excluded": 15
+  },
+  "report": {
+    "catalogue_version": "0.2.0",
+    "observations": 112,
+    "matched": 69,
+    "ambiguous": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0,
+    "passed": false
+  },
+  "artifacts": {
+    "inventory.json.gz": {
+      "uncompressed_sha256": "b0ed60ca5d136b2ea5679d3286c3bfd3d40e99701921f2c63a921412b11a6020",
+      "compressed_sha256": "a70ea3a6970783c8fd133d13f8316eb05cf368eab8c13786baec11626fc21d5e"
+    },
+    "labels.json.gz": {
+      "uncompressed_sha256": "58e71ee870612262e31bcba6cf85fdc6857e78e19bd68db069e19e7a9223a78b",
+      "compressed_sha256": "3295ba65ff62586a7b65790707705d18ee53e40fa9eb95e3085313307b2d116c"
+    },
+    "report.json.gz": {
+      "uncompressed_sha256": "437d573302c0cf760e8aa528f1bc88ce42f9db7e1cda1b97d2ba99b972eb5c37",
+      "compressed_sha256": "5760f0a04ff6e2e58c150232f1caa2eec0690ed4d02505f3652e15348b8ea308"
+    },
+    "receipts.jsonl.gz": {
+      "uncompressed_sha256": "7017d75db3683eaf68186ae449638b79895eaaeded50b6809259b33b0918da12",
+      "compressed_sha256": "050c49e4eb8845f8fb0c39690276ef8e00b42dfedb673bd4adb44adce4f25d18"
+    }
+  }
+}
