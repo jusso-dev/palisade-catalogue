@@ -6,7 +6,7 @@ import subprocess
 from pathlib import Path
 
 
-def verify(evidence, package_id, path, pal, anchors):
+def verify(evidence, package_id, path, pal, anchors, manufacturers=None):
     candidates = [r for line in evidence.read_text(encoding="utf-8").splitlines()
                   if (r := json.loads(line))["id"] == package_id]
     if len(candidates) != 1:
@@ -16,7 +16,7 @@ def verify(evidence, package_id, path, pal, anchors):
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     if digest != row["sha256"]:
         raise ValueError("file does not match the recorded release digest")
-    if "bundle_sha256" in row:
+    if "payload_sha1" in row:
         with path.open("rb") as stream:
             if hashlib.file_digest(stream, "sha1").hexdigest() != row["payload_sha1"]:
                 raise ValueError("file differs from the payload in the signed SDK bootstrapper")
@@ -39,6 +39,11 @@ def verify(evidence, package_id, path, pal, anchors):
         check.update(upgrade_code=msi["upgrade_code"], product_code=msi["product_code"])
         if "discovery_package" in row or "bundle_package" in row:
             check.update(installer_product=msi["product_name"], version=msi["product_version"])
+        if manufacturers is not None:
+            recorded = json.loads(manufacturers.read_bytes())
+            names = [name for name, hashes in recorded.items() if digest in hashes]
+            if names != [msi.get("manufacturer")]:
+                raise ValueError("MSI Manufacturer differs from the independent registration evidence")
     elif row["kind"] == "signed_package":
         package = record["package"]["value"]
         if not package["signature_valid"]:
@@ -64,5 +69,6 @@ if __name__ == "__main__":
     parser.add_argument("--evidence", type=Path, default=Path(__file__).with_name("evidence.jsonl"))
     parser.add_argument("--pal", default="pal")
     parser.add_argument("--anchors", type=Path, required=True)
+    parser.add_argument("--manufacturers", type=Path, help="Check the signed MSI Manufacturer against this evidence")
     args = parser.parse_args()
-    verify(args.evidence, args.package_id, args.file, args.pal, args.anchors)
+    verify(args.evidence, args.package_id, args.file, args.pal, args.anchors, args.manufacturers)

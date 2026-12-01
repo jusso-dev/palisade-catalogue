@@ -1,0 +1,15 @@
+id: com.microsoft.dotnet.msi-0d1d51d2-5f87-429b-1a15-e4b4b5ff6ccf
+name: Microsoft .NET Runtime - 10.0.15 (x86)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- .NET runtime installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{0D1D51D2-5F87-429B-1A15-E4B4B5FF6CCF}'
+unassessed: true
+references:
+- https://builds.dotnet.microsoft.com/dotnet/Runtime/10.0.15/dotnet-runtime-10.0.15-win-x86.exe
+- https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/10.0/releases.json
