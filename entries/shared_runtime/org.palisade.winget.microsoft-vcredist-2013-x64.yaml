@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-vcredist-2013-x64
+name: Microsoft Visual C++ 2013 Redistributable (x64)
+vendor: Microsoft Corporation
+homepage: https://support.microsoft.com/en-us/help/4032938/update-for-visual-c-2013-redistributable-package
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: 84d8717a416c8c9e214c6e0dbd091860d8133f413bcff35673998f27bba084ca
+  products:
+  - Microsoft Visual C++ 2013 Redistributable (x64) - 12.0.40664
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2013/x64/12.0.40664.0/Microsoft.VCRedist.2013.x64.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2013/x64/12.0.40664.0/Microsoft.VCRedist.2013.x64.locale.en-US.yaml

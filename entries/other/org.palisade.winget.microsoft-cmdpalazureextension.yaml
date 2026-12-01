@@ -1,0 +1,15 @@
+id: org.palisade.winget.microsoft-cmdpalazureextension
+name: Azure extension for Command Palette
+vendor: Microsoft Corporation
+homepage: https://github.com/microsoft/CmdPalAzureExtension
+category: other
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: Microsoft.CmdPalAzureExtension_8wekyb3d8bbwe
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/CmdPalAzureExtension/0.200.174.0/Microsoft.CmdPalAzureExtension.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/CmdPalAzureExtension/0.200.174.0/Microsoft.CmdPalAzureExtension.locale.en-US.yaml

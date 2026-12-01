@@ -1,0 +1,16 @@
+id: org.palisade.winget.pdfsam-pdfsam
+name: PDFsam Basic
+vendor: Sober Lemur S.r.l.
+homepage: https://pdfsam.org/pdfsam-basic/
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DB40FA48-1629-11E2-9401-2F676188709B}'
+    publisher: Sober Lemur S.r.l.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PDFsam/PDFsam/6.0.11.0/PDFsam.PDFsam.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PDFsam/PDFsam/6.0.11.0/PDFsam.PDFsam.locale.en-US.yaml

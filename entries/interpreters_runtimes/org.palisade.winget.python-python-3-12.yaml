@@ -1,0 +1,17 @@
+id: org.palisade.winget.python-python-3-12
+name: Python 3.12
+vendor: Python Software Foundation
+homepage: https://www.python.org/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Python Software Foundation
+    tbs_hash: dcff12180e3ed199029f67086770e7678bef9156c9beaf5ce86d2616a0724241
+  products:
+  - Python 3.12.10 (64-bit)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Python/Python/3/12/3.12.10/Python.Python.3.12.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Python/Python/3/12/3.12.10/Python.Python.3.12.locale.en-US.yaml

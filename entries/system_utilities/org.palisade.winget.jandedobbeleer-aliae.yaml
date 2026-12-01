@@ -1,0 +1,15 @@
+id: org.palisade.winget.jandedobbeleer-aliae
+name: Aliae
+vendor: Jan Joris De Dobbeleer
+homepage: https://aliae.dev/
+category: system_utilities
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: aliae.cli_96v55e8n804z4
+    publisher: Jan Joris De Dobbeleer
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JanDeDobbeleer/Aliae/1.6.0/JanDeDobbeleer.Aliae.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JanDeDobbeleer/Aliae/1.6.0/JanDeDobbeleer.Aliae.locale.en-US.yaml

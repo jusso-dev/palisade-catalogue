@@ -1,0 +1,16 @@
+id: org.palisade.winget.delinea-delineaconnectionmanager
+name: Delinea Connection Manager
+vendor: Delinea Inc.
+homepage: https://docs.delinea.com/online-help/connection-manager/start.htm
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2C9B6482-0E2E-4584-83F0-432A62B05822}'
+    publisher: Delinea Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/DelineaConnectionManager/2.9.0.33/Delinea.DelineaConnectionManager.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/DelineaConnectionManager/2.9.0.33/Delinea.DelineaConnectionManager.locale.en-US.yaml

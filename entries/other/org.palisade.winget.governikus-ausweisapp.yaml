@@ -1,0 +1,14 @@
+id: org.palisade.winget.governikus-ausweisapp
+name: AusweisApp
+vendor: Governikus Software GmbH
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4EE0E467-EAB7-483E-AB45-87BD1DB6B037}'
+    publisher: Governikus Software GmbH
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Governikus/AusweisApp/2.6.3/Governikus.AusweisApp.installer.yaml

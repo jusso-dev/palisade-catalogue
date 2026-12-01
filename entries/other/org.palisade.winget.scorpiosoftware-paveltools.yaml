@@ -1,0 +1,16 @@
+id: org.palisade.winget.scorpiosoftware-paveltools
+name: Pavel Tools
+vendor: Scorpio Software LLC
+homepage: https://github.com/zodiacon/AllTools
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D337C641-B876-4103-8EFF-CF49FEDE1701}'
+    publisher: Scorpio Software LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/ScorpioSoftware/PavelTools/1.7.0/ScorpioSoftware.PavelTools.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/ScorpioSoftware/PavelTools/1.7.0/ScorpioSoftware.PavelTools.locale.en-US.yaml

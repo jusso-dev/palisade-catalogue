@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-servicefabricsdk
+name: Microsoft Azure Service Fabric SDK
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/en-us/azure/service-fabric/service-fabric-get-started
+category: developer_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{47294815-2B47-4AB5-B37E-6BECE57E8A03}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/ServiceFabricSDK/8.5.116/Microsoft.ServiceFabricSDK.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/ServiceFabricSDK/8.5.116/Microsoft.ServiceFabricSDK.locale.en-US.yaml

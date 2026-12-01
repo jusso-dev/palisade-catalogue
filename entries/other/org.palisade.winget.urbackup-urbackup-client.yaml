@@ -1,0 +1,16 @@
+id: org.palisade.winget.urbackup-urbackup-client
+name: UrBackup Client
+vendor: Infscape UG (haftungsbeschränkt)
+homepage: https://www.urbackup.org/download.html
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{87D7BB18-2091-4876-A8DE-0C47F7D2E052}'
+    publisher: Infscape UG (haftungsbeschränkt)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/UrBackup/UrBackup/Client/2.5.32/UrBackup.UrBackup.Client.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/UrBackup/UrBackup/Client/2.5.32/UrBackup.UrBackup.Client.locale.en-US.yaml

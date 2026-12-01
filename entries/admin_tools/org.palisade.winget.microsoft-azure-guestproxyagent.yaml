@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-azure-guestproxyagent
+name: Microsoft Azure Guest Proxy Agent
+vendor: Microsoft Corporation
+homepage: https://github.com/Azure/GuestProxyAgent
+category: admin_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D7A48F80-4E10-402A-9E28-13D528977691}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Azure/GuestProxyAgent/1.0.54/Microsoft.Azure.GuestProxyAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Azure/GuestProxyAgent/1.0.54/Microsoft.Azure.GuestProxyAgent.locale.en-US.yaml

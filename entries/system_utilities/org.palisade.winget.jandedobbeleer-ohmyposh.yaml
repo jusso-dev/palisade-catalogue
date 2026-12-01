@@ -1,0 +1,15 @@
+id: org.palisade.winget.jandedobbeleer-ohmyposh
+name: Oh My Posh
+vendor: Jan Joris De Dobbeleer
+homepage: https://ohmyposh.dev/
+category: system_utilities
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: ohmyposh.cli_96v55e8n804z4
+    publisher: Jan Joris De Dobbeleer
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.1/JanDeDobbeleer.OhMyPosh.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JanDeDobbeleer/OhMyPosh/33.4.1/JanDeDobbeleer.OhMyPosh.locale.en-US.yaml

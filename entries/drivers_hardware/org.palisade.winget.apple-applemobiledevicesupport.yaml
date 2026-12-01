@@ -1,0 +1,15 @@
+id: org.palisade.winget.apple-applemobiledevicesupport
+name: Apple Mobile Device Support
+vendor: Apple Inc.
+category: drivers_hardware
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5CF0656E-F3B8-11DB-BA81-804E56D89593}'
+    publisher: Apple Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Apple/AppleMobileDeviceSupport/19.4.0.10/Apple.AppleMobileDeviceSupport.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Apple/AppleMobileDeviceSupport/19.4.0.10/Apple.AppleMobileDeviceSupport.locale.en-US.yaml

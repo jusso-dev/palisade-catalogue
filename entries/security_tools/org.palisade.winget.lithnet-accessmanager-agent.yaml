@@ -1,0 +1,14 @@
+id: org.palisade.winget.lithnet-accessmanager-agent
+name: Lithnet Access Manager Agent
+vendor: Lithnet Pty Ltd
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{EEDECF4C-BABB-4AE0-9CB9-DC051FF1AE75}'
+    publisher: Lithnet Pty Ltd
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/l/Lithnet/AccessManager/Agent/3.1.1134.0/Lithnet.AccessManager.Agent.installer.yaml

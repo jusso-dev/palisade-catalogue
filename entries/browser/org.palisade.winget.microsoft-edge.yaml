@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-edge
+name: Microsoft Edge
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/en-us/edge
+category: browser
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{883C2625-37F7-357F-A0F4-DFAF391B2B9C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Edge/156.0.4314.58/Microsoft.Edge.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Edge/156.0.4314.58/Microsoft.Edge.locale.en-US.yaml

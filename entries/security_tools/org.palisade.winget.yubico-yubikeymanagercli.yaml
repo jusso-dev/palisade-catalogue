@@ -1,0 +1,16 @@
+id: org.palisade.winget.yubico-yubikeymanagercli
+name: YubiKey Manager CLI
+vendor: Yubico AB
+homepage: https://developers.yubico.com/yubikey-manager/Releases/yubikey-manager-5.4.0-win64.msi
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FBA0AB59-48D1-4050-82EB-ACAD31CF2239}'
+    publisher: Yubico AB
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/YubiKeyManagerCLI/5.9.2/Yubico.YubiKeyManagerCLI.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/YubiKeyManagerCLI/5.9.2/Yubico.YubiKeyManagerCLI.locale.en-US.yaml

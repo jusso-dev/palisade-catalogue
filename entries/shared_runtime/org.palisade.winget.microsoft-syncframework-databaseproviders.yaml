@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-syncframework-databaseproviders
+name: Microsoft Sync Framework Database Providers
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/download/details.aspx?id=19502
+category: shared_runtime
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7E171EA1-3692-4F14-915C-E73318B8C6E0}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SyncFramework/DatabaseProviders/3.1.1648.0/Microsoft.SyncFramework.DatabaseProviders.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SyncFramework/DatabaseProviders/3.1.1648.0/Microsoft.SyncFramework.DatabaseProviders.locale.en-US.yaml

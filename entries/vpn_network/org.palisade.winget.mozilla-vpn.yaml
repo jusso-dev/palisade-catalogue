@@ -1,0 +1,16 @@
+id: org.palisade.winget.mozilla-vpn
+name: Mozilla VPN
+vendor: Mozilla Corporation
+homepage: https://www.mozilla.org/en-US/products/vpn/
+category: vpn_network
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{ABD1AA2B-11D7-4C4D-85EE-CC987D82A443}'
+    publisher: Mozilla Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Mozilla/VPN/2.40.1/Mozilla.VPN.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Mozilla/VPN/2.40.1/Mozilla.VPN.locale.en-US.yaml

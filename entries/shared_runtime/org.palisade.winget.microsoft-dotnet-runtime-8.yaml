@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-dotnet-runtime-8
+name: Microsoft .NET Runtime 8.0
+vendor: .NET
+homepage: https://dotnet.microsoft.com
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: .NET
+    tbs_hash: 3560608b4aa1bd46c410f31b9c69f238a1dcc81aa59bcc3b72f65e4c29a034b5
+  products:
+  - Microsoft .NET Runtime - 8.0.34 (x64)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/8/8.0.34/Microsoft.DotNet.Runtime.8.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/8/8.0.34/Microsoft.DotNet.Runtime.8.locale.en-US.yaml

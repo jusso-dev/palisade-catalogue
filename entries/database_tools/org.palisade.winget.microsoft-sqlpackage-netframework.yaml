@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-sqlpackage-netframework
+name: Microsoft SqlPackage for .NET Framework
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/en-us/sql/tools/sqlpackage/release-notes-sqlpackage
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5681AA3B-6F0A-42E5-8D39-0D7C4A3627CE}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SqlPackage/NETFramework/170.5.96/Microsoft.SqlPackage.NETFramework.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SqlPackage/NETFramework/170.5.96/Microsoft.SqlPackage.NETFramework.locale.en-US.yaml

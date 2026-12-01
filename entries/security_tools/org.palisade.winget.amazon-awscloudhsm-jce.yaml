@@ -1,0 +1,16 @@
+id: org.palisade.winget.amazon-awscloudhsm-jce
+name: AWS CloudHSM JCE
+vendor: Amazon Web Services, Inc.
+homepage: https://docs.aws.amazon.com/cloudhsm/latest/userguide/latest-releases.html
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{875873CD-C356-473F-93F4-BDAF6154AB11}'
+    publisher: Amazon Web Services, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AWSCloudHSM/JCE/5.18.1/Amazon.AWSCloudHSM.JCE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AWSCloudHSM/JCE/5.18.1/Amazon.AWSCloudHSM.JCE.locale.en-US.yaml

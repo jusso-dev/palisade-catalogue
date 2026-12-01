@@ -1,0 +1,16 @@
+id: org.palisade.winget.amazon-awscloudhsm-ksp
+name: AWS CloudHSM KSP
+vendor: Amazon Web Services, Inc.
+homepage: https://docs.aws.amazon.com/cloudhsm/latest/userguide/latest-releases.html
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4DEF2B42-B49B-47F2-BAD2-E2F27D477474}'
+    publisher: Amazon Web Services, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AWSCloudHSM/KSP/5.18.1/Amazon.AWSCloudHSM.KSP.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AWSCloudHSM/KSP/5.18.1/Amazon.AWSCloudHSM.KSP.locale.en-US.yaml

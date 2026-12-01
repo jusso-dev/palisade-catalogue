@@ -1,0 +1,15 @@
+id: org.palisade.winget.martona-mstsfence
+name: mstsfence
+vendor: Marton Anka
+homepage: https://github.com/martona/mstsfence
+category: remote_access
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: MartonAnka.mstsfence_k7d8219edqwtj
+    publisher: Marton Anka
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/martona/mstsfence/0.2.0.10/martona.mstsfence.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/martona/mstsfence/0.2.0.10/martona.mstsfence.locale.en-US.yaml

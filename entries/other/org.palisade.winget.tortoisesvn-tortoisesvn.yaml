@@ -1,0 +1,16 @@
+id: org.palisade.winget.tortoisesvn-tortoisesvn
+name: TortoiseSVN
+vendor: Open Source Developer Stefan Kueng
+homepage: https://tortoisesvn.net/downloads.html
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{6113DD64-FD87-491A-9D05-0D1749DF7E18}'
+    publisher: Open Source Developer Stefan Kueng
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TortoiseSVN/TortoiseSVN/1.15.0.29830/TortoiseSVN.TortoiseSVN.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TortoiseSVN/TortoiseSVN/1.15.0.29830/TortoiseSVN.TortoiseSVN.locale.en-US.yaml

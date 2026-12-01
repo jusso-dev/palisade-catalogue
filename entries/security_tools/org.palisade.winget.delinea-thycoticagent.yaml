@@ -1,0 +1,16 @@
+id: org.palisade.winget.delinea-thycoticagent
+name: Delinea Privilege Manager Agent
+vendor: Delinea Inc.
+homepage: https://docs.delinea.com/online-help/privilege-manager/install/sw-downloads.htm
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{60306BC4-455F-4F5F-A280-3FA0635ED535}'
+    publisher: Delinea Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticAgent/13.0.2064/Delinea.ThycoticAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticAgent/13.0.2064/Delinea.ThycoticAgent.locale.en-US.yaml

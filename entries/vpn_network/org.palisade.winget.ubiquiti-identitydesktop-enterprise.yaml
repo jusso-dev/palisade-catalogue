@@ -1,0 +1,16 @@
+id: org.palisade.winget.ubiquiti-identitydesktop-enterprise
+name: Identity Desktop Enterprise
+vendor: UBIQUITI INC.
+homepage: https://ui.com/eu/en/identity
+category: vpn_network
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{AFDC9E2E-9183-45E7-A0E7-4EE168ED1613}'
+    publisher: UBIQUITI INC.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/Ubiquiti/IdentityDesktop/Enterprise/0.92.0/Ubiquiti.IdentityDesktop.Enterprise.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/Ubiquiti/IdentityDesktop/Enterprise/0.92.0/Ubiquiti.IdentityDesktop.Enterprise.locale.en-US.yaml

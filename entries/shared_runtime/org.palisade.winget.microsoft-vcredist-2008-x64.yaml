@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-vcredist-2008-x64
+name: Microsoft Visual C++ 2008 Redistributable - x64
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/en-US/download/details.aspx?id=26368
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: 7d59fc7e45383fd2fff52a29076ba48ada89bca48b5bf046e15a5928156031b1
+  products:
+  - Microsoft Visual C++ 2008 Redistributable
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2008/x64/9.0.30729.6161/Microsoft.VCRedist.2008.x64.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2008/x64/9.0.30729.6161/Microsoft.VCRedist.2008.x64.locale.en-US.yaml

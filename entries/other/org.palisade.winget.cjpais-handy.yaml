@@ -1,0 +1,16 @@
+id: org.palisade.winget.cjpais-handy
+name: Handy
+vendor: YNYNG LLC
+homepage: https://github.com/cjpais/Handy
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8E65DA3A-ECE4-546A-AAB9-4F44A7390EC6}'
+    publisher: YNYNG LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/cjpais/Handy/0.10.2/cjpais.Handy.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/cjpais/Handy/0.10.2/cjpais.Handy.locale.en-US.yaml

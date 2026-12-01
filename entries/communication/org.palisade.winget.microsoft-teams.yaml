@@ -1,0 +1,15 @@
+id: org.palisade.winget.microsoft-teams
+name: Microsoft Teams
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/microsoft-teams/group-chat-software
+category: communication
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: MSTeams_8wekyb3d8bbwe
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Teams/26304.1207.5384.858/Microsoft.Teams.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Teams/26304.1207.5384.858/Microsoft.Teams.locale.en-US.yaml

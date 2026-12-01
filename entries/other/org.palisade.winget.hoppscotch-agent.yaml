@@ -1,0 +1,16 @@
+id: org.palisade.winget.hoppscotch-agent
+name: Hoppscotch Agent
+vendor: HOPPSCOTCH LIMITED
+homepage: https://github.com/hoppscotch/hoppscotch
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{82274675-D527-52CD-9C31-CCCAAFACA231}'
+    publisher: HOPPSCOTCH LIMITED
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/hoppscotch/agent/0.1.18/hoppscotch.agent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/hoppscotch/agent/0.1.18/hoppscotch.agent.locale.en-US.yaml

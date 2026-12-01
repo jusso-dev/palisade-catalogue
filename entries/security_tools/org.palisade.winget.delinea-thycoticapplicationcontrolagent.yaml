@@ -1,0 +1,16 @@
+id: org.palisade.winget.delinea-thycoticapplicationcontrolagent
+name: Thycotic Application Control Agent
+vendor: Delinea Inc.
+homepage: https://docs.delinea.com/online-help/privilege-manager/install/sw-downloads.htm
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3A30BD3D-7C14-428C-BE4B-38C6750EBE8F}'
+    publisher: Delinea Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticApplicationControlAgent/13.0.2064/Delinea.ThycoticApplicationControlAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticApplicationControlAgent/13.0.2064/Delinea.ThycoticApplicationControlAgent.locale.en-US.yaml

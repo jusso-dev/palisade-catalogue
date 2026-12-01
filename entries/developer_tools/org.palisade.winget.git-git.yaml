@@ -1,0 +1,17 @@
+id: org.palisade.winget.git-git
+name: Git
+vendor: Johannes Schindelin
+homepage: https://gitforwindows.org/
+category: developer_tools
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Johannes Schindelin
+    tbs_hash: 70a3c2007986a84b1acdd84721e93565d5ab881d609f537a0407eebbe7046865
+  products:
+  - Git
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Git/Git/2.56.1/Git.Git.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Git/Git/2.56.1/Git.Git.locale.en-US.yaml

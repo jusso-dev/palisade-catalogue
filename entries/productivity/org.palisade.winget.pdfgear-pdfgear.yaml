@@ -1,0 +1,16 @@
+id: org.palisade.winget.pdfgear-pdfgear
+name: PDFgear
+vendor: PDF GEAR TECH PTE. LTD.
+category: productivity
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: PDF GEAR TECH PTE. LTD.
+    tbs_hash: 8dfff71b813bd522e840aadc704cde477620fda04a7e32ae54895ccd0f548b71
+  products:
+  - PDFgear
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PDFgear/PDFgear/3.0.1/PDFgear.PDFgear.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PDFgear/PDFgear/3.0.1/PDFgear.PDFgear.locale.en-US.yaml

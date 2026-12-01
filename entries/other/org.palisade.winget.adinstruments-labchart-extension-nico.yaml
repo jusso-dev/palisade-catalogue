@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-extension-nico
+name: ADInstruments Non-Invasive Cardiac Output
+vendor: ADInstruments NZ Limited
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2E9C6AD1-D4A8-4AA4-82BA-8CD536477B9D}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Extension/NICO/2.0.0400/ADInstruments.LabChart.Extension.NICO.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Extension/NICO/2.0.0400/ADInstruments.LabChart.Extension.NICO.locale.en-US.yaml

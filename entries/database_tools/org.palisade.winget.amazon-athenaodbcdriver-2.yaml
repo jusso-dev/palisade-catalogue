@@ -1,0 +1,16 @@
+id: org.palisade.winget.amazon-athenaodbcdriver-2
+name: Amazon Athena ODBC Driver
+vendor: Amazon Web Services, Inc.
+homepage: https://docs.aws.amazon.com/athena/latest/ug/odbc-v2-driver.html
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{642E5C7F-9B28-4354-B8F9-F5AA08956856}'
+    publisher: Amazon Web Services, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AthenaODBCDriver/2/2.6.0.0/Amazon.AthenaODBCDriver.2.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/AthenaODBCDriver/2/2.6.0.0/Amazon.AthenaODBCDriver.2.locale.en-US.yaml

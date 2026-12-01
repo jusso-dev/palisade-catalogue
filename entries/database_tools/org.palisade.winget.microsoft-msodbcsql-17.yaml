@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-msodbcsql-17
+name: Microsoft ODBC Driver 17 for SQL Server
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/sql/connect/odbc/microsoft-odbc-driver-for-sql-server
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0123A210-9B73-46E7-B5CE-7F33630300E7}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/msodbcsql/17/17.11.1.1/Microsoft.msodbcsql.17.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/msodbcsql/17/17.11.1.1/Microsoft.msodbcsql.17.locale.en-US.yaml

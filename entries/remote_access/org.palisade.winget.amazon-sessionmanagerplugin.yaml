@@ -1,0 +1,17 @@
+id: org.palisade.winget.amazon-sessionmanagerplugin
+name: Session Manager Plugin
+vendor: Amazon Web Services, Inc.
+homepage: https://docs.aws.amazon.com/systems-manager/latest/userguide/session-manager-working-with-install-plugin.html
+category: remote_access
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Amazon Web Services, Inc.
+    tbs_hash: a39b7229fae2675220fa33377fd6d1a6b966a5f820642a6a210bf97b0205edd5
+  products:
+  - Session Manager Plugin
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/SessionManagerPlugin/1.2.896.0/Amazon.SessionManagerPlugin.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/SessionManagerPlugin/1.2.896.0/Amazon.SessionManagerPlugin.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.netsdk-s3browser
+name: CS Browser
+vendor: Netsdk Software FZE
+homepage: https://s3browser.com/
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BAF370C1-AA5D-4F14-BF2F-0AAB0675ADCA}'
+    publisher: Netsdk Software FZE
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/n/Netsdk/S3Browser/13.6.9/Netsdk.S3Browser.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/n/Netsdk/S3Browser/13.6.9/Netsdk.S3Browser.locale.en-US.yaml

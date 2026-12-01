@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-module-ecganalysis
+name: ADInstruments ECG Analysis
+vendor: ADInstruments NZ Limited
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2103D9FD-5213-40AD-8538-CCAABE6FF931}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/ECGAnalysis/3.0.0400/ADInstruments.LabChart.Module.ECGAnalysis.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/ECGAnalysis/3.0.0400/ADInstruments.LabChart.Module.ECGAnalysis.locale.en-US.yaml

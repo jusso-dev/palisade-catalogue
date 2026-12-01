@@ -1,0 +1,15 @@
+id: org.palisade.winget.dalux-dalux
+name: Dalux
+vendor: Dalux ApS
+homepage: https://www.dalux.com/dalux-build-windows-app/
+category: other
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: Dalux_krzmpgdwb7m18
+    publisher: Dalux ApS
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Dalux/Dalux/4.1.9796.26818/Dalux.Dalux.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Dalux/Dalux/4.1.9796.26818/Dalux.Dalux.locale.en-US.yaml

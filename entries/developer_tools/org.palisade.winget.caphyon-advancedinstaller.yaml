@@ -1,0 +1,16 @@
+id: org.palisade.winget.caphyon-advancedinstaller
+name: Advanced Installer
+vendor: Caphyon SRL
+homepage: https://www.advancedinstaller.com/
+category: developer_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0468B821-8AD9-46E7-8BB5-65FBE3955791}'
+    publisher: Caphyon SRL
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/Caphyon/AdvancedInstaller/24.2.1/Caphyon.AdvancedInstaller.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/Caphyon/AdvancedInstaller/24.2.1/Caphyon.AdvancedInstaller.locale.en-US.yaml

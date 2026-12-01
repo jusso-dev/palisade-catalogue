@@ -1,0 +1,15 @@
+id: org.palisade.winget.relmer-casso
+name: Casso
+vendor: Robert Elmer
+homepage: https://github.com/relmer/Casso
+category: other
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: relmer.Casso_cbzq8vn69t5ht
+    publisher: Robert Elmer
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/r/relmer/Casso/1.26.0/relmer.Casso.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/r/relmer/Casso/1.26.0/relmer.Casso.locale.en-US.yaml

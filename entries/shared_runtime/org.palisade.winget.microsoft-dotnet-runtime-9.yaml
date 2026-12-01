@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-dotnet-runtime-9
+name: Microsoft .NET Runtime 9.0
+vendor: .NET
+homepage: https://dotnet.microsoft.com
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: .NET
+    tbs_hash: 84f416c7c37195a324dd80751ff51995878e44b3d1aa3c4ecd26b9aa83bbdd27
+  products:
+  - Microsoft .NET Runtime - 9.0.23 (x64)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/9/9.0.23/Microsoft.DotNet.Runtime.9.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/9/9.0.23/Microsoft.DotNet.Runtime.9.locale.en-US.yaml

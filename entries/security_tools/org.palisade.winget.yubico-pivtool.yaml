@@ -1,0 +1,16 @@
+id: org.palisade.winget.yubico-pivtool
+name: Yubico PIV Tool
+vendor: Yubico AB
+homepage: https://developers.yubico.com/yubico-piv-tool/
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E4F980C4-5DD5-4D39-95B7-C6362AE65BE8}'
+    publisher: Yubico AB
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/PIVTool/2.7.3/Yubico.PIVTool.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/PIVTool/2.7.3/Yubico.PIVTool.locale.en-US.yaml

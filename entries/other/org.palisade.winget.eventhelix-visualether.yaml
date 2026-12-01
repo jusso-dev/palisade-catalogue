@@ -1,0 +1,16 @@
+id: org.palisade.winget.eventhelix-visualether
+name: VisualEther
+vendor: EventHelix.com Inc.
+homepage: https://www.eventhelix.com/visualether
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7A3B8E2F-1C4D-4F6A-9E5B-2D8C7F0A1B3E}'
+    publisher: EventHelix.com Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EventHelix/VisualEther/9.1.4/EventHelix.VisualEther.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EventHelix/VisualEther/9.1.4/EventHelix.VisualEther.locale.en-US.yaml

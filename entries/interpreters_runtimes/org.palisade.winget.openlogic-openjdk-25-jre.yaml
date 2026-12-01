@@ -1,0 +1,16 @@
+id: org.palisade.winget.openlogic-openjdk-25-jre
+name: OpenLogic-OpenJDK JRE with Hotspot 25
+vendor: Perforce Software, Inc.
+homepage: https://www.openlogic.com/openjdk-downloads
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8C2EA2FD-47CB-4A5C-BBC1-CAF79151FC19}'
+    publisher: Perforce Software, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/OpenLogic/OpenJDK/25/JRE/25.0.5.8/OpenLogic.OpenJDK.25.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/OpenLogic/OpenJDK/25/JRE/25.0.5.8/OpenLogic.OpenJDK.25.JRE.locale.en-US.yaml

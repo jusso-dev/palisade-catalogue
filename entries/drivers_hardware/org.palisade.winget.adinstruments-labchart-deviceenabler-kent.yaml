@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-deviceenabler-kent
+name: ADInstruments Kent
+vendor: ADInstruments NZ Limited
+category: drivers_hardware
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{119BB63D-AC75-4E80-8B36-0621BC842908}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/DeviceEnabler/Kent/2.0.0400/ADInstruments.LabChart.DeviceEnabler.Kent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/DeviceEnabler/Kent/2.0.0400/ADInstruments.LabChart.DeviceEnabler.Kent.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.nefarius-dshidmini
+name: DsHidMini
+vendor: Nefarius Software Solutions e.U.
+homepage: https://github.com/nefarius/DsHidMini
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{25784100-B9AA-4205-8D54-CA53717F6AC5}'
+    publisher: Nefarius Software Solutions e.U.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/n/Nefarius/DsHidMini/3.28.0/Nefarius.DsHidMini.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/n/Nefarius/DsHidMini/3.28.0/Nefarius.DsHidMini.locale.en-US.yaml

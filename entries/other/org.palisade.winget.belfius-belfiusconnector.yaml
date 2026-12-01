@@ -1,0 +1,16 @@
+id: org.palisade.winget.belfius-belfiusconnector
+name: BelfiusConnector
+vendor: Trust1Team BV
+homepage: https://doccenter.belfius.be/doccenter/en/help/themas/BelfiusCardreaderConnector/index.aspx
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C14F1609-DD32-43A9-AC1F-CE5776136F80}'
+    publisher: Trust1Team BV
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Belfius/BelfiusConnector/3.7.18/Belfius.BelfiusConnector.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Belfius/BelfiusConnector/3.7.18/Belfius.BelfiusConnector.locale.en-US.yaml

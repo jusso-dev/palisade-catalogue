@@ -1,0 +1,15 @@
+id: org.palisade.winget.box-boxsync
+name: Box Sync
+vendor: Box, Inc.
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{85BBBEAD-4933-4BC5-8008-FD0A6F8170A7}'
+    publisher: Box, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Box/BoxSync/4.0.8131.0/Box.BoxSync.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Box/BoxSync/4.0.8131.0/Box.BoxSync.locale.en-US.yaml

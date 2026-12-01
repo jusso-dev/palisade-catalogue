@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-msodbcsql-11
+name: Microsoft ODBC Driver 11 for SQL Server
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/sql/connect/odbc/microsoft-odbc-driver-for-sql-server
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DCEDCFEA-88F1-44A9-9FF4-96AB49951FBF}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/msodbcsql/11/12.2.5543.11/Microsoft.msodbcsql.11.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/msodbcsql/11/12.2.5543.11/Microsoft.msodbcsql.11.locale.en-US.yaml

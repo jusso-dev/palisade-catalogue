@@ -1,0 +1,16 @@
+id: org.palisade.winget.zoom-zoom
+name: Zoom Workplace
+vendor: Zoom Communications, Inc.
+homepage: https://zoom.us/
+category: communication
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C819B794-A45C-4F27-9860-0C86492A52CC}'
+    publisher: Zoom Communications, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/z/Zoom/Zoom/7.2.51704/Zoom.Zoom.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/z/Zoom/Zoom/7.2.51704/Zoom.Zoom.locale.en-US.yaml

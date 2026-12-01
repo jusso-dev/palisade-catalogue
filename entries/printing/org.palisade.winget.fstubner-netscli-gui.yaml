@@ -1,0 +1,16 @@
+id: org.palisade.winget.fstubner-netscli-gui
+name: NetsCLI Desktop
+vendor: Open Source Developer Felix Stubner
+homepage: https://netscli.com/
+category: printing
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BFDB2119-9252-5E55-92CC-74A449F2582E}'
+    publisher: Open Source Developer Felix Stubner
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/f/fstubner/netscli/gui/0.3.4/fstubner.netscli.gui.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/f/fstubner/netscli/gui/0.3.4/fstubner.netscli.gui.locale.en-US.yaml

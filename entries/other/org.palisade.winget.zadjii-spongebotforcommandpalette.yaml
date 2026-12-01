@@ -1,0 +1,15 @@
+id: org.palisade.winget.zadjii-spongebotforcommandpalette
+name: SpongeBot for Command Palette
+vendor: Michael Griese
+homepage: https://github.com/zadjii/CmdPalExtensions
+category: other
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: SpongeBot_1ncszaap3xyd4
+    publisher: Michael Griese
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/z/zadjii/SpongeBotForCommandPalette/0.0.1.0/zadjii.SpongeBotForCommandPalette.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/z/zadjii/SpongeBotForCommandPalette/0.0.1.0/zadjii.SpongeBotForCommandPalette.locale.en-US.yaml

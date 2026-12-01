@@ -1,0 +1,16 @@
+id: org.palisade.winget.greynut-luxafor
+name: Luxafor
+vendor: Sabiedrība ar ierobežotu atbildību "Greynut"
+homepage: https://www.luxaformanual.com/
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1D14AFF5-D56A-4E96-A7ED-7CDE12E38A63}'
+    publisher: Sabiedrība ar ierobežotu atbildību "Greynut"
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Greynut/Luxafor/2.9.3.2/Greynut.Luxafor.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Greynut/Luxafor/2.9.3.2/Greynut.Luxafor.locale.en-US.yaml

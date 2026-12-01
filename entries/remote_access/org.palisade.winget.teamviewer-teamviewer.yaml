@@ -1,0 +1,17 @@
+id: org.palisade.winget.teamviewer-teamviewer
+name: TeamViewer
+vendor: TeamViewer Germany GmbH
+homepage: https://www.teamviewer.com/en/download/windows/
+category: remote_access
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: TeamViewer Germany GmbH
+    tbs_hash: f0c6701cce0068275cdb9dcfb659bfd9094a44dfeea221b15883b149c5aa3684
+  products:
+  - TeamViewer
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TeamViewer/TeamViewer/15.83.7/TeamViewer.TeamViewer.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TeamViewer/TeamViewer/15.83.7/TeamViewer.TeamViewer.locale.en-US.yaml

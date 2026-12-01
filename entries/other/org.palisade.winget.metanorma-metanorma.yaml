@@ -1,0 +1,16 @@
+id: org.palisade.winget.metanorma-metanorma
+name: Metanorma
+vendor: Ribose Limited
+homepage: https://github.com/metanorma/packed-mn
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{57CE2E16-2EA0-4B1C-AD8F-7E66F82D0EAA}'
+    publisher: Ribose Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Metanorma/Metanorma/1.18.9/Metanorma.Metanorma.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Metanorma/Metanorma/1.18.9/Metanorma.Metanorma.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.hol-guard
+name: HOL Guard
+vendor: Moonscape Labs Inc
+homepage: https://hol.org/guard
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B1345654-D939-579D-B487-BD76E62BF957}'
+    publisher: Moonscape Labs Inc
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/HOL/Guard/3.0.92/HOL.Guard.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/HOL/Guard/3.0.92/HOL.Guard.locale.en-US.yaml

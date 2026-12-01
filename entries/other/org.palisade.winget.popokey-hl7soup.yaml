@@ -1,0 +1,16 @@
+id: org.palisade.winget.popokey-hl7soup
+name: HL7 Soup
+vendor: Popokey Limited
+homepage: https://www.hl7soup.com/download.html
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{42F51149-B397-4846-B2C5-8676151E3549}'
+    publisher: Popokey Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Popokey/HL7Soup/4.0.0.0/Popokey.HL7Soup.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Popokey/HL7Soup/4.0.0.0/Popokey.HL7Soup.locale.en-US.yaml

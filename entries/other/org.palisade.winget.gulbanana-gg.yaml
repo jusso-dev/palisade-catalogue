@@ -1,0 +1,14 @@
+id: org.palisade.winget.gulbanana-gg
+name: GG
+vendor: Agile Computing Pty Ltd
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{844B62C2-EEA8-51C9-BE40-022DF07E1022}'
+    publisher: Agile Computing Pty Ltd
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/gulbanana/gg/0.46.0/gulbanana.gg.installer.yaml

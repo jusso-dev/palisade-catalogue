@@ -1,0 +1,16 @@
+id: org.palisade.winget.epicgames-lore
+name: Lore
+vendor: Epic Games Inc.
+homepage: https://lore.org/
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5E168163-CA1F-4765-AA60-1E3CFEF7C826}'
+    publisher: Epic Games Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EpicGames/Lore/0.14.0/EpicGames.Lore.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EpicGames/Lore/0.14.0/EpicGames.Lore.locale.en-US.yaml

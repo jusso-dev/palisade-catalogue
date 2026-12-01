@@ -1,0 +1,13 @@
+id: org.palisade.winget.microsoft-outlook
+name: Outlook for Windows
+vendor: Microsoft Corporation
+category: communication
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: Microsoft.OutlookForWindows_8wekyb3d8bbwe
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Outlook/1.2026.1026.100/Microsoft.Outlook.installer.yaml

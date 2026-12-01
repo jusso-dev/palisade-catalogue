@@ -1,0 +1,15 @@
+id: org.palisade.winget.michaeljolley-randomdadjokesforcmdpal
+name: Random Dad Joke extension for Command Palette
+vendor: Michael Jolley
+homepage: https://github.com/michaeljolley/CmdPalExtensions
+category: other
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: MichaelJolley.CmdPalRandomDadJokeExtension_gxczsc7ky1erp
+    publisher: Michael Jolley
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MichaelJolley/RandomDadJokesForCmdPal/0.2.0/MichaelJolley.RandomDadJokesForCmdPal.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MichaelJolley/RandomDadJokesForCmdPal/0.2.0/MichaelJolley.RandomDadJokesForCmdPal.locale.en-US.yaml

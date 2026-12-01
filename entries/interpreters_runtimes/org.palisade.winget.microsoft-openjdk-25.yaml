@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-openjdk-25
+name: Microsoft Build of OpenJDK with Hotspot 25
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/openjdk
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9DA4BE12-C58B-3DE4-C047-AF46365065FC}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/OpenJDK/25/25.0.5.103/Microsoft.OpenJDK.25.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/OpenJDK/25/25.0.5.103/Microsoft.OpenJDK.25.locale.en-US.yaml

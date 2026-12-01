@@ -1,0 +1,17 @@
+id: org.palisade.winget.delinea-thycoticdirectoryservicesagent
+name: Thycotic Directory Services Agent
+vendor: Delinea Inc.
+homepage: https://docs.delinea.com/online-help/privilege-manager/install/sw-downloads.htm
+category: security_tools
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Delinea Inc.
+    tbs_hash: c3ab08bbe5a3c0e76cddacd4aa9feaba1ed3fa51639979bb669516e62ca1f040
+  products:
+  - Privilege Manager Agents Directory Services Agent
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticDirectoryServicesAgent/13.0.2064/Delinea.ThycoticDirectoryServicesAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/Delinea/ThycoticDirectoryServicesAgent/13.0.2064/Delinea.ThycoticDirectoryServicesAgent.locale.en-US.yaml

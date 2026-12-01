@@ -1,0 +1,16 @@
+id: org.palisade.winget.portnox-agentp
+name: Portnox AgentP
+vendor: Portnox Security LLC
+homepage: https://clear.portnox.com/agentinstall
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C2818A05-21F3-42C9-9292-8AA62A943701}'
+    publisher: Portnox Security LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Portnox/AgentP/1.1.360/Portnox.AgentP.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Portnox/AgentP/1.1.360/Portnox.AgentP.locale.en-US.yaml

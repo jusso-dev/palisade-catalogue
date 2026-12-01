@@ -1,0 +1,16 @@
+id: org.palisade.winget.google-iapdesktop
+name: IAP Desktop
+vendor: Google LLC
+homepage: https://github.com/GoogleCloudPlatform/iap-desktop
+category: remote_access
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8077382C-6B47-11EA-BC55-0242AC130003}'
+    publisher: Google LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/IAPDesktop/2.51.1839/Google.IAPDesktop.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/IAPDesktop/2.51.1839/Google.IAPDesktop.locale.en-US.yaml

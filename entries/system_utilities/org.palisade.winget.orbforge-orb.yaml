@@ -1,0 +1,15 @@
+id: org.palisade.winget.orbforge-orb
+name: Orb
+vendor: Orb Forge Inc
+homepage: https://orb.net/get-orb/windows
+category: system_utilities
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: Orb_rwe8ryttnqs9e
+    publisher: Orb Forge Inc
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/OrbForge/Orb/1.7.1.0/OrbForge.Orb.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/OrbForge/Orb/1.7.1.0/OrbForge.Orb.locale.en-US.yaml

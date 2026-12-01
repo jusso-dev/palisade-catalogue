@@ -1,0 +1,16 @@
+id: org.palisade.winget.azul-icedtea-web
+name: IcedTea-Web
+vendor: Azul Systems, Inc.
+homepage: https://www.azul.com/products/components/icedtea-web/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FF98DE21-A283-40BE-B0A5-74A6A4219DE8}'
+    publisher: Azul Systems, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Azul/IcedTea-Web/1.8.8.0/Azul.IcedTea-Web.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Azul/IcedTea-Web/1.8.8.0/Azul.IcedTea-Web.locale.en-US.yaml

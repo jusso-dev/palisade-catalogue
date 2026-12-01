@@ -1,0 +1,16 @@
+id: org.palisade.winget.kutasoftware-infinitealgebra1
+name: Infinite Algebra 1
+vendor: Kuta Software LLC
+homepage: https://www.kutasoftware.com/trial.html
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{A55F9EDC-82D0-4CD5-8D8A-85F86CD55C54}'
+    publisher: Kuta Software LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KutaSoftware/InfiniteAlgebra1/3.26.12/KutaSoftware.InfiniteAlgebra1.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KutaSoftware/InfiniteAlgebra1/3.26.12/KutaSoftware.InfiniteAlgebra1.locale.en-US.yaml

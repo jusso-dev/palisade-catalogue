@@ -1,0 +1,16 @@
+id: org.palisade.winget.ibm-semeru-18-jre
+name: IBM Semeru Runtime Open Edition (JRE) 18
+vendor: International Business Machines Corporation
+homepage: https://developer.ibm.com/languages/java/semeru-runtimes/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F97EE472-74B6-0EB5-7F81-CC976178B668}'
+    publisher: International Business Machines Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/i/IBM/Semeru/18/JRE/18.0.2.9/IBM.Semeru.18.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/i/IBM/Semeru/18/JRE/18.0.2.9/IBM.Semeru.18.JRE.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-vcredist-2012-x64
+name: Microsoft Visual C++ 2012 Redistributable (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: 0e13bdde14e65abe3b7c720d779c2b79e2f40ee44d26da1f62dd305b88bb0783
+  products:
+  - Microsoft Visual C++ 2012 Redistributable (x64) - 11.0.61030
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2012/x64/11.0.61030.0/Microsoft.VCRedist.2012.x64.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2012/x64/11.0.61030.0/Microsoft.VCRedist.2012.x64.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.sap-sapmachine-27-jre
+name: SapMachine 27 JRE
+vendor: SapMachine (SAP SE)
+homepage: https://sap.github.io/SapMachine/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{49D6C625-9661-4E01-9C71-6C1D72DBAC8D}'
+    publisher: SapMachine (SAP SE)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SAP/SapMachine/27/JRE/27.0.1.256/SAP.SapMachine.27.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SAP/SapMachine/27/JRE/27.0.1.256/SAP.SapMachine.27.JRE.locale.en-US.yaml

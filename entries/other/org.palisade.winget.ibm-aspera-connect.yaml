@@ -1,0 +1,15 @@
+id: org.palisade.winget.ibm-aspera-connect
+name: IBM Aspera Connect
+vendor: International Business Machines Corporation
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D3EA3A8C-F467-4CE0-8624-446ADD45FF08}'
+    publisher: International Business Machines Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/i/IBM/Aspera/Connect/4.2.15.870/IBM.Aspera.Connect.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/i/IBM/Aspera/Connect/4.2.15.870/IBM.Aspera.Connect.locale.en-US.yaml

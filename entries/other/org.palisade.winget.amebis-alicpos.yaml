@@ -1,0 +1,15 @@
+id: org.palisade.winget.amebis-alicpos
+name: Amebis Licence Proxy
+vendor: Amebis, d. o. o., Kamnik
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C9CE5E48-43A1-4308-9BBA-15ECBB58AC1E}'
+    publisher: Amebis, d. o. o., Kamnik
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amebis/ALicPos/3.4.0/Amebis.ALicPos.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amebis/ALicPos/3.4.0/Amebis.ALicPos.locale.en-US.yaml

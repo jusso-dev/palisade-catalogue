@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-windowsvirtualdesktopagent
+name: Remote Desktop Services Infrastructure Agent
+vendor: Microsoft Corporation
+homepage: https://docs.microsoft.com/en-us/azure/virtual-desktop/create-host-pools-powershell#register-the-virtual-machines-to-the-windows-virtual-desktop-host-pool
+category: remote_access
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B5139B69-9158-4F2C-B411-B5ECEB5FE276}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/WindowsVirtualDesktopAgent/1.0.15991.300/Microsoft.WindowsVirtualDesktopAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/WindowsVirtualDesktopAgent/1.0.15991.300/Microsoft.WindowsVirtualDesktopAgent.locale.en-US.yaml

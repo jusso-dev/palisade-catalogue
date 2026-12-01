@@ -1,0 +1,17 @@
+id: org.palisade.winget.electronicarts-eadesktop
+name: EA app
+vendor: Electronic Arts, Inc.
+homepage: https://www.ea.com/ea-app
+category: games
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Electronic Arts, Inc.
+    tbs_hash: 57062d7d89e75c44f24d0d275503f4fecee35f0dbf7d5836b9fd1003d034a120
+  products:
+  - EA app
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/ElectronicArts/EADesktop/13.836.0.6349/ElectronicArts.EADesktop.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/ElectronicArts/EADesktop/13.836.0.6349/ElectronicArts.EADesktop.locale.en-US.yaml

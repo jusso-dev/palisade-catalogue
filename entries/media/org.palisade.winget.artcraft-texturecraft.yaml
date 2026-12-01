@@ -1,0 +1,16 @@
+id: org.palisade.winget.artcraft-texturecraft
+name: TextureCraft
+vendor: Learning Machines Inc
+homepage: https://getartcraft.com/apps/texturecraft
+category: media
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7E670E60-BB22-4E6B-8749-DD3FD4CA8979}'
+    publisher: Learning Machines Inc
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ArtCraft/TextureCraft/0.6.1/ArtCraft.TextureCraft.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ArtCraft/TextureCraft/0.6.1/ArtCraft.TextureCraft.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.tempered-airwall-agent
+name: Airwall Agent
+vendor: Johnson Controls, Inc.
+homepage: https://webhelp.tempered.io/webhelp/content/topics/downloads_latest.html
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{18A58680-C615-4F10-A824-91FC7FC0AED0}'
+    publisher: Johnson Controls, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tempered/Airwall/Agent/4.0.2/Tempered.Airwall.Agent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tempered/Airwall/Agent/4.0.2/Tempered.Airwall.Agent.locale.en-US.yaml

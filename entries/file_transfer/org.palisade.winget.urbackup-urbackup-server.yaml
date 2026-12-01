@@ -1,0 +1,16 @@
+id: org.palisade.winget.urbackup-urbackup-server
+name: UrBackup Server
+vendor: Infscape UG (haftungsbeschränkt)
+homepage: https://www.urbackup.org/download.html
+category: file_transfer
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B79B4110-E31A-453A-B9B4-2CE0663A55CE}'
+    publisher: Infscape UG (haftungsbeschränkt)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/UrBackup/UrBackup/Server/2.5.38/UrBackup.UrBackup.Server.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/UrBackup/UrBackup/Server/2.5.38/UrBackup.UrBackup.Server.locale.en-US.yaml

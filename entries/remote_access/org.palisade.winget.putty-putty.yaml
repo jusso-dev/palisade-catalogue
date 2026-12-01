@@ -1,0 +1,16 @@
+id: org.palisade.winget.putty-putty
+name: PuTTY
+vendor: Simon Tatham
+homepage: https://www.chiark.greenend.org.uk/~sgtatham/putty/
+category: remote_access
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C9EAA861-2B72-4FAF-9FEE-EEB1AD5FD15E}'
+    publisher: Simon Tatham
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PuTTY/PuTTY/0.85.0.0/PuTTY.PuTTY.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PuTTY/PuTTY/0.85.0.0/PuTTY.PuTTY.locale.en-US.yaml

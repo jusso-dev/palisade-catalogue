@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-visualstudiocode
+name: Microsoft Visual Studio Code
+vendor: Microsoft Corporation
+homepage: https://code.visualstudio.com/
+category: developer_tools
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: 0eb1986829a492f40f9a0422eede73d5850705638165fe3c8aae1d130b356f7a
+  products:
+  - Visual Studio Code
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VisualStudioCode/1.145.3/Microsoft.VisualStudioCode.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VisualStudioCode/1.145.3/Microsoft.VisualStudioCode.locale.en-US.yaml

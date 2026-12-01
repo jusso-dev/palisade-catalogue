@@ -1,0 +1,17 @@
+id: org.palisade.winget.pyrevit-pyrevit-cli
+name: pyRevit CLI
+vendor: Jean-Marc Couffin
+homepage: https://github.com/pyrevitlabs/pyRevit
+category: developer_tools
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Jean-Marc Couffin
+    tbs_hash: 55069f8c49f2b4a22a23f316c18e16654f59aaffcb35371d73b540b57ed46424
+  products:
+  - pyRevit CLI
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/pyRevit/pyRevit/CLI/7.1.0.26319/pyRevit.pyRevit.CLI.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/pyRevit/pyRevit/CLI/7.1.0.26319/pyRevit.pyRevit.CLI.locale.en-US.yaml

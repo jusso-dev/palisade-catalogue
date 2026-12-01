@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-sqlcmd
+name: Sqlcmd Tools
+vendor: Microsoft Corporation
+homepage: https://github.com/microsoft/go-sqlcmd
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DD3ED7F3-F9EF-40BE-B3B3-34FA21D924FA}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Sqlcmd/1.10.0/Microsoft.Sqlcmd.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/Sqlcmd/1.10.0/Microsoft.Sqlcmd.locale.en-US.yaml

@@ -1,0 +1,15 @@
+id: org.palisade.winget.bitwarden-bitwarden
+name: Bitwarden
+vendor: Bitwarden Inc.
+homepage: https://bitwarden.com/
+category: password_managers
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: 8bitSolutionsLLC.bitwardendesktop_jhp7wx9v9pf64
+    publisher: Bitwarden Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Bitwarden/Bitwarden/2026.11.0/Bitwarden.Bitwarden.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/Bitwarden/Bitwarden/2026.11.0/Bitwarden.Bitwarden.locale.en-US.yaml

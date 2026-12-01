@@ -1,0 +1,16 @@
+id: org.palisade.winget.google-chrome-dev
+name: Google Chrome Dev
+vendor: Google LLC
+homepage: https://www.google.com/chrome/dev/
+category: browser
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4446A051-2887-39AC-BF8C-BD2ED8B703CA}'
+    publisher: Google LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/Chrome/Dev/160.0.8171.0/Google.Chrome.Dev.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/Chrome/Dev/160.0.8171.0/Google.Chrome.Dev.locale.en-US.yaml

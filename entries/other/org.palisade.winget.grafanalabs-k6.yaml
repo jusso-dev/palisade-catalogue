@@ -1,0 +1,16 @@
+id: org.palisade.winget.grafanalabs-k6
+name: k6
+vendor: Grafana Labs
+homepage: https://github.com/grafana/k6
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8C5F9495-F697-4780-ABFD-90DCC2F681B6}'
+    publisher: Grafana Labs
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/GrafanaLabs/k6/2.4.0/GrafanaLabs.k6.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/GrafanaLabs/k6/2.4.0/GrafanaLabs.k6.locale.en-US.yaml

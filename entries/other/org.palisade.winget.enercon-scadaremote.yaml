@@ -1,0 +1,16 @@
+id: org.palisade.winget.enercon-scadaremote
+name: ENERCON SCADA Remote
+vendor: ENERCON IT Service GmbH
+homepage: https://www.enercon.de/en/service/scada-remote
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{49DE2601-E5DB-40E5-B06A-D5AF9E2A7B97}'
+    publisher: ENERCON IT Service GmbH
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/ENERCON/SCADARemote/3.18.4/ENERCON.SCADARemote.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/ENERCON/SCADARemote/3.18.4/ENERCON.SCADARemote.locale.en-US.yaml

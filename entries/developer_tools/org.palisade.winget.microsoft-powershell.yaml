@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-powershell
+name: PowerShell
+vendor: Microsoft Corporation
+homepage: https://microsoft.com/PowerShell
+category: developer_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{31AB5147-9A97-4452-8443-D9709F0516E1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/PowerShell/7.6.9.0/Microsoft.PowerShell.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/PowerShell/7.6.9.0/Microsoft.PowerShell.locale.en-US.yaml

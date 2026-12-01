@@ -1,0 +1,17 @@
+id: org.palisade.winget.wacom-wacomtabletdriver
+name: Wacom Tablet
+vendor: Wacom Co., Ltd.
+homepage: https://www.wacom.com/support/product-support/drivers
+category: drivers_hardware
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Wacom Co., Ltd.
+    tbs_hash: 55c5d25e033a334579c2bb7c4b01208aeb7c10219aa2005ec59b48473e26fd3b
+  products:
+  - Wacom Tablet Driver
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/w/Wacom/WacomTabletDriver/6.4.15-1/Wacom.WacomTabletDriver.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/w/Wacom/WacomTabletDriver/6.4.15-1/Wacom.WacomTabletDriver.locale.en-US.yaml

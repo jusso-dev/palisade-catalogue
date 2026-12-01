@@ -1,0 +1,15 @@
+id: org.palisade.winget.blenderfoundation-blender
+name: blender
+vendor: Blender Foundation
+category: media
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F26FE7C6-0B11-50DD-AAAF-2DC493706BDE}'
+    publisher: Blender Foundation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/BlenderFoundation/Blender/5.3.0/BlenderFoundation.Blender.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/b/BlenderFoundation/Blender/5.3.0/BlenderFoundation.Blender.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.amazon-corretto-8-jre
+name: Amazon Corretto JRE 8
+vendor: Amazon.com Services LLC
+homepage: https://docs.aws.amazon.com/corretto/latest/corretto-8-ug/what-is-corretto-8.html
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{329193EA-4FA7-F9A7-A1DB-62729098A7DA}'
+    publisher: Amazon.com Services LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/Corretto/8/JRE/1.8.0.514/Amazon.Corretto.8.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Amazon/Corretto/8/JRE/1.8.0.514/Amazon.Corretto.8.JRE.locale.en-US.yaml

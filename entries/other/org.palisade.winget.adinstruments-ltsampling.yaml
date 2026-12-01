@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-ltsampling
+name: Lt Sampling
+vendor: ADInstruments NZ Limited
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C7C08EE9-D2E9-43EB-94F4-54DB93F66F3B}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LtSampling/1.5.2.0/ADInstruments.LtSampling.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LtSampling/1.5.2.0/ADInstruments.LtSampling.locale.en-US.yaml

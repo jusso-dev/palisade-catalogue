@@ -1,0 +1,16 @@
+id: org.palisade.winget.kabeen-kabeenserveragent
+name: Kabeen Server Agent
+vendor: KBINE
+homepage: https://www.kabeen.io/en/docs/guide/infrastructure-agent/manual-install
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B1F2A3E4-5D6C-4788-9A0B-1C2D3E4F5A6B}'
+    publisher: KBINE
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/Kabeen/KabeenServerAgent/3.3.1/Kabeen.KabeenServerAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/Kabeen/KabeenServerAgent/3.3.1/Kabeen.KabeenServerAgent.locale.en-US.yaml

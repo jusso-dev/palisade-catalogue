@@ -1,0 +1,16 @@
+id: org.palisade.winget.tailscale-tailscale
+name: Tailscale
+vendor: Tailscale Inc.
+homepage: https://tailscale.com/download
+category: vpn_network
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C8F0A9CE-39DE-47FE-93B4-F33AC23790B5}'
+    publisher: Tailscale Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tailscale/Tailscale/1.104.7/Tailscale.Tailscale.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tailscale/Tailscale/1.104.7/Tailscale.Tailscale.locale.en-US.yaml

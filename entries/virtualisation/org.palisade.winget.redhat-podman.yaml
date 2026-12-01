@@ -1,0 +1,17 @@
+id: org.palisade.winget.redhat-podman
+name: Podman
+vendor: Red Hat, LLC
+homepage: https://podman.io/
+category: virtualisation
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Red Hat, LLC
+    tbs_hash: fc8b58c372b1808bbd3be2c3ae49d0aeff3ebe217fbedd8ce63de6365b3bbd2e
+  products:
+  - Podman
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/r/RedHat/Podman/5.8.10/RedHat.Podman.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/r/RedHat/Podman/5.8.10/RedHat.Podman.locale.en-US.yaml

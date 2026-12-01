@@ -1,0 +1,16 @@
+id: org.palisade.winget.yubico-authenticator
+name: Yubico Authenticator
+vendor: Yubico AB
+homepage: https://www.yubico.com/products/yubico-authenticator/
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FCBAFC57-AAAA-47B8-B861-20BDA48CD4F6}'
+    publisher: Yubico AB
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/Authenticator/7.5.1/Yubico.Authenticator.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/y/Yubico/Authenticator/7.5.1/Yubico.Authenticator.locale.en-US.yaml

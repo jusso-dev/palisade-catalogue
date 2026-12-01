@@ -1,0 +1,16 @@
+id: org.palisade.winget.chocolatey-chocolateygui
+name: Chocolatey GUI
+vendor: Chocolatey Software, Inc
+homepage: https://github.com/chocolatey/ChocolateyGUI
+category: installers_updaters
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F8164F91-FA5C-4789-B68D-9BEB5B146155}'
+    publisher: Chocolatey Software, Inc
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/Chocolatey/ChocolateyGUI/3.3.0.0/Chocolatey.ChocolateyGUI.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/Chocolatey/ChocolateyGUI/3.3.0.0/Chocolatey.ChocolateyGUI.locale.en-US.yaml

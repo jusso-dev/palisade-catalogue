@@ -1,0 +1,16 @@
+id: org.palisade.winget.softros-logonexpert
+name: LogonExpert
+vendor: Softros Systems Inc. Oy
+homepage: https://www.logonexpert.com/
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D25E1E10-6378-4CAC-B38C-5747CBF4BCB6}'
+    publisher: Softros Systems Inc. Oy
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/Softros/LogonExpert/11.4/Softros.LogonExpert.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/Softros/LogonExpert/11.4/Softros.LogonExpert.locale.en-US.yaml

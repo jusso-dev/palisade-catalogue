@@ -1,0 +1,16 @@
+id: org.palisade.winget.github-cli
+name: GitHub CLI
+vendor: GitHub, Inc.
+homepage: https://cli.github.com/
+category: developer_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8CFB9531-B959-4E1B-AA2E-4AF0FFCC4AF4}'
+    publisher: GitHub, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/GitHub/cli/2.106.0/GitHub.cli.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/GitHub/cli/2.106.0/GitHub.cli.locale.en-US.yaml

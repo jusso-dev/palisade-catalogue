@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-debugdiag
+name: Debug Diagnostic Tool
+vendor: Microsoft Corporation
+homepage: https://www.microsoft.com/en-us/download/details.aspx?id=58210
+category: system_utilities
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{08F9FD5D-5443-4218-8325-4A62AD17CF38}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DebugDiag/2.3.2.11/Microsoft.DebugDiag.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DebugDiag/2.3.2.11/Microsoft.DebugDiag.locale.en-US.yaml

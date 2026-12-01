@@ -1,0 +1,16 @@
+id: org.palisade.winget.kir-szafirhost
+name: Szafir Host
+vendor: Krajowa Izba Rozliczeniowa S.A.
+homepage: https://www.elektronicznypodpis.pl/en/applications-and-drivers
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{97032EA8-3CF6-455C-856A-0C7762A102A1}'
+    publisher: Krajowa Izba Rozliczeniowa S.A.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KIR/SzafirHost/1.2.2/KIR.SzafirHost.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KIR/SzafirHost/1.2.2/KIR.SzafirHost.locale.en-US.yaml

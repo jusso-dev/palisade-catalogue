@@ -1,0 +1,16 @@
+id: org.palisade.winget.justingrote-pingometer
+name: PingoMeter
+vendor: Justin Grote
+homepage: https://github.com/JustinGrote/PingoMeter
+category: other
+platforms:
+- arm64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{50751FB3-C380-5518-9AE3-935183B7DE85}'
+    publisher: Justin Grote
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JustinGrote/PingoMeter/1.1.0/JustinGrote.PingoMeter.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/j/JustinGrote/PingoMeter/1.1.0/JustinGrote.PingoMeter.locale.en-US.yaml

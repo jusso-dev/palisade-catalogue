@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-visualstudiocode-insiders
+name: Microsoft Visual Studio Code Insiders
+vendor: Microsoft Corporation
+homepage: https://code.visualstudio.com/
+category: developer_tools
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: d2661f4b0fb88e5ba9dbe59eca8fe7daf3e8e5da30941281ef78e30a31de4a61
+  products:
+  - Visual Studio Code - Insiders
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VisualStudioCode/Insiders/1.149.0/Microsoft.VisualStudioCode.Insiders.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VisualStudioCode/Insiders/1.149.0/Microsoft.VisualStudioCode.Insiders.locale.en-US.yaml

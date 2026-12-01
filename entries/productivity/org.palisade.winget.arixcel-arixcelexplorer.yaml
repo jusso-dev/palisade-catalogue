@@ -1,0 +1,16 @@
+id: org.palisade.winget.arixcel-arixcelexplorer
+name: Arixcel Explorer
+vendor: Arixcel Limited
+homepage: https://www.arixcel.com/explorer/download
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3304A6FB-F29F-41BC-8E78-25DF7EA0B746}'
+    publisher: Arixcel Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Arixcel/ArixcelExplorer/9.0.9623.19616/Arixcel.ArixcelExplorer.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/Arixcel/ArixcelExplorer/9.0.9623.19616/Arixcel.ArixcelExplorer.locale.en-US.yaml

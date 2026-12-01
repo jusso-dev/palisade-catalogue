@@ -1,0 +1,16 @@
+id: org.palisade.winget.p-stsoftware-winsshterm
+name: WinSSHTerm
+vendor: Patrick Stekovic
+homepage: https://winsshterm.blogspot.com/
+category: remote_access
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2621C71E-6CB5-48D3-BB5F-5EBC957E4F9A}'
+    publisher: Patrick Stekovic
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/P-StSoftware/WinSSHTerm/2.43.2/P-StSoftware.WinSSHTerm.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/P-StSoftware/WinSSHTerm/2.43.2/P-StSoftware.WinSSHTerm.locale.en-US.yaml

@@ -1,0 +1,17 @@
+id: org.palisade.winget.localsend-localsend
+name: LocalSend
+vendor: Tien Do Nam
+homepage: https://localsend.org/
+category: file_transfer
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Tien Do Nam
+    tbs_hash: 00c410a3aa40fc9d17e6bde7b88c324f9889bbaaff872a5a35ffa5952134932c
+  products:
+  - LocalSend
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/l/LocalSend/LocalSend/1.19.0/LocalSend.LocalSend.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/l/LocalSend/LocalSend/1.19.0/LocalSend.LocalSend.locale.en-US.yaml

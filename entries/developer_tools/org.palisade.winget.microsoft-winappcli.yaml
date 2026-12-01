@@ -1,0 +1,15 @@
+id: org.palisade.winget.microsoft-winappcli
+name: Windows App Development CLI
+vendor: Microsoft Corporation
+homepage: https://github.com/microsoft/WinAppCli
+category: developer_tools
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: winapp_8wekyb3d8bbwe
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/WinAppCli/0.8.0/Microsoft.WinAppCli.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/WinAppCli/0.8.0/Microsoft.WinAppCli.locale.en-US.yaml

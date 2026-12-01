@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-module-bloodpressure
+name: ADInstruments Blood Pressure
+vendor: ADInstruments NZ Limited
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{36346F1D-10D3-49EC-88F4-751F17482ADE}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/BloodPressure/2.0.0400/ADInstruments.LabChart.Module.BloodPressure.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/BloodPressure/2.0.0400/ADInstruments.LabChart.Module.BloodPressure.locale.en-US.yaml

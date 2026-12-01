@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-deviceenabler-humannibp
+name: ADInstruments Human NIBP
+vendor: ADInstruments NZ Limited
+category: drivers_hardware
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{53D0BD77-A860-43B2-8D4F-61C829F53A41}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/DeviceEnabler/HumanNIBP/3.0.0400/ADInstruments.LabChart.DeviceEnabler.HumanNIBP.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/DeviceEnabler/HumanNIBP/3.0.0400/ADInstruments.LabChart.DeviceEnabler.HumanNIBP.locale.en-US.yaml

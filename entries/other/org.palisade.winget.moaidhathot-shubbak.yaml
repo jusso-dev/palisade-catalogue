@@ -1,0 +1,16 @@
+id: org.palisade.winget.moaidhathot-shubbak
+name: Shubbak
+vendor: Moaied Hathut
+homepage: https://github.com/MoaidHathot/Shubbak
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FCFFCA55-3741-45D5-9410-3429B9DF9BFD}'
+    publisher: Moaied Hathut
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MoaidHathot/Shubbak/0.11.0/MoaidHathot.Shubbak.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MoaidHathot/Shubbak/0.11.0/MoaidHathot.Shubbak.locale.en-US.yaml

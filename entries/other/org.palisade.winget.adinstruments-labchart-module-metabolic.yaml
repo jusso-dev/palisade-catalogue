@@ -1,0 +1,15 @@
+id: org.palisade.winget.adinstruments-labchart-module-metabolic
+name: ADInstruments Metabolic
+vendor: ADInstruments NZ Limited
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{525E258F-FB3F-4C4B-8C92-879744714E78}'
+    publisher: ADInstruments NZ Limited
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/Metabolic/2.0.0400/ADInstruments.LabChart.Module.Metabolic.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/ADInstruments/LabChart/Module/Metabolic/2.0.0400/ADInstruments.LabChart.Module.Metabolic.locale.en-US.yaml

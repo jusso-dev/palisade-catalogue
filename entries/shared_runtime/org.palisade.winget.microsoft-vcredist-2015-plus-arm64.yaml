@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-vcredist-2015-plus-arm64
+name: Microsoft Visual C++ 2022 Redistributable (Arm64)
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/cpp/windows/latest-supported-vc-redist
+category: shared_runtime
+platforms:
+- arm64
+identification:
+  signers:
+  - publisher: Microsoft Corporation
+    tbs_hash: 0eb1986829a492f40f9a0422eede73d5850705638165fe3c8aae1d130b356f7a
+  products:
+  - Microsoft Visual C++ 2022 Redistributable (Arm64) - 14.52.37029
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2015%2B/arm64/14.52.37029.0/Microsoft.VCRedist.2015%2B.arm64.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/VCRedist/2015%2B/arm64/14.52.37029.0/Microsoft.VCRedist.2015%2B.arm64.locale.en-US.yaml

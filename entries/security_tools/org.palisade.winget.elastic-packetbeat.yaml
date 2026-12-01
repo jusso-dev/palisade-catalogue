@@ -1,0 +1,16 @@
+id: org.palisade.winget.elastic-packetbeat
+name: Beats packetbeat
+vendor: Elasticsearch, Inc.
+homepage: https://www.elastic.co/downloads/beats/packetbeat
+category: security_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2E7B78F4-AE35-56EE-867F-51E2E4524798}'
+    publisher: Elasticsearch, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/Elastic/Packetbeat/9.5.7/Elastic.Packetbeat.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/Elastic/Packetbeat/9.5.7/Elastic.Packetbeat.locale.en-US.yaml

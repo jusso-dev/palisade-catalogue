@@ -1,0 +1,16 @@
+id: org.palisade.winget.viewsonic-airsyncsender
+name: AirSync Sender
+vendor: ViewSonic International Corporation
+homepage: https://www.viewsonic.com/edu/airsync
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{08FD1E6A-15AB-4AB9-882F-E0AD81C4D601}'
+    publisher: ViewSonic International Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/v/ViewSonic/AirSyncSender/3.11.2.48861/ViewSonic.AirSyncSender.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/v/ViewSonic/AirSyncSender/3.11.2.48861/ViewSonic.AirSyncSender.locale.en-US.yaml

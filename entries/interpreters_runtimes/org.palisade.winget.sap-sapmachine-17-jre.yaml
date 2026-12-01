@@ -1,0 +1,16 @@
+id: org.palisade.winget.sap-sapmachine-17-jre
+name: SapMachine 17 JRE
+vendor: SapMachine (SAP SE)
+homepage: https://sap.github.io/SapMachine/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{433F69E3-F233-4FE0-B894-2D6B311E7A89}'
+    publisher: SapMachine (SAP SE)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SAP/SapMachine/17/JRE/17.0.21.1/SAP.SapMachine.17.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SAP/SapMachine/17/JRE/17.0.21.1/SAP.SapMachine.17.JRE.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.securityronin-timeglyph
+name: timeglyph
+vendor: Security Ronin Ltd
+homepage: https://github.com/SecurityRonin/timeglyph
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{503DF7F4-C6C0-4921-B4C7-1E3849919B84}'
+    publisher: Security Ronin Ltd
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SecurityRonin/timeglyph/0.10.0/SecurityRonin.timeglyph.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SecurityRonin/timeglyph/0.10.0/SecurityRonin.timeglyph.locale.en-US.yaml

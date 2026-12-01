@@ -1,0 +1,17 @@
+id: org.palisade.winget.oracle-virtualbox
+name: Oracle VirtualBox
+vendor: Oracle America, Inc.
+homepage: https://www.virtualbox.org/
+category: virtualisation
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: Oracle America, Inc.
+    tbs_hash: aacb75493a8bf4647e42635e1ef6442cd6863ad2595adbdc8d71aeaa9dabb251
+  products:
+  - Oracle VirtualBox
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/Oracle/VirtualBox/7.2.22/Oracle.VirtualBox.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/Oracle/VirtualBox/7.2.22/Oracle.VirtualBox.locale.en-US.yaml

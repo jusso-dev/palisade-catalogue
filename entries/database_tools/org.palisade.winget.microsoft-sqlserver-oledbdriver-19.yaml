@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-sqlserver-oledbdriver-19
+name: Microsoft OLE DB Driver 19 for SQL Server
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/en-us/sql/connect/oledb/oledb-driver-for-sql-server
+category: database_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B1F32E34-48E0-426C-8B0F-9DB732A4C975}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SQLServer/OLEDBDriver/19/19.4.3.0/Microsoft.SQLServer.OLEDBDriver.19.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/SQLServer/OLEDBDriver/19/19.4.3.0/Microsoft.SQLServer.OLEDBDriver.19.locale.en-US.yaml

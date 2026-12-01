@@ -1,0 +1,16 @@
+id: org.palisade.winget.greynut-luxaforpomodorotimer
+name: Luxafor Pomodoro Timer
+vendor: Greynut SIA
+homepage: https://www.luxaformanual.com/
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C2D43633-2762-3780-91D8-E58D15B40BB4}'
+    publisher: Greynut SIA
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Greynut/LuxaforPomodoroTimer/1.1.1/Greynut.LuxaforPomodoroTimer.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Greynut/LuxaforPomodoroTimer/1.1.1/Greynut.LuxaforPomodoroTimer.locale.en-US.yaml

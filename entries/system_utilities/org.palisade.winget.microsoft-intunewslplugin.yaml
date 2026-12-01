@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-intunewslplugin
+name: Intune WSL Plugin
+vendor: Microsoft Corporation
+homepage: https://github.com/microsoft/shell-intune-samples
+category: system_utilities
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{94661D30-AF65-4CAF-9824-1E532305E7C3}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/IntuneWSLPlugin/1.25.4.0/Microsoft.IntuneWSLPlugin.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/IntuneWSLPlugin/1.25.4.0/Microsoft.IntuneWSLPlugin.locale.en-US.yaml

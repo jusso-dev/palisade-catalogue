@@ -1,0 +1,16 @@
+id: org.palisade.winget.wezops-agent
+name: WezOps Agent
+vendor: Ceylan Top
+homepage: https://wezops.com/download
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F4A2B9D7-6C31-4F8A-9E2B-7F3D1C5A8E42}'
+    publisher: Ceylan Top
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/w/WezOps/Agent/2.19.0/WezOps.Agent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/w/WezOps/Agent/2.19.0/WezOps.Agent.locale.en-US.yaml

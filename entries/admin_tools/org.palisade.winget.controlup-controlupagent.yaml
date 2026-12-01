@@ -1,0 +1,16 @@
+id: org.palisade.winget.controlup-controlupagent
+name: ControlUpAgent
+vendor: ControlUp, Inc.
+homepage: https://www.controlup.com/download-center/
+category: admin_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{42F448C8-835A-4EA0-BE1C-05136450B66B}'
+    publisher: ControlUp, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/ControlUp/ControlUpAgent/9.2.5.1051/ControlUp.ControlUpAgent.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/ControlUp/ControlUpAgent/9.2.5.1051/ControlUp.ControlUpAgent.locale.en-US.yaml

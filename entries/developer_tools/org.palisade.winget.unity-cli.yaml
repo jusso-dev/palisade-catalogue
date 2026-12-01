@@ -1,0 +1,15 @@
+id: org.palisade.winget.unity-cli
+name: Unity CLI
+vendor: Unity Technologies SF
+homepage: https://unity.com/unity-hub
+category: developer_tools
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: UnityTechnologies.UnityCLI_2vrhnee42bhxm
+    publisher: Unity Technologies SF
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/Unity/CLI/1.1.0.65535/Unity.CLI.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/u/Unity/CLI/1.1.0.65535/Unity.CLI.locale.en-US.yaml

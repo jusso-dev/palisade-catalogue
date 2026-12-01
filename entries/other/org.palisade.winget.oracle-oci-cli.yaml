@@ -1,0 +1,16 @@
+id: org.palisade.winget.oracle-oci-cli
+name: Oracle Cloud Infrastructure CLI
+vendor: Oracle America, Inc.
+homepage: https://github.com/oracle/oci-cli
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{48B079F4-B598-438D-A62A-8A233A3F8901}'
+    publisher: Oracle America, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/Oracle/OCI-CLI/3.96.3/Oracle.OCI-CLI.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/o/Oracle/OCI-CLI/3.96.3/Oracle.OCI-CLI.locale.en-US.yaml

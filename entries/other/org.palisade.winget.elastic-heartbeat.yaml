@@ -1,0 +1,16 @@
+id: org.palisade.winget.elastic-heartbeat
+name: Beats heartbeat
+vendor: Elasticsearch, Inc.
+homepage: https://www.elastic.co/downloads/beats/heartbeat
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D1A2A571-99C7-52CE-B31F-D73BD87BB920}'
+    publisher: Elasticsearch, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/Elastic/Heartbeat/9.5.7/Elastic.Heartbeat.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/Elastic/Heartbeat/9.5.7/Elastic.Heartbeat.locale.en-US.yaml

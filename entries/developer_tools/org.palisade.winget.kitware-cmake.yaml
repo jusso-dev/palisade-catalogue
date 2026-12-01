@@ -1,0 +1,16 @@
+id: org.palisade.winget.kitware-cmake
+name: CMake
+vendor: Kitware, Inc.
+homepage: https://cmake.org/
+category: developer_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8FFD1D72-B7F1-11E2-8EE5-00238BCA4991}'
+    publisher: Kitware, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/Kitware/CMake/4.4.4/Kitware.CMake.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/Kitware/CMake/4.4.4/Kitware.CMake.locale.en-US.yaml

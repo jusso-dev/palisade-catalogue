@@ -1,0 +1,16 @@
+id: org.palisade.winget.hodeitek-hodeishield
+name: HodeiShield CLI
+vendor: Hodeitek S.L.
+homepage: https://github.com/Hodeitek/hodeishield-cli
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{32B34E35-7A3F-422A-AC44-59204CD0D59D}'
+    publisher: Hodeitek S.L.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/Hodeitek/HodeiShield/0.7.1/Hodeitek.HodeiShield.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/h/Hodeitek/HodeiShield/0.7.1/Hodeitek.HodeiShield.locale.en-US.yaml

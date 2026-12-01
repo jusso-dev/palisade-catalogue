@@ -1,0 +1,15 @@
+id: org.palisade.winget.slacktechnologies-slack
+name: Slack
+vendor: Slack Technologies, LLC
+homepage: https://slack.com/
+category: communication
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: com.tinyspeck.slackdesktop_8yrtsj140pw4g
+    publisher: Slack Technologies, LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SlackTechnologies/Slack/4.53.292/SlackTechnologies.Slack.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SlackTechnologies/Slack/4.53.292/SlackTechnologies.Slack.locale.en-US.yaml

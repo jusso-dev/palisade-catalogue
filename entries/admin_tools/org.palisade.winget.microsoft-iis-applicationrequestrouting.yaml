@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-iis-applicationrequestrouting
+name: Microsoft Application Request Routing 3.0
+vendor: Microsoft Corporation
+homepage: https://www.iis.net/downloads/microsoft/application-request-routing
+category: admin_tools
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8F5A959B-A883-4FB2-B4D9-793A3DFB9F3B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/IIS/ApplicationRequestRouting/3.0.05311/Microsoft.IIS.ApplicationRequestRouting.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/IIS/ApplicationRequestRouting/3.0.05311/Microsoft.IIS.ApplicationRequestRouting.locale.en-US.yaml

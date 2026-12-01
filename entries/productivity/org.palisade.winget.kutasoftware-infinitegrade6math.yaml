@@ -1,0 +1,16 @@
+id: org.palisade.winget.kutasoftware-infinitegrade6math
+name: Infinite Grade 6 Math
+vendor: Kuta Software LLC
+homepage: https://www.kutasoftware.com/trial.html
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{49E79BED-E907-4B1C-9693-F5413A9653A1}'
+    publisher: Kuta Software LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KutaSoftware/InfiniteGrade6Math/3.26.12/KutaSoftware.InfiniteGrade6Math.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/k/KutaSoftware/InfiniteGrade6Math/3.26.12/KutaSoftware.InfiniteGrade6Math.locale.en-US.yaml

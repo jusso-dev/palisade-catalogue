@@ -1,0 +1,17 @@
+id: org.palisade.winget.microsoft-dotnet-desktopruntime-10
+name: Microsoft .NET Windows Desktop Runtime 10.0
+vendor: .NET
+homepage: https://dotnet.microsoft.com
+category: shared_runtime
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: .NET
+    tbs_hash: 3560608b4aa1bd46c410f31b9c69f238a1dcc81aa59bcc3b72f65e4c29a034b5
+  products:
+  - Microsoft Windows Desktop Runtime 10.0.15 (x64)
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/DesktopRuntime/10/10.0.15/Microsoft.DotNet.DesktopRuntime.10.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/DesktopRuntime/10/10.0.15/Microsoft.DotNet.DesktopRuntime.10.locale.en-US.yaml

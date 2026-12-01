@@ -1,0 +1,16 @@
+id: org.palisade.winget.softmaker-freeoffice-2021
+name: SoftMaker FreeOffice 2021
+vendor: SoftMaker Software GmbH
+homepage: https://www.softmaker.com/en/softmaker-office
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BB3B28F2-A95E-4CA3-B9B2-D1F52ADCCDBC}'
+    publisher: SoftMaker Software GmbH
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SoftMaker/FreeOffice/2021/1.0.5340/SoftMaker.FreeOffice.2021.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/s/SoftMaker/FreeOffice/2021/1.0.5340/SoftMaker.FreeOffice.2021.locale.en-US.yaml

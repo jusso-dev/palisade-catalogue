@@ -1,0 +1,15 @@
+id: org.palisade.winget.micaforeveryone-micaforeveryone
+name: Mica For Everyone
+vendor: Đặng Bình Minh
+homepage: https://github.com/MicaForEveryone/MicaForEveryone
+category: system_utilities
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: MicaForEveryone.MicaForEveryone2_eydvrrwaqjtyw
+    publisher: Đặng Bình Minh
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MicaForEveryone/MicaForEveryone/2.0.5.0/MicaForEveryone.MicaForEveryone.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/MicaForEveryone/MicaForEveryone/2.0.5.0/MicaForEveryone.MicaForEveryone.locale.en-US.yaml

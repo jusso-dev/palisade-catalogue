@@ -1,0 +1,16 @@
+id: org.palisade.winget.tetrate-func-e
+name: func-e
+vendor: Tetrate.io, Inc.
+homepage: https://func-e.io
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FC6C326B-1DB7-4D48-8F05-E13E79DF4D0E}'
+    publisher: Tetrate.io, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tetrate/func-e/1.1.4/Tetrate.func-e.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/Tetrate/func-e/1.1.4/Tetrate.func-e.locale.en-US.yaml

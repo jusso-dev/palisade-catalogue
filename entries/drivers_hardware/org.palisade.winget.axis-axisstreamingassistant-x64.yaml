@@ -1,0 +1,16 @@
+id: org.palisade.winget.axis-axisstreamingassistant-x64
+name: AXIS Streaming Assistant (x64)
+vendor: Axis Communications AB
+homepage: https://www.axis.com/support/tools/axis-streaming-assistant
+category: drivers_hardware
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3D151FD9-A2BD-46DE-B406-6B0BAE3742FE}'
+    publisher: Axis Communications AB
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/AXIS/AxisStreamingAssistant/x64/3.1.2.0/AXIS.AxisStreamingAssistant.x64.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/a/AXIS/AxisStreamingAssistant/x64/3.1.2.0/AXIS.AxisStreamingAssistant.x64.locale.en-US.yaml

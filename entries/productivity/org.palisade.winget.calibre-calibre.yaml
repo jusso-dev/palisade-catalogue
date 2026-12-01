@@ -1,0 +1,16 @@
+id: org.palisade.winget.calibre-calibre
+name: calibre
+vendor: Kovid Goyal
+homepage: https://calibre-ebook.com/
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{5DD881FF-756B-4097-9D82-8C0F11D521EA}'
+    publisher: Kovid Goyal
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/calibre/calibre/9.19.0/calibre.calibre.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/c/calibre/calibre/9.19.0/calibre.calibre.locale.en-US.yaml

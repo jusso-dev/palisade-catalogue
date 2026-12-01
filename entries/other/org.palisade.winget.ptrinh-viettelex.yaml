@@ -1,0 +1,16 @@
+id: org.palisade.winget.ptrinh-viettelex
+name: VietTelex
+vendor: SENPRINTS LLC
+homepage: https://viettelex.com
+category: other
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C7AF803E-D7DC-4371-9318-04EA3B66BF59}'
+    publisher: SENPRINTS LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/ptrinh/VietTelex/1.3.39/ptrinh.VietTelex.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/ptrinh/VietTelex/1.3.39/ptrinh.VietTelex.locale.en-US.yaml

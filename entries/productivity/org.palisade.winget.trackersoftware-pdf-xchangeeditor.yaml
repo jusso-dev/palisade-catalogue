@@ -1,0 +1,16 @@
+id: org.palisade.winget.trackersoftware-pdf-xchangeeditor
+name: PDF-XChange Editor
+vendor: TRACKER SOFTWARE PRODUCTS (CANADA) LIMITED
+homepage: https://www.pdf-xchange.com/product/pdf-xchange-editor
+category: productivity
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{793A5AF1-EB05-4381-A503-31ACE7C6B9C4}'
+    publisher: TRACKER SOFTWARE PRODUCTS (CANADA) LIMITED
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TrackerSoftware/PDF-XChangeEditor/11.1.2.0/TrackerSoftware.PDF-XChangeEditor.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TrackerSoftware/PDF-XChangeEditor/11.1.2.0/TrackerSoftware.PDF-XChangeEditor.locale.en-US.yaml

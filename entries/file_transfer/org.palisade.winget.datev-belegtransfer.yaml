@@ -1,0 +1,16 @@
+id: org.palisade.winget.datev-belegtransfer
+name: DATEV Belegtransfer
+vendor: DATEV eG
+category: file_transfer
+platforms:
+- x64
+identification:
+  signers:
+  - publisher: DATEV eG
+    tbs_hash: 68ba596877faa75aea4d37a55f507d53c817ca59155ad87a512aeb31e86da912
+  products:
+  - DATEV Belegtransfer V.5.51
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/DATEV/Belegtransfer/5.5.1.0/DATEV.Belegtransfer.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/d/DATEV/Belegtransfer/5.5.1.0/DATEV.Belegtransfer.locale.en-US.yaml

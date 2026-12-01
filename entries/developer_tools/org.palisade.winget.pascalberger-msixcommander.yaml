@@ -1,0 +1,15 @@
+id: org.palisade.winget.pascalberger-msixcommander
+name: MSIX Commander
+vendor: baseVISION AG
+homepage: https://github.com/bergerpascal/MSIX_Commander
+category: developer_tools
+platforms:
+- x64
+identification:
+  packages:
+  - pfn: PascalBerger.MSIXCommander_ajjbhed1xnq88
+    publisher: baseVISION AG
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PascalBerger/MSIXCommander/1.0.7.5/PascalBerger.MSIXCommander.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/PascalBerger/MSIXCommander/1.0.7.5/PascalBerger.MSIXCommander.locale.en-US.yaml

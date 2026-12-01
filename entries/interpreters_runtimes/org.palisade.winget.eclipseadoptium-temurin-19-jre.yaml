@@ -1,0 +1,16 @@
+id: org.palisade.winget.eclipseadoptium-temurin-19-jre
+name: Eclipse Temurin JRE with Hotspot 19
+vendor: Eclipse.org Foundation, Inc.
+homepage: https://adoptium.net/
+category: interpreters_runtimes
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{AA30B440-85A3-C63A-807F-DB120BCE8032}'
+    publisher: Eclipse.org Foundation, Inc.
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EclipseAdoptium/Temurin/19/JRE/19.0.2.7/EclipseAdoptium.Temurin.19.JRE.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/e/EclipseAdoptium/Temurin/19/JRE/19.0.2.7/EclipseAdoptium.Temurin.19.JRE.locale.en-US.yaml

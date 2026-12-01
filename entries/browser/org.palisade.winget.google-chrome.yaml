@@ -1,0 +1,16 @@
+id: org.palisade.winget.google-chrome
+name: Google Chrome
+vendor: Google LLC
+homepage: https://www.google.com/chrome/
+category: browser
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C1DFDF69-5945-32F2-A35E-EE94C99C7CF4}'
+    publisher: Google LLC
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/Chrome/158.0.8127.89/Google.Chrome.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/g/Google/Chrome/158.0.8127.89/Google.Chrome.locale.en-US.yaml

@@ -1,0 +1,16 @@
+id: org.palisade.winget.terminalworks-tsprintclient
+name: TSPrint Client
+vendor: Terminal Works Ltd
+homepage: https://www.terminalworks.com/remote-desktop-printing/downloads
+category: printing
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B269BB9A-DD75-4A23-97E5-B2C1FB72E7A3}'
+    publisher: Terminal Works Ltd
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TerminalWorks/TSPrintClient/3.2.4.34/TerminalWorks.TSPrintClient.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/t/TerminalWorks/TSPrintClient/3.2.4.34/TerminalWorks.TSPrintClient.locale.en-US.yaml

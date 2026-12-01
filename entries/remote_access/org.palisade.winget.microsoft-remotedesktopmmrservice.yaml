@@ -1,0 +1,16 @@
+id: org.palisade.winget.microsoft-remotedesktopmmrservice
+name: Remote Desktop Multimedia Redirection Service
+vendor: Microsoft Corporation
+homepage: https://learn.microsoft.com/en-us/azure/virtual-desktop/multimedia-redirection-video-playback-calls?tabs=intune&pivots=azure-virtual-desktop#install-multimedia-redirection-on-session-hosts
+category: remote_access
+platforms:
+- x64
+identification:
+  installers:
+  - upgrade_codes:
+    - '{EDFF63E7-9559-4EB3-BFF2-89CFC2F595CD}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/RemoteDesktopMMRService/1.0.2602.05003/Microsoft.RemoteDesktopMMRService.installer.yaml
+- https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/RemoteDesktopMMRService/1.0.2602.05003/Microsoft.RemoteDesktopMMRService.locale.en-US.yaml
