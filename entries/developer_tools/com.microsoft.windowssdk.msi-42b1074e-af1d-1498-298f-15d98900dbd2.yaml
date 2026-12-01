@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-42b1074e-af1d-1498-298f-15d98900dbd2
+name: Windows SDK Signing Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{42B1074E-AF1D-1498-298F-15D98900DBD2}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/5b4dbb21727f6604fc7b158260feec04/windows%20sdk%20signing%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

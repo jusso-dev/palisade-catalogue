@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-5a3b131e-398c-5ece-525b-9316f3a1eabb
+name: WinRT Intellisense UAP - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{5A3B131E-398C-5ECE-525B-9316F3A1EABB}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/ac9efbb5248a6dbee91a698549c9a540/winrt%20intellisense%20uap%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

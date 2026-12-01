@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-61d74743-f687-83eb-3108-488434ff783f
+name: Windows App Certification Kit SupportedApiList x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{61D74743-F687-83EB-3108-488434FF783F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/7a798c9c4e5472cc2f8c7be162e7eb70/windows%20app%20certification%20kit%20supportedapilist%20x86-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

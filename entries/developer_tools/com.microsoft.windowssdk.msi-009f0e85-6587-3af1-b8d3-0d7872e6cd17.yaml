@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-009f0e85-6587-3af1-b8d3-0d7872e6cd17
+name: Application Verifier x86 External Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{009F0E85-6587-3AF1-B8D3-0D7872E6CD17}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/5ca98152e38239727b46996c010df30c/application%20verifier%20x86%20external%20package-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

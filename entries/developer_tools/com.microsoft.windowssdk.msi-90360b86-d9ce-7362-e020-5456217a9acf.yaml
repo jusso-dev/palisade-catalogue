@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-90360b86-d9ce-7362-e020-5456217a9acf
+name: Application Verifier x86 External Package (DesktopEditions)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{90360B86-D9CE-7362-E020-5456217A9ACF}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Installers/Application%20Verifier%20x86%20External%20Package%20%28DesktopEditions%29-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

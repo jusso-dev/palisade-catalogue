@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-f6fcbc0a-c807-5632-4327-77c2dc890abd
+name: Windows SDK Desktop Tools x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{F6FCBC0A-C807-5632-4327-77C2DC890ABD}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/336b969ccfb46f67213b69f62e890623/windows%20sdk%20desktop%20tools%20x64-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

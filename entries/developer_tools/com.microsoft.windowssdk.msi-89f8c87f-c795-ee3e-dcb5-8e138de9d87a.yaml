@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-89f8c87f-c795-ee3e-dcb5-8e138de9d87a
+name: WinRT Intellisense PPI - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{89F8C87F-C795-EE3E-DCB5-8E138DE9D87A}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/17e7199b48025a52ffb8a72dbfca7a85/winrt%20intellisense%20ppi%20-%20other%20languages-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

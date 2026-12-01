@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-9ed80568-1c99-35e6-aed0-84ec1d945f1e
+name: WinRT Intellisense PPI - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{9ED80568-1C99-35E6-AED0-84EC1D945F1E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/883d07dafff974b5ff285ffe3c7b730a/winrt%20intellisense%20ppi%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

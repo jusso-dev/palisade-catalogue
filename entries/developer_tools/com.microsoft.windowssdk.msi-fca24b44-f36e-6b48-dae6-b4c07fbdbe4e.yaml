@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-fca24b44-f36e-6b48-dae6-b4c07fbdbe4e
+name: Windows App Certification Kit x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FCA24B44-F36E-6B48-DAE6-B4C07FBDBE4E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/65144f39adf35c0b4992c34da62fa476/windows%20app%20certification%20kit%20x86-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

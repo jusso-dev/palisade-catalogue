@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-26c2d6b6-0a59-d866-ab77-f01387f39158
+name: Universal CRT Headers Libraries and Sources
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{26C2D6B6-0A59-D866-AB77-F01387F39158}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Installers/Universal%20CRT%20Headers%20Libraries%20and%20Sources-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

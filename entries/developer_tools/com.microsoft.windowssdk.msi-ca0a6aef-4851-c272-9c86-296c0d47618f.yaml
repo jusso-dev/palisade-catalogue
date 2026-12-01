@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-ca0a6aef-4851-c272-9c86-296c0d47618f
+name: Windows SDK OnecoreUap Headers x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{CA0A6AEF-4851-C272-9C86-296C0D47618F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Installers/Windows%20SDK%20OnecoreUap%20Headers%20x86-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

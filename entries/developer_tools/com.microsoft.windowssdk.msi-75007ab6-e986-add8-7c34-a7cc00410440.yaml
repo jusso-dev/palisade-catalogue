@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-75007ab6-e986-add8-7c34-a7cc00410440
+name: WinRT Intellisense Desktop - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{75007AB6-E986-ADD8-7C34-A7CC00410440}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/77e7ba54f07f2d83348875bc286ad389/winrt%20intellisense%20desktop%20-%20other%20languages-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

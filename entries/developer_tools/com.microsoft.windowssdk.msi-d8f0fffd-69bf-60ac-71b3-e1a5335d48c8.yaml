@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-d8f0fffd-69bf-60ac-71b3-e1a5335d48c8
+name: Windows SDK for Windows Store Apps DirectX x86 Remote
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{D8F0FFFD-69BF-60AC-71B3-E1A5335D48C8}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/f51475095ad7ae11de9bf59a48ec5ff5/windows%20sdk%20for%20windows%20store%20apps%20directx%20x86%20remote-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

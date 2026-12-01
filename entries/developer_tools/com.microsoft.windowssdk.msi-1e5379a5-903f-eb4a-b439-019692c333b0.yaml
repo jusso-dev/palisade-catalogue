@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-1e5379a5-903f-eb4a-b439-019692c333b0
+name: Universal CRT Redistributable
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1E5379A5-903F-EB4A-B439-019692C333B0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/5eef45d3f7c7b7eaacfade38af930f14/universal%20crt%20redistributable-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

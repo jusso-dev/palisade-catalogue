@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-c896ec13-8ff3-231e-446c-6b4cde35057e
+name: Windows Desktop Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{C896EC13-8FF3-231E-446C-6B4CDE35057E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/a43cf25d4d29e6949fdfa0fb940e0408/windows%20desktop%20extension%20sdk-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

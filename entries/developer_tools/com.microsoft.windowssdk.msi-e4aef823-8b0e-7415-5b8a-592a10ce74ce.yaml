@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-e4aef823-8b0e-7415-5b8a-592a10ce74ce
+name: Application Verifier x64 External Package (DesktopEditions)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{E4AEF823-8B0E-7415-5B8A-592A10CE74CE}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/b87d196adb73bc6637124cc8fe2ad1fc/application%20verifier%20x64%20external%20package%20%28desktopeditions%29-x64_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

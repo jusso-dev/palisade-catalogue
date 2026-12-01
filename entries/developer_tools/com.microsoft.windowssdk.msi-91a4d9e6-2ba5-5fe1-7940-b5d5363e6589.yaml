@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-91a4d9e6-2ba5-5fe1-7940-b5d5363e6589
+name: Windows SDK Modern Versioned Developer Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{91A4D9E6-2BA5-5FE1-7940-B5D5363E6589}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/79c839e4bc2773a283a0de7e82383410/windows%20sdk%20modern%20versioned%20developer%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

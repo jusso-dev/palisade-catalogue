@@ -3,7 +3,7 @@ import json
 import re
 from collections import defaultdict
 from pathlib import Path
-from urllib.parse import urlsplit
+from urllib.parse import unquote, urlsplit
 
 import yaml
 from jsonschema import Draft202012Validator
@@ -43,6 +43,40 @@ def expected_identity(row):
     raise ValueError("unsupported identity")
 
 
+def sdk_releases(root):
+    directory = root / "windows-sdk"
+    sources = json.loads((directory / "sources.json").read_text())["bundles"]
+    rows = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    counts = defaultdict(int)
+    packages = set()
+    for row in rows:
+        digest = row["bundle_sha256"]
+        source = sources[digest]
+        url = urlsplit(row["url"])
+        setup = urlsplit(source["url"])
+        release = re.fullmatch(r"(/download/pr/[0-9a-f-]{36}/).+/winsdksetup[.]exe", setup.path)
+        if (setup.scheme != "https" or setup.netloc != "download.visualstudio.microsoft.com"
+                or not re.fullmatch(r"[0-9a-f]{64}", digest) or not release
+                or url.scheme != "https" or url.netloc != setup.netloc
+                or not url.path.startswith(release[1]) or not url.path.lower().endswith(".msi")
+                or not 0 < row["size"] <= 4 * 1024 * 1024
+                or unquote(url.path.rsplit("/", 1)[-1]).casefold()
+                != row["filename"].rsplit("/", 1)[-1].casefold()):
+            raise ValueError("SDK payload and bootstrapper must belong to the same Microsoft release")
+        if (row["root_sha256"] != "df545bf919a2439c36983b54cdfc903dfa4f37d3996d8d84b4c31eec6f3c163e"
+                or row["signer_cn"] not in {"Microsoft Corporation", "Microsoft Windows Kits Publisher"}
+                or not re.fullmatch(r"[0-9a-f]{40}", row["payload_sha1"])
+                or not row["bundle_package"] or (digest, row["bundle_package"]) in packages):
+            raise ValueError("invalid or duplicate Microsoft SDK registration evidence")
+        if row["catalogue_id"] != "com.microsoft.windowssdk.msi-" + row["upgrade_code"].strip("{}").lower():
+            raise ValueError("invalid SDK component ID")
+        packages.add((digest, row["bundle_package"]))
+        counts[digest] += 1
+    if counts != {digest: source["retained_files"] for digest, source in sources.items()}:
+        raise ValueError("SDK bundle evidence counts differ")
+    return rows
+
+
 def validate(root):
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     factors = set(schema["$defs"]["RiskFactors"]["properties"])
@@ -65,24 +99,27 @@ def validate(root):
         ledger[entry_id] = row
     components = defaultdict(list)
     digests = set()
-    codes = {}
-    for line in (root / "visual-studio" / "installers.jsonl").read_text(encoding="utf-8").splitlines():
-        row = json.loads(line)
+    codes = {row["product_code"].upper(): entry for entry, row in ledger.items() if row.get("product_code")}
+    vs_rows = [json.loads(line) for line in
+               (root / "visual-studio" / "installers.jsonl").read_text(encoding="utf-8").splitlines()]
+    for row in vs_rows:
+        url = urlsplit(row["url"])
+        if (url.scheme != "https" or url.hostname != "download.visualstudio.microsoft.com"
+                or "/" + row["sha256"] + "/" not in url.path or not url.path.lower().endswith(".msi")
+                or row["signer_cn"] != "Microsoft Corporation"):
+            raise ValueError("expected a content-addressed Microsoft Visual Studio installer")
+    for row in [*vs_rows, *sdk_releases(root)]:
         entry_id = row["catalogue_id"]
         digest = row["sha256"]
-        url = urlsplit(row["url"])
         if row["id"] != digest or digest in digests or entry_id in ledger:
             raise ValueError(f"{entry_id}: duplicate component evidence")
         digests.add(digest)
-        if (url.scheme != "https" or url.hostname != "download.visualstudio.microsoft.com"
-                or "/" + digest + "/" not in url.path or not url.path.lower().endswith(".msi")):
-            raise ValueError(f"{entry_id}: expected a content-addressed Microsoft installer")
-        if row["signer_cn"] != "Microsoft Corporation" or row["kind"] != "signed_installer" or row["size"] <= 0:
+        if row["kind"] != "signed_installer" or row["size"] <= 0:
             raise ValueError(f"{entry_id}: invalid Microsoft signer or installer")
         for field in ("sha256", "signer_dn_sha256", "leaf_sha256", "leaf_tbs_sha256", "root_sha256"):
             if not re.fullmatch("[0-9a-f]{64}", row[field]):
                 raise ValueError(f"{entry_id}: invalid {field}")
-        if codes.setdefault(row["product_code"], entry_id) != entry_id:
+        if codes.setdefault(row["product_code"].upper(), entry_id) != entry_id:
             raise ValueError(f"{entry_id}: ambiguous component ProductCode")
         components[entry_id].append(row)
     for line in (root / "advisories" / "deny-hashes.jsonl").read_text(encoding="utf-8").splitlines():

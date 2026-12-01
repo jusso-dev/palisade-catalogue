@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-fe755100-c62b-ab7a-d51b-641667ccdb4d
+name: MSI Development Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FE755100-C62B-AB7A-D51B-641667CCDB4D}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/a55414a6cabf668a834d1f6a14c52de3/msi%20development%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

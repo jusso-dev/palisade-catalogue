@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-a1203a94-b98a-fae9-6f28-8cb0a179a39f
+name: WinRT Intellisense UAP - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A1203A94-B98A-FAE9-6F28-8CB0A179A39F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/550dde4d1c728ffbd697e4818a1e5f8d/winrt%20intellisense%20uap%20-%20other%20languages-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

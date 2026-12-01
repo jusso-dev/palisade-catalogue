@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-22fbd73f-d09e-9635-20de-a52cac9df058
+name: WinRT Intellisense IoT - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{22FBD73F-D09E-9635-20DE-A52CAC9DF058}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/2ac708bcdba11cba29292b11ff3aafbd/winrt%20intellisense%20iot%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

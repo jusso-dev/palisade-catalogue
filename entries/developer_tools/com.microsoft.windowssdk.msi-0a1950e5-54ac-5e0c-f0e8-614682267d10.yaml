@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-0a1950e5-54ac-5e0c-f0e8-614682267d10
+name: Windows SDK Desktop Headers x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{0A1950E5-54AC-5E0C-F0E8-614682267D10}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/dce5026c5efad9cf092ced19c3b600c7/windows%20sdk%20desktop%20headers%20x64-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

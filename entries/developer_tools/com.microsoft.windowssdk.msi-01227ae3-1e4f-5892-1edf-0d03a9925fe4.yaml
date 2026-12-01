@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-01227ae3-1e4f-5892-1edf-0d03a9925fe4
+name: MSI Development Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{01227AE3-1E4F-5892-1EDF-0D03A9925FE4}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/bcb42bf4a26e8850204ec1db4288cd00/msi%20development%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

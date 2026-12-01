@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-edad87da-86b5-ed08-8aee-88bf658fcc8e
+name: Windows SDK for Windows Store Apps Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{EDAD87DA-86B5-ED08-8AEE-88BF658FCC8E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/7e54ad36af53f1fd19138d6f799dd1e5/windows%20sdk%20for%20windows%20store%20apps%20contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

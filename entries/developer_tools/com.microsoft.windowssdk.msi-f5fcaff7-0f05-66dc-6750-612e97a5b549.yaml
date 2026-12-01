@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-f5fcaff7-0f05-66dc-6750-612e97a5b549
+name: Windows App Certification Kit SupportedApiList ARM
+vendor: Microsoft Windows Kits Publisher
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Windows Kits Publisher
+    upgrade_codes:
+    - '{F5FCAFF7-0F05-66DC-6750-612E97A5B549}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/aaa800ffe4d6b6bbca0fa240cecc035a/windows%20app%20certification%20kit%20supportedapilist%20arm-arm_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

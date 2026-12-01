@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-369efe7f-eddc-edfb-1162-ed803f641828
+name: Windows SDK EULA
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{369EFE7F-EDDC-EDFB-1162-ED803F641828}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/bbf21c1bea955df73bcaeda795a9c1d6/windows%20sdk%20eula-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

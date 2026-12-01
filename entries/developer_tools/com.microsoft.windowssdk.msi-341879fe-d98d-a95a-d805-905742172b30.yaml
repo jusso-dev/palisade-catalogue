@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-341879fe-d98d-a95a-d805-905742172b30
+name: Windows SDK Modern Non-Versioned Developer Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{341879FE-D98D-A95A-D805-905742172B30}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/732609a18f78b813b347a7c7a156ba94/windows%20sdk%20modern%20non-versioned%20developer%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

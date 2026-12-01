@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-943559e7-3f84-7026-8394-9f5c60eb0084
+name: Windows SDK for Windows Store Apps Headers
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{943559E7-3F84-7026-8394-9F5C60EB0084}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/529c82421e5108be8e791a1f0e8cd9e8/windows%20sdk%20for%20windows%20store%20apps%20headers-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

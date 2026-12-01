@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-e3847224-146b-9c18-6d43-11ea2617bc4d
+name: Application Verifier arm64 External Package (OnecoreUAP)
+vendor: Microsoft Windows Kits Publisher
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Windows Kits Publisher
+    upgrade_codes:
+    - '{E3847224-146B-9C18-6D43-11EA2617BC4D}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Application%20Verifier%20arm64%20External%20Package%20%28OnecoreUAP%29-arm64_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/winsdksetup.exe

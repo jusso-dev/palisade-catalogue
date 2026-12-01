@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-a8d948a0-17d6-fe40-35fe-e8b79e234cb4
+name: Windows SDK for Windows Store Apps Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A8D948A0-17D6-FE40-35FE-E8B79E234CB4}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/572d3a33dd6e71df46709da1c45342c0/windows%20sdk%20for%20windows%20store%20apps%20libs-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe
