@@ -137,15 +137,18 @@ def visual_studio_dotnet_releases(root):
     directory = root / "dotnet-visual-studio"
     source = json.loads((directory / "sources.json").read_text())
     rows = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    prior = [json.loads(line) for line in (directory / "existing-identities.jsonl").read_text().splitlines()]
     known = {row["sha256"] for row in rows}
     excluded = set(source["excluded"])
+    explained = {row["sha256"] for row in prior}
     if (known & excluded or len(known) != len(rows) or len(known | excluded) != source["selected_files"]
+            or not explained <= excluded or len(explained) != len(prior)
             or len(rows) != source["retained_files"] or len(rows) > source["signed_files"]
             or len({row["catalogue_id"] for row in rows}) != source["new_identities"]
             or sum(row["size"] for row in rows) > source["downloaded_bytes"]
             or not 0 < source["downloaded_bytes"] <= 2 * 1024**3):
         raise ValueError("incomplete or over-budget Visual Studio .NET survey")
-    for row in rows:
+    for row in [*rows, *prior]:
         url = urlsplit(row["url"])
         if (url.scheme != "https" or url.netloc != "download.visualstudio.microsoft.com"
                 or not re.fullmatch(r"/download/pr/[a-f0-9-]{36}/" + row["sha256"] + r"/[^/]+[.]msi", url.path, re.I)
@@ -153,9 +156,16 @@ def visual_studio_dotnet_releases(root):
                 or row["arch"] not in ("x86", "x64") or row["signer_cn"] != ".NET"
                 or row["manufacturer"] != "Microsoft Corporation"
                 or row["root_sha256"] != "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61"
-                or row["signer_dn_sha256"] != "52286aab935b8c94604c8547a1c5095fb230ad726d683cde57bc1742c15f1c4f"
-                or row["catalogue_id"] != "com.microsoft.dotnet.msi-" + row["upgrade_code"].strip("{}").lower()):
+                or row["signer_dn_sha256"] != "52286aab935b8c94604c8547a1c5095fb230ad726d683cde57bc1742c15f1c4f"):
             raise ValueError("invalid .NET MSI registration or signing evidence")
+        if row["sha256"] in explained:
+            path, = (root / "entries").glob("*/" + row["catalogue_id"] + ".yaml")
+            identity = read_yaml(path)["identification"]
+            if (row["installer_product"] not in identity.get("products", [])
+                    or {"publisher": row["signer_cn"], "tbs_hash": row["leaf_tbs_sha256"]} not in identity.get("signers", [])):
+                raise ValueError("prior catalogue identity does not describe these vendor bytes")
+        elif row["catalogue_id"] != "com.microsoft.dotnet.msi-" + row["upgrade_code"].strip("{}").lower():
+            raise ValueError("invalid .NET component ID")
     return rows
 
 

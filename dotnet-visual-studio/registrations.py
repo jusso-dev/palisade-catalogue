@@ -37,7 +37,7 @@ def derive(host, output):
         inventory = json.load(stream)
     with read(ROOT / "cpython-windows/retrospective" / host / "labels.json.gz") as stream:
         prior = json.load(stream)
-    releases = ledger(HERE)
+    releases = ledger(HERE) + [json.loads(line) for line in (HERE / "existing-identities.jsonl").read_text().splitlines()]
     references = defaultdict(list)
     for row in releases:
         key = (normalized(row["product_code"]), row["version"],
