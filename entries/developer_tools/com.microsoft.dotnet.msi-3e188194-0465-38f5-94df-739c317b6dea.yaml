@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-3e188194-0465-38f5-94df-739c317b6dea
+name: Aspire.ProjectTemplates (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{3E188194-0465-38F5-94DF-739C317B6DEA}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/4d6f92b0-80e9-4424-b82b-224e4880060e/5bc0b2ae0fc0e8564e1db28ddc1ff8aaa3ac8dcd63623210a0bbae07b77af519/8a9857555f4aa57a878e10f4f6bda997-x86.msi

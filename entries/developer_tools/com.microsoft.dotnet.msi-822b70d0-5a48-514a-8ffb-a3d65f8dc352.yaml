@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-822b70d0-5a48-514a-8ffb-a3d65f8dc352
+name: Microsoft .NET AppHost Pack - 7.0.20 (x64_arm)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{822B70D0-5A48-514A-8FFB-A3D65F8DC352}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/704a611640b76ab8af19eb0cec7d746dd41b64bde7f70b083ca9fd24bbdff4f2/dotnet-apphost-pack-7.0.20-win-x64_arm.msi

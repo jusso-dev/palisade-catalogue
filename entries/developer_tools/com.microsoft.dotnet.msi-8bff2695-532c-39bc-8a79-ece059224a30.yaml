@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-8bff2695-532c-39bc-8a79-ece059224a30
+name: Microsoft.Maui.Controls.Build.Tasks (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{8BFF2695-532C-39BC-8A79-ECE059224A30}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/ab136132442ae92fc9cf71c41650239105924ecdfc6af5902e9e210e53f46906/d8b0f5fb3c57a15663f29431509dd185-x64.msi

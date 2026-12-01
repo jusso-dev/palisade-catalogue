@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-d617189b-5f6b-449c-e3f4-5c0ef9d38538
+name: Microsoft .NET 6.0 Templates 6.0.428 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{D617189B-5F6B-449C-E3F4-5C0EF9D38538}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/2d0c4ffefe40421911dac27878d9a40965e8fa1dcde4754abab89f5952391183/dotnet-60templates-6.0.428-servicing.24524.3-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-921311c7-e8df-3c91-a93a-13126901dfc3
+name: Microsoft.NET.Runtime.WebAssembly.Sdk (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{921311C7-E8DF-3C91-A93A-13126901DFC3}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/b85ecee1-752d-45b9-ae40-1e6b609f2f0b/7cb58031cf4173f24815cd067d6be159edb9bff1d111836f0cf0274dd7c27441/Microsoft.WebAssembly.Sdk.6.0.36-x86.msi

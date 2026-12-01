@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-f0a70b70-9be7-3de0-a125-c506c0f420bb
+name: Microsoft.NET.Workload.Emscripten.Current.Manifest (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{F0A70B70-9BE7-3DE0-A125-C506C0F420BB}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/c4efcdea8d0be56526d40f5af35590eba3e01f637762296c839e3a82236ec34f/0532bceb61147c684d86135ccf7e13c6-x86.msi

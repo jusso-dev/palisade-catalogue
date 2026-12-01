@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-8b373c7a-0644-35b0-b054-a79adc604781
+name: Microsoft.NET.Runtime.Emscripten.Python (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{8B373C7A-0644-35B0-B054-A79ADC604781}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/88161e33-0b31-4b97-bb4c-c4c5068ea41b/0ed692afe1f376e0f183ee0598b877fc56e9f93c18a7738c9616e76bab984b77/Microsoft.Emscripten.3.1.12.Python.win-x64.7.0.20-x64.msi

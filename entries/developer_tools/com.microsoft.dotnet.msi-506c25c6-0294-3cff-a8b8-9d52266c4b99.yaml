@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-506c25c6-0294-3cff-a8b8-9d52266c4b99
+name: Microsoft.NET.Sdk.Maui.Manifest-9.0.100 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{506C25C6-0294-3CFF-A8B8-9D52266C4B99}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/c3e8bd4791846f756cda9cd2c89280e523be2c7068061bc0a9a3694cae903025/77b7bae86245588b88410efc712668e0-x64.msi

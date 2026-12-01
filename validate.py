@@ -133,6 +133,32 @@ def cpython_releases(root):
     return rows
 
 
+def visual_studio_dotnet_releases(root):
+    directory = root / "dotnet-visual-studio"
+    source = json.loads((directory / "sources.json").read_text())
+    rows = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    known = {row["sha256"] for row in rows}
+    excluded = set(source["excluded"])
+    if (known & excluded or len(known) != len(rows) or len(known | excluded) != source["selected_files"]
+            or len(rows) != source["retained_files"] or len(rows) > source["signed_files"]
+            or len({row["catalogue_id"] for row in rows}) != source["new_identities"]
+            or sum(row["size"] for row in rows) > source["downloaded_bytes"]
+            or not 0 < source["downloaded_bytes"] <= 2 * 1024**3):
+        raise ValueError("incomplete or over-budget Visual Studio .NET survey")
+    for row in rows:
+        url = urlsplit(row["url"])
+        if (url.scheme != "https" or url.netloc != "download.visualstudio.microsoft.com"
+                or not re.fullmatch(r"/download/pr/[a-f0-9-]{36}/" + row["sha256"] + r"/[^/]+[.]msi", url.path, re.I)
+                or not 0 < row["size"] <= 32 * 1024**2 or not 0 < row["discovery_size"] <= 32 * 1024**2
+                or row["arch"] not in ("x86", "x64") or row["signer_cn"] != ".NET"
+                or row["manufacturer"] != "Microsoft Corporation"
+                or row["root_sha256"] != "847df6a78497943f27fc72eb93f9a637320a02b561d0a91b09e87a7807ed7c61"
+                or row["signer_dn_sha256"] != "52286aab935b8c94604c8547a1c5095fb230ad726d683cde57bc1742c15f1c4f"
+                or row["catalogue_id"] != "com.microsoft.dotnet.msi-" + row["upgrade_code"].strip("{}").lower()):
+            raise ValueError("invalid .NET MSI registration or signing evidence")
+    return rows
+
+
 def validate(root):
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     factors = set(schema["$defs"]["RiskFactors"]["properties"])
@@ -174,7 +200,7 @@ def validate(root):
         raise ValueError("duplicate or out-of-cohort MSI manufacturer evidence")
     python_rows = cpython_releases(root)
     python_count = len({row["catalogue_id"] for row in python_rows})
-    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root), *python_rows]:
+    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root), *python_rows, *visual_studio_dotnet_releases(root)]:
         entry_id = row["catalogue_id"]
         digest = row["sha256"]
         if row["id"] != digest or digest in digests or entry_id in ledger:

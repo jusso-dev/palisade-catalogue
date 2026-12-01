@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-e42f39a6-5044-584d-8e8b-9af6fce2b4d7
+name: Microsoft .NET 7.0 Templates 8.0.302 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{E42F39A6-5044-584D-8E8B-9AF6FCE2B4D7}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/cb0d1722fc7f53a4626e9e8c03570a74184660c836d0ea11042a74636773fb27/dotnet-70templates-8.0.302-servicing.24280.2-win-x86.msi

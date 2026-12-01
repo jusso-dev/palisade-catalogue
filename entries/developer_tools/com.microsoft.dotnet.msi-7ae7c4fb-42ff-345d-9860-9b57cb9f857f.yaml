@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-7ae7c4fb-42ff-345d-9860-9b57cb9f857f
+name: Microsoft.NET.Sdk.WebAssembly.Pack (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{7AE7C4FB-42FF-345D-9860-9B57CB9F857F}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/2dce79c71ed7cf88eac5b6a50df4354d21dee514551f1a80afbb9b5efcb9efec/2af3986d50c8bf7e2f99b8a44cf86b5a-x86.msi

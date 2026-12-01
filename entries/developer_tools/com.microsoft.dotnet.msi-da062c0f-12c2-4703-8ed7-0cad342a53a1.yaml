@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-da062c0f-12c2-4703-8ed7-0cad342a53a1
+name: Microsoft ASP.NET Core Module V2 for IIS Express
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{DA062C0F-12C2-4703-8ED7-0CAD342A53A1}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/eeb47c97-3679-4767-91fc-b5ed10abb352/32fdfcba97ddffa246c778a3ea68a873ff76e6ce9fc41104cd05804c49faa7c0/ancm_iis_express_x64_en_v2_7.0.0-preview.4.22226.4.msi

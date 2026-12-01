@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59
+name: Microsoft .NET Runtime - 8.0.34 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{E09F08AB-58A1-715B-0CC0-FD1A54BFBA59}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi

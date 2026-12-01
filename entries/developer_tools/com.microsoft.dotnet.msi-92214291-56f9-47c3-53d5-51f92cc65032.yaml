@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-92214291-56f9-47c3-53d5-51f92cc65032
+name: Microsoft Windows Desktop Runtime - 9.0.23 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{92214291-56F9-47C3-53D5-51F92CC65032}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/2c52b8bd3dd2ec0f7dadaf268b32f08f44771f5621405e96b241529538a789da/windowsdesktop-runtime-9.0.23-win-x86.msi

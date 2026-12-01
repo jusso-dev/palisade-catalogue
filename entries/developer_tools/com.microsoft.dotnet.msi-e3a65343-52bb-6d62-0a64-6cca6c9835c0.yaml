@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-e3a65343-52bb-6d62-0a64-6cca6c9835c0
+name: Microsoft .NET Targeting Pack - 7.0.20 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{E3A65343-52BB-6D62-0A64-6CCA6C9835C0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/6fa61b451e2d0ce9245f65e57b986c26e92102547e95ec77fb137beb8b876717/dotnet-targeting-pack-7.0.20-win-x86.msi

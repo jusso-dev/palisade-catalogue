@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-b80d8fbf-523e-7bef-a9a8-52216d9e4ff2
+name: Microsoft .NET 5.0 Templates 8.0.200 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{B80D8FBF-523E-7BEF-A9A8-52216D9E4FF2}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/08a4ab04-9c33-4f0a-9f52-4dbda1c0246f/33fa313bc5d33eca3b665b74bcd51b2ec169bfaab781ef2dcfd399b2ce57b3bf/dotnet-50templates-8.0.200-rtm.24069.25-win-x64.msi

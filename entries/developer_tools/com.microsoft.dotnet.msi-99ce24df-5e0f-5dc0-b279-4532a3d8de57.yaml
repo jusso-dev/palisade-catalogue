@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-99ce24df-5e0f-5dc0-b279-4532a3d8de57
+name: Microsoft Windows Desktop Targeting Pack - 7.0.20 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{99CE24DF-5E0F-5DC0-B279-4532A3D8DE57}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/d01745e29f88864fefc381d5c1a5b7bc966fcb64b7625f19c878fbae7034025f/windowsdesktop-targeting-pack-7.0.20-win-x64.msi

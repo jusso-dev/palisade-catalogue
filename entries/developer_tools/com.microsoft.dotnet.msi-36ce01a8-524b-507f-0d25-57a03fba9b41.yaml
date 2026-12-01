@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-36ce01a8-524b-507f-0d25-57a03fba9b41
+name: Microsoft .NET Targeting Pack - 8.0.34 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{36CE01A8-524B-507F-0D25-57A03FBA9B41}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/f797d92f1b3a736e4950a777680b7200ddb10e3d1c416fc4a72e0a3ca7b54edf/dotnet-targeting-pack-8.0.34-win-x86.msi

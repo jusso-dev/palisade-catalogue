@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-fefd308d-5f1c-6726-6b7d-d8e89fccc302
+name: Microsoft .NET AppHost Pack - 8.0.34 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{FEFD308D-5F1C-6726-6B7D-D8E89FCCC302}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/7d95db3a8a53229634619035b9322db39ce7fe21387e5efa10871223e2dfbfde/dotnet-apphost-pack-8.0.34-win-x86.msi

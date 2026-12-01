@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-ade2883c-98af-3d7b-b66f-ff9394db30c2
+name: Microsoft.AspNetCore.Components.WebView.Maui (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{ADE2883C-98AF-3D7B-B66F-FF9394DB30C2}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/8dcf6c5c9c366b215bab8527964d62bc0e6c95b60d9e7ffaa263671fc5391fa0/b1e26de2eb274ebde49c4fef99581640-x86.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-8d50fde7-0b84-4900-b60d-bd952979ba0b
+name: Microsoft ASP.NET Core Module V2
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{8D50FDE7-0B84-4900-B60D-BD952979BA0B}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/eeb47c97-3679-4767-91fc-b5ed10abb352/e1eb69b9ae440bb36180757b0d51908952f54c5831f3eaa7e9f6527d207d1e22/aspnetcoremodule_x64_en_v2_7.0.0-preview.4.22226.4.msi

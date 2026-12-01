@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-96776b22-9d05-35e9-903f-49bcde7876c3
+name: Microsoft.NETCore.App.Runtime.AOT.win-x64.Cross.browser-wasm (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{96776B22-9D05-35E9-903F-49BCDE7876C3}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/aad281b9c4aa6b941b1d43d9279c4544fb47e69a257306df38a4cb8d2b81f566/59a323dae1d7a692ed536d6bcce0e4de-x64.msi

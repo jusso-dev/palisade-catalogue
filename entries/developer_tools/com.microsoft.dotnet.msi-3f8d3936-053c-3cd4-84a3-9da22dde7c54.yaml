@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-3f8d3936-053c-3cd4-84a3-9da22dde7c54
+name: Microsoft.NET.Runtime.Emscripten.Node (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{3F8D3936-053C-3CD4-84A3-9DA22DDE7C54}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/e836ff74-2e03-409f-b33e-c0522cacc60b/395b8e737403c18de7e2ec7bb2a27eeabc9f4916530d9d19c78f32b10dec562f/484575b4a3ec822b32ff95eca530bf3f-x64.msi

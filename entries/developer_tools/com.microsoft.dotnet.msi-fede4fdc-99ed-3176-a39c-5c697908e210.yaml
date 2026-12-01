@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-fede4fdc-99ed-3176-a39c-5c697908e210
+name: Microsoft.NETCore.App.Runtime.Mono.maccatalyst-arm64 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{FEDE4FDC-99ED-3176-A39C-5C697908E210}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/32adf0efc88a059ae7ef77c6e0e758acc37c5d0e3ebac1c7b783ed207a55d343/602b7527d63c4a97d97a6c22230237b8-x64.msi

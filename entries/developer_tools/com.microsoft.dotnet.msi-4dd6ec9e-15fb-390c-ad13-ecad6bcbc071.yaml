@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-4dd6ec9e-15fb-390c-ad13-ecad6bcbc071
+name: .NET MAUI SDK (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{4DD6EC9E-15FB-390C-AD13-ECAD6BCBC071}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/e3ce0258184fcfa2a2939d3df34b8405b949379b430fbbf560902c54853f7999/2d5c382bcefc48a2047c0a18694144f6-x86.msi

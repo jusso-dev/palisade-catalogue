@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cdd1f3d7-1d28-3822-986c-c01ef191b7fc
+name: Microsoft.Maui.Essentials (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CDD1F3D7-1D28-3822-986C-C01EF191B7FC}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/5e4cff02c56a3ee41644345fae0038ded3872df52dc9f360f30489678959e45c/c16741632f81a36fda1c1813819bd075-x86.msi

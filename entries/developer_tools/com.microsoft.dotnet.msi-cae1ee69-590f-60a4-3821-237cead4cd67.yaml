@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-cae1ee69-590f-60a4-3821-237cead4cd67
+name: Microsoft Windows Desktop Runtime - 7.0.20 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{CAE1EE69-590F-60A4-3821-237CEAD4CD67}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/14e4abcad35205399f4a0346d55e044037bca4cceb29677bc1937e3487268bed/windowsdesktop-runtime-7.0.20-win-x86.msi

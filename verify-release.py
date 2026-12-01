@@ -39,6 +39,8 @@ def verify(evidence, package_id, path, pal, anchors, manufacturers=None):
         check.update(upgrade_code=msi["upgrade_code"], product_code=msi["product_code"])
         if "discovery_package" in row or "bundle_package" in row:
             check.update(installer_product=msi["product_name"], version=msi["product_version"])
+        if "manufacturer" in row:
+            check["manufacturer"] = msi.get("manufacturer")
         if manufacturers is not None:
             recorded = json.loads(manufacturers.read_bytes())
             names = [name for name, hashes in recorded.items() if digest in hashes]

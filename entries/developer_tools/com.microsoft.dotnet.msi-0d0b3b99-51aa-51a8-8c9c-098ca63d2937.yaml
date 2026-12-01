@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-0d0b3b99-51aa-51a8-8c9c-098ca63d2937
+name: Microsoft .NET SDK 9.0.321 (x86) from Visual Studio
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{0D0B3B99-51AA-51A8-8C9C-098CA63D2937}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/61699f83-3af8-40a4-a4fd-aa8f88b03601/7421c8546a6462a5b12a05d3e7ef7618089638dd0b0d03927a5f1ccc09c4d5b2/dotnet-sdkplaceholder-9.0.321-servicing.26528.10-win-x86.msi

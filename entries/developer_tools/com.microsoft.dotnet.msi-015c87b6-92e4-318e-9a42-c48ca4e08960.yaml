@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-015c87b6-92e4-318e-9a42-c48ca4e08960
+name: .NET MAUI Templates (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{015C87B6-92E4-318E-9A42-C48CA4E08960}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/6bb9d2a1-9ece-456d-ba93-aa56254526d0/75c41c21e0709efb26c59fdf2548bda3f83c16c49f4461f8802e865212dcb146/a44c62fcfd111b92637523771fee05a3-x86.msi

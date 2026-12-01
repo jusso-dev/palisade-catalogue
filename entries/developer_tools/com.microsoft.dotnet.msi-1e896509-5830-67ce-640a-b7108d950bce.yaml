@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-1e896509-5830-67ce-640a-b7108d950bce
+name: Microsoft .NET Targeting Pack - 9.0.23 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{1E896509-5830-67CE-640A-B7108D950BCE}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/0ef5863b8704c4756f4ceaddb1578cdc82a1c1ddd36aa33f5364ed016652489c/dotnet-targeting-pack-9.0.23-win-x86.msi

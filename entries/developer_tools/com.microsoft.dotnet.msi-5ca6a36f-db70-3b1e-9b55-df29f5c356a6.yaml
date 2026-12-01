@@ -1,0 +1,14 @@
+id: com.microsoft.dotnet.msi-5ca6a36f-db70-3b1e-9b55-df29f5c356a6
+name: Microsoft.NETCore.App.Runtime.Mono.android-x64 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio .NET installer component
+identification:
+  installers:
+  - publisher: .NET
+    upgrade_codes:
+    - '{5CA6A36F-DB70-3B1E-9B55-DF29F5C356A6}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/cd35ac06b3f858e1765384b867dfb211cb77f01ad90642b58208d871c44813ad/2e5fdd447574aa7583933fa04e3b8892-x86.msi
