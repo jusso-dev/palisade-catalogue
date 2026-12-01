@@ -1,0 +1,47 @@
+{
+  "appx_framework": {
+    "observed_registrations": 29,
+    "reference_labels": 0,
+    "matched": 0,
+    "ambiguous": 0,
+    "sample_size": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0
+  },
+  "appx_non_framework": {
+    "observed_registrations": 92,
+    "reference_labels": 2,
+    "matched": 0,
+    "ambiguous": 0,
+    "sample_size": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0
+  },
+  "registry_component_child_or_update": {
+    "observed_registrations": 441,
+    "reference_labels": 72,
+    "matched": 1,
+    "ambiguous": 0,
+    "sample_size": 1,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0
+  },
+  "registry_named_top_level": {
+    "observed_registrations": 54,
+    "reference_labels": 15,
+    "matched": 0,
+    "ambiguous": 0,
+    "sample_size": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0
+  },
+  "registry_unnamed_top_level": {
+    "observed_registrations": 14,
+    "reference_labels": 0,
+    "matched": 0,
+    "ambiguous": 0,
+    "sample_size": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0
+  }
+}

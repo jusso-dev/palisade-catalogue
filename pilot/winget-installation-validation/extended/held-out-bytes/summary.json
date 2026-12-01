@@ -1,0 +1,56 @@
+{
+  "replay_outcomes": {
+    "Command '['/tmp/pal78-vs-inspector', 'fileid', 'inspect', '--json', '--tiers', 't0,t1,t2,t3,t5', '--": 1,
+    "HTTP 404": 3,
+    "completed": 389,
+    "manifest digest differs": 20,
+    "over byte limit": 129
+  },
+  "diversity": {
+    "distinct_labelled_products": 73,
+    "distinct_validation_check_runs": 279,
+    "distinct_products_in_labelled_sample": 42,
+    "explicit_completed_install_hash_receipts": 491
+  },
+  "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
+  "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "evaluator_executable_sha256": "505ef8a7e69ab55c0434ec403dcc9e41f6e88793cec7e0dd5d2173c2621d40c6",
+  "inspector_executable_sha256": "43005fa25391bfdce3856838fc4018d2aa4b1864e7a333a05e5e4757ccd77a44",
+  "counts": {
+    "validations": 635,
+    "replayed": 389,
+    "seed_bytes_excluded": 93,
+    "unavailable": 153
+  },
+  "report": {
+    "catalogue_version": "0.2.0",
+    "observations": 542,
+    "matched": 266,
+    "ambiguous": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0,
+    "passed": false
+  },
+  "artifacts": {
+    "inventory.json.gz": {
+      "uncompressed_sha256": "d4842289a990449bc46e411cdb27c389985159e412d65812a4dbf231c74dab28",
+      "compressed_sha256": "26b78defedacad1e3c2006f348e75f8e717cf604959150f2050d37f16570c476"
+    },
+    "labels.json.gz": {
+      "uncompressed_sha256": "e20a5c65b166ff9ec3e094846a45b90d2bb8dd88462526cbd488219b83323dcd",
+      "compressed_sha256": "c2b9237a548b819b08bd984bc7dba73ae7ddad8700609944e7ecb4e99e21675c"
+    },
+    "report.json.gz": {
+      "uncompressed_sha256": "643567165f684027992efebf36e617a0317dd3876c6562666e43151d0e611e10",
+      "compressed_sha256": "a9a0ab9209bec764af154724232d5f1f1e99ebb7a286ed28be5ed20e05eb46b9"
+    },
+    "receipts.jsonl.gz": {
+      "uncompressed_sha256": "07361e96bfae2feaa78f577d17ed2e668f0354af1a3bfb27bf7d63e81391d1f5",
+      "compressed_sha256": "4218c46c5ecadbf70fc34dfb6fff9de2709870ade490499b9eea1d7a7be537b4"
+    },
+    "labelled-sample-200.jsonl.gz": {
+      "uncompressed_sha256": "2ab4cbafb8912fccc95c4e8eddca7f06f2fdd1f1019c42f9944dbb7bc497f0ce",
+      "compressed_sha256": "0415d8574befc6e378b5e93d228f9380d9122abcf2713957955234d3cd442e70"
+    }
+  }
+}

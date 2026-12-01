@@ -1,0 +1,49 @@
+{
+  "replay_outcomes": {
+    "HTTP 404": 3,
+    "completed": 118,
+    "manifest digest differs": 6
+  },
+  "diversity": {
+    "distinct_labelled_products": 15,
+    "distinct_validation_check_runs": 45,
+    "distinct_products_in_labelled_sample": 15,
+    "explicit_completed_install_hash_receipts": 101
+  },
+  "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
+  "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "evaluator_executable_sha256": "505ef8a7e69ab55c0434ec403dcc9e41f6e88793cec7e0dd5d2173c2621d40c6",
+  "inspector_executable_sha256": "43005fa25391bfdce3856838fc4018d2aa4b1864e7a333a05e5e4757ccd77a44",
+  "counts": {
+    "validations": 127,
+    "replayed": 118,
+    "unavailable": 9
+  },
+  "report": {
+    "catalogue_version": "0.2.0",
+    "observations": 127,
+    "matched": 84,
+    "ambiguous": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0,
+    "passed": false
+  },
+  "artifacts": {
+    "inventory.json.gz": {
+      "uncompressed_sha256": "81e5001bbb36b571d1a9f075af49d566fe0da5feed7bc4874b375ccf5287d17d",
+      "compressed_sha256": "d983e9ce7723aa6900bc5004497f12efbce3cf1468bb573c579e4ca256622262"
+    },
+    "labels.json.gz": {
+      "uncompressed_sha256": "3c6c4095dfab85d447193ebf33c99d4e004674e1429c23f5fa408429c9cd56eb",
+      "compressed_sha256": "f15a851bdc088bf2df84febf895d1ed80bfb09803ccd9e2a88181b34e1c095d7"
+    },
+    "report.json.gz": {
+      "uncompressed_sha256": "cf0791fdc8c69093c240fc744396565814327eb6e9c17babc20eade6cec35032",
+      "compressed_sha256": "8d929c313ccc8932bbcdc52a3c781d93448f261be1d33ab52f662c9f2c667811"
+    },
+    "receipts.jsonl.gz": {
+      "uncompressed_sha256": "a3c3314661201142a057e9e4de1761e28f41a48a6a20e17a42c5f38019646a87",
+      "compressed_sha256": "31dc05b14aa038f114c400f593fa5e7fd733f0b14b0ce48adca5b54318f55376"
+    }
+  }
+}

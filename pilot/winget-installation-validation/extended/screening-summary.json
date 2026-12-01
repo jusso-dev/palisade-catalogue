@@ -1,0 +1,9 @@
+{
+  "selected_distinct_prs": 1084,
+  "eligible_post_installation_prs": 352,
+  "pending_or_unavailable_prs": 0,
+  "screened_submission_digests": {
+    "uncompressed_sha256": "b1107947c3bfe44b1a1fd50460dc9557287e221aaf57af32e2c2e0fdadcbfc82",
+    "compressed_sha256": "ca819867e1b51c9c53738b6e2b9d59c7c16e3ea5a01f68fc3342c4537a61df1a"
+  }
+}

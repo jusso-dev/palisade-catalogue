@@ -1,0 +1,91 @@
+{
+  "cohort": "development",
+  "source": "https://github.com/jusso-dev/palisade/actions/runs/46607389974/job/142505896335",
+  "original_header": {
+    "type": "metadata",
+    "schema": "palisade.public-windows-inventory.v1",
+    "device": "gha-46607389974-1-x64",
+    "image_os": "win25-vs2026",
+    "image_version": "20261123.321.1",
+    "architecture": "AMD64",
+    "observation_count": 505,
+    "registry_count": 457,
+    "candidate_paths": 480,
+    "unreadable_candidates": 0,
+    "pal_supplied": true
+  },
+  "index_sha256": "b1ed2da5b7b675112de7325a6bacaa2ce1cce4fe7c62e383d6cb1fe3cbcc4f9c",
+  "counts": {
+    "appx_registration": 48,
+    "frameworks": 8,
+    "observations": 505,
+    "with_registered_file_identity": 444,
+    "uninstall_registry": 457,
+    "system_components": 382,
+    "child_registrations": 0,
+    "update_or_hotfix": 0,
+    "unnamed_registrations": 17,
+    "labelled": 8
+  },
+  "outputs": {
+    "observations.jsonl.gz": {
+      "uncompressed_name": "x64-46607389974.jsonl",
+      "uncompressed_sha256": "f5dd11492319b7939187152465d6f20cadb5c00843f7db48428e496308e11f9e",
+      "compressed_sha256": "395535af345be5a98ccd4fb7a570b937c25327139f47bca2d07a97e8f988b0df"
+    },
+    "evaluator-inventory.json.gz": {
+      "uncompressed_name": "inventory.json",
+      "uncompressed_sha256": "0c1f7f7b890aabeac4b5cda67b995554f79840e354eedf692d9df1957a914857",
+      "compressed_sha256": "4f6a881a4a9062781a5d404b024dd3b20f7faf13b225e375d8fde68f5c0669de"
+    },
+    "baseline-labels.json.gz": {
+      "uncompressed_name": "labels-image.json",
+      "uncompressed_sha256": "6680ab247e292485f99d370ef6f14bb4d84fa22dc69080daeb2e2f043e43f6c7",
+      "compressed_sha256": "447df7d3e9ad77d10e6d03ee69dd9432fee64767884d5ba82bfac680a32eba5a"
+    },
+    "labels.json.gz": {
+      "uncompressed_name": "labels-vs.json",
+      "uncompressed_sha256": "d4da6a1e06aca28e78be4206bd9fc7671807391e31f26c9eada783f43bd30131",
+      "compressed_sha256": "09b782c00839073dcba78835347cf348e2f918f318b8d0c681b1e153a348e107"
+    },
+    "baseline-exploratory-report.json.gz": {
+      "uncompressed_name": "report-image.json",
+      "uncompressed_sha256": "186bc843305a075af179cc899ef0cc890b952f8b665c1b25dde3e36b9b21f001",
+      "compressed_sha256": "9ee3e1f1a87fdcf974a7de22fbef0d927ed7f56ba0e8f476f797499b62d0b632"
+    },
+    "component-exploratory-report.json.gz": {
+      "uncompressed_name": "report-vs.json",
+      "uncompressed_sha256": "56d16ba1c88e2037c27d3f783c04899a68053f976837e171912d88440e732d97",
+      "compressed_sha256": "a2f759053c8be1f2fb37cbf0bb7e76b62c95d6e68fdc5eaf9d43927aafafc76c"
+    },
+    "strict-baseline-report.json.gz": {
+      "uncompressed_name": "strict-baseline.json",
+      "uncompressed_sha256": "aaa5f1f09cfa431110296e611ae900d582f7e8f30df66b06d3b4232a0c53a6ea",
+      "compressed_sha256": "67a344bf2154d9d1addbe1593c6fb65feaf37fbba387548beae632d120b46617"
+    },
+    "strict-vs-report.json.gz": {
+      "uncompressed_name": "strict-vs.json",
+      "uncompressed_sha256": "f317f2124e15a63f800535246cc6aa55839a513973c3f49310d571286dfadc23",
+      "compressed_sha256": "e877c3833692f1a056fabe6209bf0f746caf86861f5be6e149b487d29e175f8a"
+    },
+    "reference-ledger.json.gz": {
+      "uncompressed_name": "reference-ledger.json",
+      "uncompressed_sha256": "bb72562f3c7584dd22ed8cddd5408c7cb9fc9a9d5c909ea802d44959b9598ee4",
+      "compressed_sha256": "750f64bb7afd46278ae53f8aae57ebeb02011bbd7e900e25f0c283d7f0010c4f"
+    },
+    "arp-reference-ledger.json.gz": {
+      "uncompressed_name": "arp-reference-ledger.json",
+      "uncompressed_sha256": "033e0db073b17843ec9b65ac97ee6b32c49a61062e57bd87e0215f75defe9efc",
+      "compressed_sha256": "f7d1e2a7293b8cebd6f3a1a2c5e6d31b978f48178f78d002126b5e65cd4d5ff2"
+    },
+    "image-reference-ledger.json.gz": {
+      "uncompressed_name": "image-reference-ledger.json",
+      "uncompressed_sha256": "7978359524f6ba143ce5e55601b7f5f425a2e8d9cebb68b10ae053e8830d8c68",
+      "compressed_sha256": "0303a4d883f11abea4c26991c60275b9bdf926d0b193b198d2640d4365ee38fa"
+    }
+  },
+  "legacy_candidate_signatures": {
+    "with_native_windows_valid_signature": 88,
+    "with_native_and_pal_trusted": 88
+  }
+}
