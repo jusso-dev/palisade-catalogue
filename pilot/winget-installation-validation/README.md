@@ -31,6 +31,8 @@ python3 verify-case.py 024a2afbc59a145081e3c68fa8c916fc130de30e8782f5b897e059461
   --receipts initial/two-checks-held-out/receipts.jsonl.gz
 ```
 
+Run `python3 verify-archive.py` from this directory to check the local archives. It verifies each downloadable sample row against the evaluator judgement and its source receipt, including the package, installer digest, pinned manifest and both check-run links where available.
+
 For offline scoring, decompress any cohort’s inventory and labels. Run the [strict evaluator](https://github.com/jusso-dev/palisade/commit/5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3) against the [frozen catalogue](https://github.com/jusso-dev/palisade-catalogue/tree/bd0dee7b664e6b52849c020b2141a4c97959ac96). Each summary contains compressed and decompressed artifact SHA-256 values. All installer binaries remain with their vendors.
 
 Original derived observations carry the [CC0 dedication](../../LICENSE). Reused WinGet manifest metadata retains the [Microsoft MIT notice](../../LICENSES/WinGet-MIT.txt). The receipts link to primary-source Microsoft validation reports and retain independently extracted facts.
