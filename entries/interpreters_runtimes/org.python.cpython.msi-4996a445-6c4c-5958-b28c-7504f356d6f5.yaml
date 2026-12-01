@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-4996a445-6c4c-5958-b28c-7504f356d6f5
+name: Python 3.13.17 Add to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{4996A445-6C4C-5958-B28C-7504F356D6F5}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe
+- https://www.python.org/downloads/release/python-31317/

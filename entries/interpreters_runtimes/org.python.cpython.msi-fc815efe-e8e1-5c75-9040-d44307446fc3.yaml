@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-fc815efe-e8e1-5c75-9040-d44307446fc3
+name: Python 3.14.10 Core Interpreter (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{FC815EFE-E8E1-5C75-9040-D44307446FC3}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe
+- https://www.python.org/downloads/release/python-31410/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-9a9296c0-b46b-54d2-a34d-279b8ae236f7
+name: Python 3.14.10 Add to Path (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{9A9296C0-B46B-54D2-A34D-279B8AE236F7}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

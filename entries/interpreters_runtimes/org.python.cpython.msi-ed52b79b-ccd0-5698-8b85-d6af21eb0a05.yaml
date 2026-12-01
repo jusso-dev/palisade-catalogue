@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-ed52b79b-ccd0-5698-8b85-d6af21eb0a05
+name: Python 3.15.2 Tcl/Tk Support (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{ED52B79B-CCD0-5698-8B85-D6AF21EB0A05}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-111a9c02-9c8e-5d3a-8055-596bdaa62bee
+name: Python 3.13.17 Core Interpreter (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{111A9C02-9C8E-5D3A-8055-596BDAA62BEE}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe
+- https://www.python.org/downloads/release/python-31317/

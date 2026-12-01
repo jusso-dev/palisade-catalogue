@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-7c9ec27c-c60b-500a-abc5-cec58cc73d82
+name: Python 3.14.10 Test Suite (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{7C9EC27C-C60B-500A-ABC5-CEC58CC73D82}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

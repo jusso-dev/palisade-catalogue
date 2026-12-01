@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-e7d4a723-589d-5475-8ac1-7276fdae8c5f
+name: Python 3.14.10 Documentation (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{E7D4A723-589D-5475-8AC1-7276FDAE8C5F}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

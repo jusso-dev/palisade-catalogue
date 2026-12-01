@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-bc2e5af7-f507-52a8-b9f6-be0270d0dff7
+name: Python 3.15.2 Documentation (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{BC2E5AF7-F507-52A8-B9F6-BE0270D0DFF7}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

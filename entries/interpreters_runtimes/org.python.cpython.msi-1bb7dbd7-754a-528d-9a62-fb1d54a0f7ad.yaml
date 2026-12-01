@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-1bb7dbd7-754a-528d-9a62-fb1d54a0f7ad
+name: Python 3.11.9 Executables (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{1BB7DBD7-754A-528D-9A62-FB1D54A0F7AD}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-51ce82a6-64aa-55c0-a98a-03705fe7872a
+name: Python 3.15.2 Tcl/Tk Support (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{51CE82A6-64AA-55C0-A98A-03705FE7872A}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

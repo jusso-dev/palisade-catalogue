@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-e5ede956-9a32-5f26-ad2a-f359e6cb170f
+name: Python 3.12.10 Development Libraries (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{E5EDE956-9A32-5F26-AD2A-F359E6CB170F}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe
+- https://www.python.org/downloads/release/python-31210/

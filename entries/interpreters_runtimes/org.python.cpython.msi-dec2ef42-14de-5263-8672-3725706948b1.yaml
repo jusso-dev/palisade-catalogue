@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-dec2ef42-14de-5263-8672-3725706948b1
+name: Python 3.11.9 Tcl/Tk Support (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{DEC2EF42-14DE-5263-8672-3725706948B1}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

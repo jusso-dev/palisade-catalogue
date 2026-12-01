@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-54dc79b6-2866-506d-be13-cc9912a61a0d
+name: Python 3.14.10 Development Libraries (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{54DC79B6-2866-506D-BE13-CC9912A61A0D}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

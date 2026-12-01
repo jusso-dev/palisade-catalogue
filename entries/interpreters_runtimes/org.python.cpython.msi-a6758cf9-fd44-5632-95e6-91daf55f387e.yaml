@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a6758cf9-fd44-5632-95e6-91daf55f387e
+name: Python 3.14.10 pip Bootstrap (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A6758CF9-FD44-5632-95E6-91DAF55F387E}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

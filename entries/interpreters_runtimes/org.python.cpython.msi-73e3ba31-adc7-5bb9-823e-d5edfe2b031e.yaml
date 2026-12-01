@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-73e3ba31-adc7-5bb9-823e-d5edfe2b031e
+name: Python 3.15.2 Append to Path (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{73E3BA31-ADC7-5BB9-823E-D5EDFE2B031E}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

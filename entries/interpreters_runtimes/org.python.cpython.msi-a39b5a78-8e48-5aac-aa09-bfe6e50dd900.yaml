@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a39b5a78-8e48-5aac-aa09-bfe6e50dd900
+name: Python 3.11.9 pip Bootstrap (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A39B5A78-8E48-5AAC-AA09-BFE6E50DD900}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe
+- https://www.python.org/downloads/release/python-3119/

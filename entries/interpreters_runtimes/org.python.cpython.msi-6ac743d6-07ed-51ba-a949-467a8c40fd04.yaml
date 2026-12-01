@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-6ac743d6-07ed-51ba-a949-467a8c40fd04
+name: Python 3.13.17 Executables (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{6AC743D6-07ED-51BA-A949-467A8C40FD04}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe
+- https://www.python.org/downloads/release/python-31317/

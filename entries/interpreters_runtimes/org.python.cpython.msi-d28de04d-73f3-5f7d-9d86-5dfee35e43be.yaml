@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-d28de04d-73f3-5f7d-9d86-5dfee35e43be
+name: Python 3.13.17 Documentation (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{D28DE04D-73F3-5F7D-9D86-5DFEE35E43BE}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe
+- https://www.python.org/downloads/release/python-31317/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-fb0ea729-4838-56f3-afed-2df222289980
+name: Python 3.13.17 Standard Library (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{FB0EA729-4838-56F3-AFED-2DF222289980}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe
+- https://www.python.org/downloads/release/python-31317/

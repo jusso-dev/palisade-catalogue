@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-7b90ce33-abb8-5ce7-8bd6-57dc4b96a8e3
+name: Python 3.14.10 Standard Library (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{7B90CE33-ABB8-5CE7-8BD6-57DC4B96A8E3}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe
+- https://www.python.org/downloads/release/python-31410/

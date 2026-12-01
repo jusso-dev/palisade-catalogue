@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-0a5af5f1-014f-5f0e-a712-ebb54431a073
+name: Python 3.13.17 Append to Path (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{0A5AF5F1-014F-5F0E-A712-EBB54431A073}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe
+- https://www.python.org/downloads/release/python-31317/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-6bc831f5-6451-54f0-8db8-e38a2b2fa253
+name: Python 3.12.10 Executables (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{6BC831F5-6451-54F0-8DB8-E38A2B2FA253}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/

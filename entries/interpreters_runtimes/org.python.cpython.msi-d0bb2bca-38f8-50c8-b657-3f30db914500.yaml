@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-d0bb2bca-38f8-50c8-b657-3f30db914500
+name: Python 3.11.9 Documentation (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{D0BB2BCA-38F8-50C8-B657-3F30DB914500}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

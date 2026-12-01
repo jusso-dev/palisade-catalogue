@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a5a11fe5-81f9-5444-aca5-a3ef8ccc5fd3
+name: Python 3.12.10 Standard Library (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A5A11FE5-81F9-5444-ACA5-A3EF8CCC5FD3}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/

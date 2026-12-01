@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-f6e65d7d-1b02-5273-8676-4fed9f4b6492
+name: Python 3.11.9 Standard Library (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{F6E65D7D-1B02-5273-8676-4FED9F4B6492}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-994ddbc6-4001-5f55-844e-2800c143a2f1
+name: Python 3.14.10 Documentation (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{994DDBC6-4001-5F55-844E-2800C143A2F1}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe
+- https://www.python.org/downloads/release/python-31410/

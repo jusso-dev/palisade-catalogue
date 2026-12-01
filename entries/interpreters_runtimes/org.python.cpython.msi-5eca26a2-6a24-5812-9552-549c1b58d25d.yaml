@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-5eca26a2-6a24-5812-9552-549c1b58d25d
+name: Python 3.12.10 Test Suite (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{5ECA26A2-6A24-5812-9552-549C1B58D25D}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-b0db2fb2-a772-5a3d-943d-6f4fde2b899c
+name: Python 3.12.10 Append to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{B0DB2FB2-A772-5A3D-943D-6F4FDE2B899C}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe
+- https://www.python.org/downloads/release/python-31210/

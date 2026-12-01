@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-362e6998-f204-5917-9876-23e5884009b0
+name: Python 3.11.9 Documentation (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{362E6998-F204-5917-9876-23E5884009B0}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

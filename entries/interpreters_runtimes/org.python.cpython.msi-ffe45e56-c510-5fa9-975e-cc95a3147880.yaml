@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-ffe45e56-c510-5fa9-975e-cc95a3147880
+name: Python 3.11.9 Documentation (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{FFE45E56-C510-5FA9-975E-CC95A3147880}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe
+- https://www.python.org/downloads/release/python-3119/

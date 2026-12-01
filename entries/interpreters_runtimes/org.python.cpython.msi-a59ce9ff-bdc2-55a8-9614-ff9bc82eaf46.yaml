@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a59ce9ff-bdc2-55a8-9614-ff9bc82eaf46
+name: Python 3.12.10 Append to Path (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A59CE9FF-BDC2-55A8-9614-FF9BC82EAF46}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10.exe
+- https://www.python.org/downloads/release/python-31210/

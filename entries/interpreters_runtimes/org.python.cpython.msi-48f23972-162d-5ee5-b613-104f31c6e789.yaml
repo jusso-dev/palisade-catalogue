@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-48f23972-162d-5ee5-b613-104f31c6e789
+name: Python 3.12.10 Add to Path (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{48F23972-162D-5EE5-B613-104F31C6E789}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/

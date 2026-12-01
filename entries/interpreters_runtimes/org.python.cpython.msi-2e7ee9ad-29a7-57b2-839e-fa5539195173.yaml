@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-2e7ee9ad-29a7-57b2-839e-fa5539195173
+name: Python 3.12.10 Documentation (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{2E7EE9AD-29A7-57B2-839E-FA5539195173}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/

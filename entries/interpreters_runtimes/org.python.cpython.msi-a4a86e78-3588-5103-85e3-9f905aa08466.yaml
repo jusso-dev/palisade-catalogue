@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a4a86e78-3588-5103-85e3-9f905aa08466
+name: Python 3.12.10 Add to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A4A86E78-3588-5103-85E3-9F905AA08466}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe
+- https://www.python.org/downloads/release/python-31210/

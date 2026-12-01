@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-25e91240-64cc-557d-9b8b-f30815663fbd
+name: Python 3.15.2 Test Suite (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{25E91240-64CC-557D-9B8B-F30815663FBD}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

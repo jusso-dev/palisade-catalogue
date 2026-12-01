@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-c7004fbc-f07e-5ac8-8f4f-dc33e35d5c80
+name: Python 3.13.17 Tcl/Tk Support (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{C7004FBC-F07E-5AC8-8F4F-DC33E35D5C80}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe
+- https://www.python.org/downloads/release/python-31317/
