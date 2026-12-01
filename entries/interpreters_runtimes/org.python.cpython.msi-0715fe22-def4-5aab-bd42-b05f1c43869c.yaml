@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-0715fe22-def4-5aab-bd42-b05f1c43869c
+name: Python 3.11.9 Utility Scripts (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{0715FE22-DEF4-5AAB-BD42-B05F1C43869C}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

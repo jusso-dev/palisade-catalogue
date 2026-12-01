@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-89505ff7-66a3-556c-8f2f-61c5c8509735
+name: Python 3.12.10 Core Interpreter (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{89505FF7-66A3-556C-8F2F-61C5C8509735}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10.exe
+- https://www.python.org/downloads/release/python-31210/

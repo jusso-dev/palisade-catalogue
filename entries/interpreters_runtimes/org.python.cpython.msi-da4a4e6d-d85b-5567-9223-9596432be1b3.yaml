@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-da4a4e6d-d85b-5567-9223-9596432be1b3
+name: Python 3.12.10 Development Libraries (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{DA4A4E6D-D85B-5567-9223-9596432BE1B3}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10.exe
+- https://www.python.org/downloads/release/python-31210/

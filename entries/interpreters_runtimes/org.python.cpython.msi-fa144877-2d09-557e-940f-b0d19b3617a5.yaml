@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-fa144877-2d09-557e-940f-b0d19b3617a5
+name: Python 3.14.10 Development Libraries (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{FA144877-2D09-557E-940F-B0D19B3617A5}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe
+- https://www.python.org/downloads/release/python-31410/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-92f3154e-b4b4-577e-9b1a-43ea1ab5d26d
+name: Python 3.15.2 Standard Library (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{92F3154E-B4B4-577E-9B1A-43EA1AB5D26D}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

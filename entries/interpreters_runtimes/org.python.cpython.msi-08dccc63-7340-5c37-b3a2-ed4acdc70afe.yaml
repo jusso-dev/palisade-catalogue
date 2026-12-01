@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-08dccc63-7340-5c37-b3a2-ed4acdc70afe
+name: Python 3.13.17 Standard Library (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{08DCCC63-7340-5C37-B3A2-ED4ACDC70AFE}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe
+- https://www.python.org/downloads/release/python-31317/

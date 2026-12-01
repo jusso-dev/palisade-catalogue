@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-15b327dc-a48b-5afe-966c-c303c67610f7
+name: Python 3.11.9 Standard Library (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{15B327DC-A48B-5AFE-966C-C303C67610F7}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

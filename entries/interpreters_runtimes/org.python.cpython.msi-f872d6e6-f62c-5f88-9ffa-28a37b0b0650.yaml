@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-f872d6e6-f62c-5f88-9ffa-28a37b0b0650
+name: Python 3.14.10 Standard Library (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{F872D6E6-F62C-5F88-9FFA-28A37B0B0650}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10.exe
+- https://www.python.org/downloads/release/python-31410/

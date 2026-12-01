@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-e0bd0e18-e1bc-5146-ae0e-3f8b8b09b264
+name: Python 3.15.2 Append to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{E0BD0E18-E1BC-5146-AE0E-3F8B8B09B264}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-b45db583-720b-52b0-9247-73920ad76795
+name: Python 3.11.9 Add to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{B45DB583-720B-52B0-9247-73920AD76795}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

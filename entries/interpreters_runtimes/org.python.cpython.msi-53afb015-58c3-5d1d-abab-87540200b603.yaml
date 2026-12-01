@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-53afb015-58c3-5d1d-abab-87540200b603
+name: Python 3.13.17 pip Bootstrap (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{53AFB015-58C3-5D1D-ABAB-87540200B603}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe
+- https://www.python.org/downloads/release/python-31317/

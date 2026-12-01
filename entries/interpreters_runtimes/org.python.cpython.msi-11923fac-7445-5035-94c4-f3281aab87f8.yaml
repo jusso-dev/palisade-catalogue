@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-11923fac-7445-5035-94c4-f3281aab87f8
+name: Python 3.15.2 Add to Path (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{11923FAC-7445-5035-94C4-F3281AAB87F8}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe
+- https://www.python.org/downloads/release/python-3152/

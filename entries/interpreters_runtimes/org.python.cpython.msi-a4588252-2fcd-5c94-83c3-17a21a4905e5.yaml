@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a4588252-2fcd-5c94-83c3-17a21a4905e5
+name: Python 3.11.9 Append to Path (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A4588252-2FCD-5C94-83C3-17A21A4905E5}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

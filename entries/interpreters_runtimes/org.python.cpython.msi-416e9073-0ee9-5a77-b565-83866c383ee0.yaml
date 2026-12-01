@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-416e9073-0ee9-5a77-b565-83866c383ee0
+name: Python 3.11.9 Add to Path (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{416E9073-0EE9-5A77-B565-83866C383EE0}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe
+- https://www.python.org/downloads/release/python-3119/

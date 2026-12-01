@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-3a2c70bb-510e-55b8-aaa2-86eb34d3dd94
+name: Python 3.15.2 Core Interpreter (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{3A2C70BB-510E-55B8-AAA2-86EB34D3DD94}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

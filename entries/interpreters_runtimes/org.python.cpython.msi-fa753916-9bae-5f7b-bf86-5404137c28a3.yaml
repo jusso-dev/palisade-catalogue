@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-fa753916-9bae-5f7b-bf86-5404137c28a3
+name: Python 3.12.10 Test Suite (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{FA753916-9BAE-5F7B-BF86-5404137C28A3}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe
+- https://www.python.org/downloads/release/python-31210/

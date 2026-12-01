@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-1192e7a2-4415-5b71-80ae-08518b2cc99a
+name: Python 3.13.17 Test Suite (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{1192E7A2-4415-5B71-80AE-08518B2CC99A}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe
+- https://www.python.org/downloads/release/python-31317/

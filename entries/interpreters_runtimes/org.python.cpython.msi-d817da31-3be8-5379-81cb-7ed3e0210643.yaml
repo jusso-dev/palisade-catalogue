@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-d817da31-3be8-5379-81cb-7ed3e0210643
+name: Python 3.11.9 Core Interpreter (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{D817DA31-3BE8-5379-81CB-7ED3E0210643}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-b24c27c3-ae2c-5e93-8c9a-afce239d3fb7
+name: Python 3.13.17 Test Suite (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{B24C27C3-AE2C-5E93-8C9A-AFCE239D3FB7}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe
+- https://www.python.org/downloads/release/python-31317/

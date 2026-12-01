@@ -103,6 +103,36 @@ def dotnet_releases(root):
     return rows
 
 
+def cpython_releases(root):
+    directory = root / "cpython-windows"
+    sources = json.loads((directory / "sources.json").read_text())["bundles"]
+    counts = defaultdict(int)
+    for digest, source in sources.items():
+        v = source["release"]
+        suffix = {"arm64": "-arm64", "x64": "-amd64", "x86": ""}[source["arch"]]
+        if (digest != source["sha256"] or not re.fullmatch("[0-9a-f]{64}", digest)
+                or not re.fullmatch(r"3[.][0-9]+[.][0-9]+", v)
+                or source["url"] != f"https://www.python.org/ftp/python/{v}/python-{v}{suffix}.exe"
+                or source["signer_cn"] != "Python Software Foundation"
+                or not 0 < source["size"] <= 42 * 1024**2):
+            raise ValueError("invalid CPython Windows setup reference")
+    rows = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    for row in rows:
+        references = row["bundles"]
+        if (not references or any(not members for members in references.values())
+                or row["url"] != sources[min(references)]["url"] or row["signer_cn"] != "Python Software Foundation"
+                or row["manufacturer"] != row["signer_cn"]
+                or row["catalogue_id"] != "org.python.cpython.msi-" + row["upgrade_code"].strip("{}").lower()):
+            raise ValueError("invalid CPython component registration evidence")
+        for digest in references:
+            if digest not in sources:
+                raise ValueError("unknown CPython source bundle")
+            counts[digest] += 1
+    if counts != {digest: source["retained"] for digest, source in sources.items()}:
+        raise ValueError("CPython release evidence count differs")
+    return rows
+
+
 def validate(root):
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     factors = set(schema["$defs"]["RiskFactors"]["properties"])
@@ -142,7 +172,9 @@ def validate(root):
     measured = [digest for values in manufacturers.values() for digest in values]
     if len(set(measured)) != len(measured) or not set(measured) <= cohort:
         raise ValueError("duplicate or out-of-cohort MSI manufacturer evidence")
-    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root)]:
+    python_rows = cpython_releases(root)
+    python_count = len({row["catalogue_id"] for row in python_rows})
+    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root), *python_rows]:
         entry_id = row["catalogue_id"]
         digest = row["sha256"]
         if row["id"] != digest or digest in digests or entry_id in ledger:
@@ -219,7 +251,8 @@ def validate(root):
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate({**header, "entries": entries})
     assessed = sum(not entry.get("unassessed", False) for entry in entries)
-    print(f"{product_count} WinGet product identities, {component_count} Microsoft component identities, "
+    print(f"{product_count} WinGet product identities, {component_count - python_count} Microsoft component identities, "
+          f"{python_count} CPython component identities, "
           f"{advisory_count} advisory deny entries, {assessed} assessed")
 
 

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-2af05eb8-1dc9-5ea8-b683-fd1c1d8ada8d
+name: Python 3.11.9 Tcl/Tk Support (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{2AF05EB8-1DC9-5EA8-B683-FD1C1D8ADA8D}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-amd64.exe
+- https://www.python.org/downloads/release/python-3119/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-6eaf850e-dc1f-5922-8af1-5f20e691a5a2
+name: Python 3.13.17 Tcl/Tk Support (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{6EAF850E-DC1F-5922-8AF1-5F20E691A5A2}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe
+- https://www.python.org/downloads/release/python-31317/

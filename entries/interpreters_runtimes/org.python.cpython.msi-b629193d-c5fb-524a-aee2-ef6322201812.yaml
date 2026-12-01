@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-b629193d-c5fb-524a-aee2-ef6322201812
+name: Python 3.11.9 Executables (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{B629193D-C5FB-524A-AEE2-EF6322201812}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

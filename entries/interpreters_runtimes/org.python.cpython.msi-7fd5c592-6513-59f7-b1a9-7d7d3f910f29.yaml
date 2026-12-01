@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-7fd5c592-6513-59f7-b1a9-7d7d3f910f29
+name: Python 3.15.2 Add to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{7FD5C592-6513-59F7-B1A9-7D7D3F910F29}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

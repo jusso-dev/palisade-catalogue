@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-db896434-f92f-54ec-bf22-a4bb18a55817
+name: Python 3.12.10 Documentation (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{DB896434-F92F-54EC-BF22-A4BB18A55817}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10.exe
+- https://www.python.org/downloads/release/python-31210/

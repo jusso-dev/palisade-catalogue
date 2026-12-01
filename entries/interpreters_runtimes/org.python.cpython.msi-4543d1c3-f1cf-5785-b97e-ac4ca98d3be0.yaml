@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-4543d1c3-f1cf-5785-b97e-ac4ca98d3be0
+name: Python 3.13.17 Executables (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{4543D1C3-F1CF-5785-B97E-AC4CA98D3BE0}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-amd64.exe
+- https://www.python.org/downloads/release/python-31317/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-f7583f94-4227-5b18-a612-cdc80aaf5c0c
+name: Python 3.14.10 Append to Path (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{F7583F94-4227-5B18-A612-CDC80AAF5C0C}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-arm64.exe
+- https://www.python.org/downloads/release/python-31410/

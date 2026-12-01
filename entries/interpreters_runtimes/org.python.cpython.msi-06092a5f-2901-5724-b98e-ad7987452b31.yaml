@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-06092a5f-2901-5724-b98e-ad7987452b31
+name: Python 3.15.2 Standard Library (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{06092A5F-2901-5724-B98E-AD7987452B31}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-arm64.exe
+- https://www.python.org/downloads/release/python-3152/

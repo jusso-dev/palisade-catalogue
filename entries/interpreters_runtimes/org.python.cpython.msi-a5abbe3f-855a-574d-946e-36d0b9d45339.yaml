@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-a5abbe3f-855a-574d-946e-36d0b9d45339
+name: Python 3.15.2 Documentation (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{A5ABBE3F-855A-574D-946E-36D0B9D45339}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

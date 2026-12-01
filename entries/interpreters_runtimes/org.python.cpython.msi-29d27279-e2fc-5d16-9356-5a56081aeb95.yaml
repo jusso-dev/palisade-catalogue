@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-29d27279-e2fc-5d16-9356-5a56081aeb95
+name: Python 3.15.2 pip Bootstrap (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{29D27279-E2FC-5D16-9356-5A56081AEB95}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe
+- https://www.python.org/downloads/release/python-3152/

@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-c742cdf5-7c2c-5f90-8b31-637d1d964554
+name: Python 3.11.9 Core Interpreter (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{C742CDF5-7C2C-5F90-8B31-637D1D964554}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9.exe
+- https://www.python.org/downloads/release/python-3119/

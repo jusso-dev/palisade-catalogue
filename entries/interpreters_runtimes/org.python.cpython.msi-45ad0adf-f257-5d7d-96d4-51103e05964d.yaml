@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-45ad0adf-f257-5d7d-96d4-51103e05964d
+name: Python 3.13.17 Core Interpreter (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{45AD0ADF-F257-5D7D-96D4-51103E05964D}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17.exe
+- https://www.python.org/downloads/release/python-31317/

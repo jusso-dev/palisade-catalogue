@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-c281cd7f-ed86-5771-9feb-36140d9d51cb
+name: Python 3.13.17 Test Suite (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{C281CD7F-ED86-5771-9FEB-36140D9D51CB}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.13.17/python-3.13.17-arm64.exe
+- https://www.python.org/downloads/release/python-31317/

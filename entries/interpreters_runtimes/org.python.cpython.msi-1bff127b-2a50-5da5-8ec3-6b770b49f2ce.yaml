@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-1bff127b-2a50-5da5-8ec3-6b770b49f2ce
+name: Python 3.15.2 Core Interpreter (32-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{1BFF127B-2A50-5DA5-8EC3-6B770B49F2CE}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2.exe
+- https://www.python.org/downloads/release/python-3152/

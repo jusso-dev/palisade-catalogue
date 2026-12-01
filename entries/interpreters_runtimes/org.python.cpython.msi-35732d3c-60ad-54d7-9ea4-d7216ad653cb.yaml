@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-35732d3c-60ad-54d7-9ea4-d7216ad653cb
+name: Python 3.14.10 Tcl/Tk Support (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{35732D3C-60AD-54D7-9EA4-D7216AD653CB}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.14.10/python-3.14.10-amd64.exe
+- https://www.python.org/downloads/release/python-31410/

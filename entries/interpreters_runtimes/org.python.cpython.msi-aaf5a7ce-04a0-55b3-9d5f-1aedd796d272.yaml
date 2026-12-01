@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-aaf5a7ce-04a0-55b3-9d5f-1aedd796d272
+name: Python 3.12.10 Core Interpreter (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{AAF5A7CE-04A0-55B3-9D5F-1AEDD796D272}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-arm64.exe
+- https://www.python.org/downloads/release/python-31210/

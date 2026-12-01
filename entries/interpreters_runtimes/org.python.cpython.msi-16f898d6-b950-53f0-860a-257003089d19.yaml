@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-16f898d6-b950-53f0-860a-257003089d19
+name: Python 3.15.2 Test Suite (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{16F898D6-B950-53F0-860A-257003089D19}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.15.2/python-3.15.2-amd64.exe
+- https://www.python.org/downloads/release/python-3152/

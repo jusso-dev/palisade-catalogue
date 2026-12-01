@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-0eb77e7b-3f2b-57cb-aacd-fd2cb0cfaa53
+name: Python 3.11.9 Test Suite (ARM64)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{0EB77E7B-3F2B-57CB-AACD-FD2CB0CFAA53}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.11.9/python-3.11.9-arm64.exe
+- https://www.python.org/downloads/release/python-3119/

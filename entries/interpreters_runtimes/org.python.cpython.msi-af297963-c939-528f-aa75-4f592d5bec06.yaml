@@ -1,0 +1,15 @@
+id: org.python.cpython.msi-af297963-c939-528f-aa75-4f592d5bec06
+name: Python 3.12.10 Tcl/Tk Support (64-bit)
+vendor: Python Software Foundation
+category: interpreters_runtimes
+subcategories:
+- CPython Windows installer component
+identification:
+  installers:
+  - publisher: Python Software Foundation
+    upgrade_codes:
+    - '{AF297963-C939-528F-AA75-4F592D5BEC06}'
+unassessed: true
+references:
+- https://www.python.org/ftp/python/3.12.10/python-3.12.10-amd64.exe
+- https://www.python.org/downloads/release/python-31210/
