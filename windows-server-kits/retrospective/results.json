@@ -1,0 +1,85 @@
+{
+  "development/arm64": {
+    "all_matches": {
+      "confirmed": 40,
+      "contradictory": 1
+    },
+    "ambiguous": 0,
+    "catalogue_version": "0.6.0",
+    "false_in_sample": 1,
+    "inventory_sha256": "e9573cc5d6d2558453d59988e17cf3e5d163da21d4f20c71429b0f4de112cf7d",
+    "labels": 128,
+    "labels_sha256": "1bb67889f1cbe8c77bd411519dbd1f92572f0b5efe7402753477fdf18b91b427",
+    "matched": 41,
+    "new_matches": 0,
+    "new_reference_disagreements": 0,
+    "new_signature_flags": 0,
+    "observations": 630,
+    "passed": false,
+    "previous_matches_retained": 41,
+    "previous_signature_flags": 41,
+    "raw_matches": 1,
+    "report_sha256": "d296fab372b768789d4a12ecbfbb674d369f574e057d8bdd0179d56ec7fd7075",
+    "sample": 41,
+    "unlabelled_in_sample": 0
+  },
+  "development/x64": {
+    "all_matches": {
+      "confirmed": 54,
+      "contradictory": 1
+    },
+    "ambiguous": 0,
+    "catalogue_version": "0.6.0",
+    "false_in_sample": 1,
+    "inventory_sha256": "b06a4a261efd64d6854359e5736ccffe653b07e6f92d75fe2720b47a463dd703",
+    "labels": 144,
+    "labels_sha256": "66f33d05561f1e17b1349b31e80cf59206ddd413ca3d328eba26c3a9372ddd5a",
+    "matched": 55,
+    "new_matches": 0,
+    "new_reference_disagreements": 0,
+    "new_signature_flags": 0,
+    "observations": 505,
+    "passed": false,
+    "previous_matches_retained": 55,
+    "previous_signature_flags": 55,
+    "raw_matches": 1,
+    "report_sha256": "58e6063be9901031cd67954a0c92e49d548b2aa8dad6da33eabbbe3bcd5b9fcf",
+    "sample": 55,
+    "unlabelled_in_sample": 0
+  },
+  "held-out-windows-2022": {
+    "all_matches": {
+      "confirmed": 500,
+      "contradictory": 3,
+      "unresolved": 3
+    },
+    "ambiguous": 0,
+    "catalogue_version": "0.6.0",
+    "false_in_sample": 2,
+    "inventory_sha256": "005492ecbb389f3532237f568496093d16824851d95c9878bb187c34736ea91d",
+    "labels": 509,
+    "labels_sha256": "5e7d5384bb03a9d7dfe5ef0f2858cadd4651c552ddf81e1afd701dfc6bfbcae9",
+    "matched": 506,
+    "new_matches": 73,
+    "new_reference_disagreements": 0,
+    "new_signature_flags": 0,
+    "observations": 707,
+    "passed": false,
+    "previous_matches_retained": 433,
+    "previous_signature_flags": 0,
+    "raw_matches": 506,
+    "report_sha256": "06d546bc91b3934e5465123b1dc2fb47ad02ede539d511743a7efc9e555edd73",
+    "sample": 200,
+    "unlabelled_in_sample": 0
+  },
+  "separate_controlled_installations": {
+    "ambiguous": 0,
+    "catalogue_version": "0.6.0",
+    "false_in_sample": 0,
+    "matched": 230,
+    "observations": 491,
+    "passed": false,
+    "sample": 200,
+    "unlabelled_in_sample": 0
+  }
+}

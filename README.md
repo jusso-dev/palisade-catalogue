@@ -2,7 +2,7 @@
 
 This is a separately licensed, offline catalogue of Windows application and component identities and optional exact-file deny suggestions. An identity match supplies a suggestion for an administrator. All entries in 0.2.0 are marked `unassessed: true`. Risk and business ratings require independent research.
 
-Version 0.6.0 adds 155 verified Windows SDK and Driver Kit component identities from six signed Microsoft setup manifests. [Windows Server kit survey](windows-server-kits/README.md)
+Version 0.6.0 adds 155 verified Windows SDK and Driver Kit component identities from six signed Microsoft setup manifests. The archived Server 2022 replay matches 506/707 registrations with 198/200 sample IDs agreeing. [Kit survey](windows-server-kits/README.md) · [Coverage and precision](windows-server-kits/retrospective/README.md)
 
 Version 0.5.0 adds 217 .NET components from separately signed Microsoft MSI releases for Visual Studio 2022. The Server 2022 replay matches 433/707 registrations with 198/200 sampled labels confirmed. [Release survey](dotnet-visual-studio/README.md) · [Retrospective results and disagreements](dotnet-visual-studio/retrospective/README.md)
 
