@@ -1,0 +1,13 @@
+id: gov.cisa.aa23-061a.royal-ransomware
+name: Royal ransomware specimen identified in AA23-061A
+vendor: Unknown
+category: known_malicious
+identification:
+  deny_hashes:
+    - 338228a3e79f3993abc102cbac2ff253c84965213d59ac30892538cdd9b0a22b
+recommended_rules:
+  - deny_hash
+unassessed: true
+references:
+  - https://www.cisa.gov/sites/default/files/2023-11/aa23-061a-stopransomware-royal-ransomware-update.pdf#page=16
+notes: FBI and CISA identified this whole-file SHA-256 in their Royal ransomware advisory. The optional rule applies only to files with these exact bytes.

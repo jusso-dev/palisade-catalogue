@@ -44,6 +44,7 @@ def expected_identity(row):
 def validate(root):
     entries = []
     ledger = {}
+    advisories = {}
     keys = set()
     for line in (root / "evidence.jsonl").read_text(encoding="utf-8").splitlines():
         row = json.loads(line)
@@ -58,14 +59,36 @@ def validate(root):
             if not re.fullmatch("[0-9a-f]{64}", row[field]):
                 raise ValueError(f"{entry_id}: invalid {field}")
         ledger[entry_id] = row
+    for line in (root / "advisories" / "deny-hashes.jsonl").read_text(encoding="utf-8").splitlines():
+        row = json.loads(line)
+        entry_id = row["catalogue_id"]
+        if entry_id in advisories or entry_id in ledger:
+            raise ValueError(f"{entry_id}: duplicate advisory identity")
+        if row["evidence_type"] != "published_whole_file_sha256" or not re.fullmatch("[0-9a-f]{64}", row["sha256"]):
+            raise ValueError(f"{entry_id}: invalid advisory digest")
+        if not row["source"].startswith("https://") or not row["publication"].strip():
+            raise ValueError(f"{entry_id}: missing published source")
+        if any(sample["sha256"] == row["sha256"] for sample in ledger.values()):
+            raise ValueError(f"{entry_id}: advisory overlaps a vendor release")
+        advisories[entry_id] = row
+    product_count = len(ledger)
+    advisory_count = len(advisories)
     for path in sorted((root / "entries").glob("*/*")):
         entry = read_yaml(path)
         entry_id = entry["id"]
         if path.name != entry_id + ".yaml" or path.parent.name != entry["category"]:
             raise ValueError(f"{path}: filename or category mismatch")
-        row = ledger.pop(entry_id)
-        identifier = expected_identity(row)
-        if entry["identification"] != identifier or row["manifest_url"] not in entry["references"]:
+        if entry_id in advisories:
+            advisory = advisories.pop(entry_id)
+            identifier = {"deny_hashes": [advisory["sha256"]]}
+            reference = advisory["source"]
+            if entry["category"] != "known_malicious" or entry.get("recommended_rules") != ["deny_hash"]:
+                raise ValueError(f"{entry_id}: malicious digest requires an optional exact-hash deny")
+        else:
+            row = ledger.pop(entry_id)
+            identifier = expected_identity(row)
+            reference = row["manifest_url"]
+        if entry["identification"] != identifier or reference not in entry["references"]:
             raise ValueError(f"{entry_id}: catalogue fields differ from evidence")
         key = json.dumps(identifier, sort_keys=True).casefold()
         if key in keys:
@@ -77,14 +100,14 @@ def validate(root):
         elif "risk" not in entry or "business_value" not in entry:
             raise ValueError(f"{entry_id}: reviewed entries require both ratings")
         entries.append(entry)
-    if ledger or not entries:
+    if ledger or advisories or not entries:
         raise ValueError("entries and evidence must be nonempty and correspond one to one")
     header = read_yaml(root / "catalogue.yaml")
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate({**header, "entries": entries})
     assessed = sum(not entry.get("unassessed", False) for entry in entries)
-    print(f"{len(entries)} identity entries verified against ledger, {assessed} assessed")
+    print(f"{product_count} verified signed-product identities, {advisory_count} advisory deny entries, {assessed} assessed")
 
 
 if __name__ == "__main__":

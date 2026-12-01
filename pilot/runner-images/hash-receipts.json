@@ -1,0 +1,62 @@
+[
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win22/20261123.376",
+    "file": "hostedtoolcache/windows/Python/3.12.10/x64/python-3.12.10-amd64.exe",
+    "package": "Python.Python.3.12",
+    "reference": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L177",
+    "sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb",
+    "version": "3.12.10",
+    "winget_id": "Python.Python.3.12"
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win22/20261123.376",
+    "file": "hostedtoolcache/windows/Python/3.14.10/x64/python-3.14.10-amd64.exe",
+    "package": "Python.Python.3.14",
+    "reference": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L179",
+    "sha256": "92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965",
+    "version": "3.14.10",
+    "winget_id": "Python.Python.3.14"
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win22/20261123.376",
+    "file": "hostedtoolcache/windows/Python/3.15.2/x64/python-3.15.2-amd64.exe",
+    "package": "Python.Python.3.15",
+    "reference": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L180",
+    "sha256": "06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa",
+    "version": "3.15.2",
+    "winget_id": "Python.Python.3.15"
+  },
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win25/20261124.341",
+    "file": "hostedtoolcache/windows/Python/3.12.10/x64/python-3.12.10-amd64.exe",
+    "package": "Python.Python.3.12",
+    "reference": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L170",
+    "sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb",
+    "version": "3.12.10",
+    "winget_id": "Python.Python.3.12"
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win25/20261124.341",
+    "file": "hostedtoolcache/windows/Python/3.14.10/x64/python-3.14.10-amd64.exe",
+    "package": "Python.Python.3.14",
+    "reference": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L172",
+    "sha256": "92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965",
+    "version": "3.14.10",
+    "winget_id": "Python.Python.3.14"
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win25/20261124.341",
+    "file": "hostedtoolcache/windows/Python/3.15.2/x64/python-3.15.2-amd64.exe",
+    "package": "Python.Python.3.15",
+    "reference": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L173",
+    "sha256": "06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa",
+    "version": "3.15.2",
+    "winget_id": "Python.Python.3.15"
+  }
+]

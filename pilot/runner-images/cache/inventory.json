@@ -1,0 +1,375 @@
+[
+  {
+    "application": "tool:82543cb85a3aebcb507a420f815c41c99d3524f729362f437bc1ee4f448b519f",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:f165836bd93b06ef61f69904f8b28200c0f9e6efee1553c3a17f10be3c7b3c7f",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:258c32fe013708b78ee044f1931d12026df52c79f2f48e832c97bad172d47612",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:7583a0d46be9d2ce0668f2b3de02919a7b6d8e7b805af6d90317d58863d4e830",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:251faf416aa609fe9331ada48bb6b6a9134a06463b8b85df68aa720a1a8124e2",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:314fdd9ef8e675c3958966779f35673cd5725851008e66bb7b503bac551e54a6",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:21f5e36a4be37aa90d3ca9a4a149b6c54574df17dc82a26aead0bf6ee34fa6c6",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:b5354e78f25ad9d45e75ae00557e5a1170ce7dc29033607cfee17fea9f98ec2b",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:79611384ac3574a02dc753c8c2aabb4369c2948c5dbc3e1b88441c463cefc56c",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:46a1876ec036ab4bc2dbb1e127b679bbfe8349077cdf0873b26439f3521aa97e",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:554c8abf9c17833577baa276bd8d8fc6f4644514f73999e7138a76882de9cba2",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win22/20261123.376",
+    "files": [
+      {
+        "content_sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.12.10150.0",
+              "product_name": "Python 3.12.10 (64-bit)",
+              "product_version_quad": "3.12.10150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "dcff12180e3ed199029f67086770e7678bef9156c9beaf5ce86d2616a0724241"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:481086eba38a0907d8ce91c02317ea0dd6f8e8d0d598bc102d22daf181bd608d",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win22/20261123.376",
+    "files": [
+      {
+        "content_sha256": "92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.14.10150.0",
+              "product_name": "Python 3.14.10 (64-bit)",
+              "product_version_quad": "3.14.10150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "372b315763f3040f40e84b1cb8897806d77be06967bb63c793959152d06b9af4"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win22/20261123.376",
+    "files": [
+      {
+        "content_sha256": "06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.15.2150.0",
+              "product_name": "Python 3.15.2 (64-bit)",
+              "product_version_quad": "3.15.2150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "372b315763f3040f40e84b1cb8897806d77be06967bb63c793959152d06b9af4"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:14eb79edbc859fa8ac0856e67345b5caff800086242691a25bcad8dedf45f0a4",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:50e0b41e4f3803dc267705839a198efe448ab88e6d7c4a8c50993513ecf5bbef",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:b71bff9000b3f940ba198ec41103d22d81246fae3ce880b6926031d7745a20ef",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:0c19dab77dae178ff6b230d08488889c1bfd36bb036e58878ad09b81792321b4",
+    "device": "win22/20261123.376",
+    "files": []
+  },
+  {
+    "application": "tool:82543cb85a3aebcb507a420f815c41c99d3524f729362f437bc1ee4f448b519f",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:f165836bd93b06ef61f69904f8b28200c0f9e6efee1553c3a17f10be3c7b3c7f",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:258c32fe013708b78ee044f1931d12026df52c79f2f48e832c97bad172d47612",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:7583a0d46be9d2ce0668f2b3de02919a7b6d8e7b805af6d90317d58863d4e830",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:251faf416aa609fe9331ada48bb6b6a9134a06463b8b85df68aa720a1a8124e2",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:21f5e36a4be37aa90d3ca9a4a149b6c54574df17dc82a26aead0bf6ee34fa6c6",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:46a1876ec036ab4bc2dbb1e127b679bbfe8349077cdf0873b26439f3521aa97e",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:554c8abf9c17833577baa276bd8d8fc6f4644514f73999e7138a76882de9cba2",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win25/20261124.341",
+    "files": [
+      {
+        "content_sha256": "67b5635e80ea51072b87941312d00ec8927c4db9ba18938f7ad2d27b328b95fb",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.12.10150.0",
+              "product_name": "Python 3.12.10 (64-bit)",
+              "product_version_quad": "3.12.10150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "dcff12180e3ed199029f67086770e7678bef9156c9beaf5ce86d2616a0724241"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:481086eba38a0907d8ce91c02317ea0dd6f8e8d0d598bc102d22daf181bd608d",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win25/20261124.341",
+    "files": [
+      {
+        "content_sha256": "92480239264744fe0386a1bd8275786fefa126e3129e56a68e22b52c73329965",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.14.10150.0",
+              "product_name": "Python 3.14.10 (64-bit)",
+              "product_version_quad": "3.14.10150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "372b315763f3040f40e84b1cb8897806d77be06967bb63c793959152d06b9af4"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win25/20261124.341",
+    "files": [
+      {
+        "content_sha256": "06e225a228191b0f4d1dcf6905fbb21bf9f6970d13a2ec63137ab9bee76f15aa",
+        "kind": {
+          "status": "computed",
+          "value": {
+            "content_kind": "pe"
+          }
+        },
+        "pe": {
+          "status": "computed",
+          "value": {
+            "version": {
+              "file_version_quad": "3.15.2150.0",
+              "product_name": "Python 3.15.2 (64-bit)",
+              "product_version_quad": "3.15.2150.0"
+            }
+          }
+        },
+        "schema": "fileid.v1",
+        "signing_state": {
+          "status": "computed",
+          "value": {
+            "signer": {
+              "leaf": {
+                "tbs_hash_sha256": "372b315763f3040f40e84b1cb8897806d77be06967bb63c793959152d06b9af4"
+              },
+              "publisher_name": "Python Software Foundation"
+            },
+            "state": "trusted"
+          }
+        }
+      }
+    ]
+  },
+  {
+    "application": "tool:14eb79edbc859fa8ac0856e67345b5caff800086242691a25bcad8dedf45f0a4",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:50e0b41e4f3803dc267705839a198efe448ab88e6d7c4a8c50993513ecf5bbef",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:b71bff9000b3f940ba198ec41103d22d81246fae3ce880b6926031d7745a20ef",
+    "device": "win25/20261124.341",
+    "files": []
+  },
+  {
+    "application": "tool:0c19dab77dae178ff6b230d08488889c1bfd36bb036e58878ad09b81792321b4",
+    "device": "win25/20261124.341",
+    "files": []
+  }
+]

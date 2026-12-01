@@ -355,6 +355,14 @@
       "additionalProperties": false,
       "description": "How to identify the application's files.",
       "properties": {
+        "deny_hashes": {
+          "description": "Cited whole-file SHA-256 indicators for a known-malicious entry's optional deny template.",
+          "items": {
+            "pattern": "^[A-Fa-f0-9]{64}$",
+            "type": "string"
+          },
+          "type": "array"
+        },
         "installers": {
           "default": [],
           "description": "Installers.",
@@ -535,6 +543,11 @@
         {
           "const": "package_family",
           "description": "Package family name with its publisher.",
+          "type": "string"
+        },
+        {
+          "const": "deny_hash",
+          "description": "An optional deny proposal restricted to observed whole-file SHA-256 values.",
           "type": "string"
         }
       ]
