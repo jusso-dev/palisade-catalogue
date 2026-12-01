@@ -19,6 +19,18 @@ def ledger(path):
     return [json.loads(line) for line in (path / "installers.jsonl").read_text().splitlines()]
 
 
+def reconcile(prior, signed):
+    """Preserve historical references and expose both sources on any disagreement."""
+    labels = {(r["device"], r["application"]): r for r in prior}
+    conflicts = []
+    for row in signed:
+        key = row["device"], row["application"]
+        previous = labels.setdefault(key, row)
+        if previous["entry"] != row["entry"]:
+            conflicts.append({"previous": previous, "signed_registration": row})
+    return [labels[key] for key in sorted(labels)], conflicts
+
+
 def derive(host, output):
     base = ROOT / "pilot/native" / host
     with read(base / "evaluator-inventory.json.gz") as stream:
@@ -32,11 +44,12 @@ def derive(host, output):
                normalized(row["installer_product"]), normalized(row["manufacturer"]))
         references[key].append(row)
     with read(base / "observations.jsonl.gz") as stream:
-        labels = registration["label"](map(json.loads, stream), prior, references)
+        signed = registration["label"](map(json.loads, stream), [], references)
+    labels, conflicts = reconcile(prior, signed)
     old_flags = corroborate(inventory, ledger(ROOT / "cpython-windows"))
     new_flags = corroborate(inventory, releases)
     output.mkdir(parents=True, exist_ok=False)
-    for name, data in [("inventory", inventory), ("labels", labels)]:
+    for name, data in [("inventory", inventory), ("labels", labels), ("reference-conflicts", conflicts)]:
         (output / (name + ".json")).write_text(json.dumps(data, ensure_ascii=False, indent=2) + "\n")
     return old_flags, new_flags
 
