@@ -1,0 +1,86 @@
+{
+  "cohort": "held-out",
+  "tool_artifact_and_pinned_collector_reverified": true,
+  "source": {
+    "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
+    "inspector_commit": "bff4340dd18228556f3eca5b5694ad00e107a8ea",
+    "inspector_sha256": "5f9a904305e46438afb5d3213d5dbb0e297dc725e2fa4c627073cd7e033f279f",
+    "collector_sha256": "5732769c79dc6e055e32392974317ab09473526975a5305ae8c5d667abf8f4dc",
+    "inventory_sha256": "d2b2d38fc9db478bb158a7576bc8b3990a0cb3e48b5dca9b4d5b302819eeb6b1",
+    "run_id": "46620375691",
+    "run_attempt": "1",
+    "device": "gha/win22/20261123.376.1/x64",
+    "observed_registrations": 707,
+    "public_trust_anchors": 554
+  },
+  "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "evaluator_executable_sha256": "505ef8a7e69ab55c0434ec403dcc9e41f6e88793cec7e0dd5d2173c2621d40c6",
+  "runner_job": "https://github.com/jusso-dev/palisade-catalogue/actions/runs/46620375691/job/142557386131",
+  "image_report": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md",
+  "image_report_blob": "7f4224027c3b21b63e8da08d8b4dc4bd0a3f50a0",
+  "original_header": {
+    "type": "metadata",
+    "schema": "palisade.public-windows-inventory.v1",
+    "device": "gha/win22/20261123.376.1/x64",
+    "image_os": "win22",
+    "image_version": "20261123.376.1",
+    "architecture": "AMD64",
+    "observation_count": 707,
+    "registry_count": 675,
+    "candidate_paths": 679,
+    "unreadable_candidates": 0,
+    "pal_supplied": true
+  },
+  "summary": {
+    "index_sha256": "b1ed2da5b7b675112de7325a6bacaa2ce1cce4fe7c62e383d6cb1fe3cbcc4f9c",
+    "devices": {
+      "gha/win22/20261123.376.1/x64": {
+        "capture": "inventory.jsonl",
+        "capture_sha256": "d2b2d38fc9db478bb158a7576bc8b3990a0cb3e48b5dca9b4d5b302819eeb6b1",
+        "counts": {
+          "appx_registration": 32,
+          "frameworks": 2,
+          "observations": 707,
+          "with_registered_file_identity": 652,
+          "uninstall_registry": 675,
+          "system_components": 591,
+          "child_registrations": 0,
+          "update_or_hotfix": 0,
+          "unnamed_registrations": 14,
+          "labelled": 10
+        }
+      }
+    }
+  },
+  "labels": 117,
+  "outputs": {
+    "observations.jsonl.gz": {
+      "uncompressed_sha256": "d2b2d38fc9db478bb158a7576bc8b3990a0cb3e48b5dca9b4d5b302819eeb6b1",
+      "compressed_sha256": "3a19922da29b3c5c72262fb2ab001e581932a11a652a7a1febb1dae767743123"
+    },
+    "evaluator-inventory.json.gz": {
+      "uncompressed_sha256": "005492ecbb389f3532237f568496093d16824851d95c9878bb187c34736ea91d",
+      "compressed_sha256": "d7e83e9aaeb82779cb27046f9f52cd1a9c9c9ffeb195120e19859fd55fedc905"
+    },
+    "labels.json.gz": {
+      "uncompressed_sha256": "6d8503d1b79e92b1af26482ab9d97316e19abc09f7ea41625565b8a97b9c4ab8",
+      "compressed_sha256": "63e7e9153b3aadc83ded42cf52145ec97919033e55640dc9596c2a5a0022a500"
+    },
+    "report.json.gz": {
+      "uncompressed_sha256": "a4bd4b536c06b8bf7621c9b48b5552aa73bb48ec5f245df083c43eeaf59afa7c",
+      "compressed_sha256": "d8b745f24c7a611d99cbc2acf80c1bac5da9093ff10aa8d1b88aef1054190e2e"
+    },
+    "reference-ledger.json.gz": {
+      "uncompressed_sha256": "c072d05271877b909b4cc2b02c63d6c200638e032659e61a8bdd5188910131cc",
+      "compressed_sha256": "0f6f371d72154c98229acef9a88a32ade0711930a6bb71d9b71dc2b626375db2"
+    },
+    "arp-reference-ledger.json.gz": {
+      "uncompressed_sha256": "73cb508ac9fd10758f59d6e79af2611ee81c52b930a1333f13d553d0a9af40a5",
+      "compressed_sha256": "3ae74b00613027be93ebb2e1a55965b80655fec58c1ca3ddcfd1d3918265c4c0"
+    },
+    "image-reference-ledger.json.gz": {
+      "uncompressed_sha256": "c13246b163491237ec50d15592c891a986c187a28775caf96d3fee24e8f18c9f",
+      "compressed_sha256": "9d0833adbea7dd711f23f6314684eb9dd678ceb946114ae8263b89d2824845d6"
+    }
+  }
+}

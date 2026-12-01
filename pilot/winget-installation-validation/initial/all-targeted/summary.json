@@ -1,4 +1,9 @@
 {
+  "replay_outcomes": {
+    "HTTP 404": 3,
+    "completed": 118,
+    "manifest digest differs": 6
+  },
   "diversity": {
     "distinct_labelled_products": 15,
     "distinct_validation_check_runs": 45,

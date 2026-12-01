@@ -37,3 +37,5 @@ To contribute, include the immutable WinGet manifest URL and hash, vendor file S
 Original catalogue measurements, classifications and verification code are dedicated under [CC0 1.0 Universal](LICENSE). Reused WinGet package metadata retains the [Microsoft MIT notice](LICENSES/WinGet-MIT.txt). The JSON Schema comes from the Palisade server's `catalogue schema` command and is redistributed under the [Palisade MIT notice](LICENSES/Palisade-MIT.txt). Product names and trademarks belong to their respective owners. Vendor software and certificates must be obtained under their respective terms.
 
 Host coverage requires independently collected device registrations and reference labels. Retain unmatched installations in the pilot denominator.
+
+The [native Windows pilot](pilot/native/README.md) contains complete captured registration inventories, independent labels and results against the frozen catalogue. The [WinGet installation-validation study](pilot/winget-installation-validation/README.md) publishes a separately sourced 200-case precision sample with immutable Microsoft test receipts.
