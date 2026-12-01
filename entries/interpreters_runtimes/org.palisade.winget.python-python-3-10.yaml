@@ -11,7 +11,43 @@ identification:
     tbs_hash: 81858d813e6ac66a451e73c322125f70a08ce36cab70d589fe31cb5b521eb53a
   products:
   - Python 3.10.11 (64-bit)
-unassessed: true
+risk:
+  remote_control_capability: 0
+  credential_access: 1
+  code_execution_surface: 3
+  known_exploited_vulns: 0
+  eol_status: true
+  update_cadence: 3
+  signing_hygiene: 0
+  data_exfil_potential: 2
+  admin_required: false
+business_value:
+  score: 3
+  rationale: Legacy automation can require this end-of-life release line while jobs migrate to a supported runtime.
+cpe:
+- cpe:2.3:a:python:python:3.10.11:*:*:*:*:*:*:*
+advisories:
+- cpe: cpe:2.3:a:python:python:3.10.11:*:*:*:*:*:*:*
+  cve: CVE-2023-40217
+  cvss_tenths: 53
+  first: 3.10.11150.0
+  last: 3.10.11150.0
+- cpe: cpe:2.3:a:python:python:3.10.11:*:*:*:*:*:*:*
+  cve: CVE-2024-6232
+  cvss_tenths: 75
+  first: 3.10.11150.0
+  last: 3.10.11150.0
+notes: Windows setup identifies CPython 3.10.11 with PE ProductVersion 3.10.11150.0. Ratings describe the runtime
+  it installs. See ratings/cpython.md for the review scope and factor rationale.
+last_reviewed: '2026-12-01'
+status: end_of_life
 references:
 - https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Python/Python/3/10/3.10.11/Python.Python.3.10.installer.yaml
 - https://github.com/microsoft/winget-pkgs/blob/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/p/Python/Python/3/10/3.10.11/Python.Python.3.10.locale.en-US.yaml
+- https://devguide.python.org/versions/
+- https://docs.python.org/3/using/windows.html
+- https://docs.python.org/3/library/
+- https://www.python.org/about/apps/
+- https://github.com/cisagov/kev-data/blob/2e72167134c741e68926dacbbb632ab543b28f13/known_exploited_vulnerabilities.json
+- https://nvd.nist.gov/vuln/detail/CVE-2023-40217
+- https://nvd.nist.gov/vuln/detail/CVE-2024-6232

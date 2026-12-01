@@ -41,7 +41,10 @@ def verify(evidence, package_id, path, pal, anchors):
             raise ValueError("package signature did not validate")
         check["pfn"] = package["pfn"]
     elif row["kind"] == "signed_executable":
-        check["product_name"] = record["pe"]["value"]["version"]["product_name"]
+        version = record["pe"]["value"]["version"]
+        check["product_name"] = version["product_name"]
+        if "pe_product_version" in row:
+            check["pe_product_version"] = version["product_version"]
     else:
         raise ValueError("unsupported evidence kind")
     for key, observed in check.items():
