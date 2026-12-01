@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-49c9f2fc-6d8a-42e4-8de5-3476a37ac205
+name: Microsoft .NET Framework 3.5 Targeting Pack (enu)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{49C9F2FC-6D8A-42E4-8DE5-3476A37AC205}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/9d54248acfe1ed1ff8ae7b40e89a32c876ae2403af0c4f3dfa8df110396c0931/Microsoft.Net.3.5.TargetingPack.Msi.Resources.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-27ee6956-0734-38f6-a021-39d7dff385aa
+name: sptools_Microsoft.VisualStudio.OfficeDeveloperTools.Msi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{27EE6956-0734-38F6-A021-39D7DFF385AA}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a598ff6d-373f-45b1-bee0-d0518ea3b9d3/2c58cfeae764b1f19a0c8d1e6f6152d768e844083b99fc6b902cfabeea78e4d0/Microsoft.VisualStudio.OfficeDeveloperTools.Msi.msi

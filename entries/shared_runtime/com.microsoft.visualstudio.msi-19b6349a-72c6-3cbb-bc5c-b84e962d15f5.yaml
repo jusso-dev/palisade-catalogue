@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-19b6349a-72c6-3cbb-bc5c-b84e962d15f5
+name: Visual C++ Library CRT Appx Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{19B6349A-72C6-3CBB-BC5C-B84E962D15F5}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/b96d47adccaefa84f589c1ce0336aef8e22aaba45f46115438cf32e1224aad86/VC_CRT.Appx.msi

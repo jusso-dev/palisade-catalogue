@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-260acd82-df2b-35d6-83ac-fd35955ea8b2
+name: Microsoft ASP.NET Core 9.0.23 Targeting Pack (arm64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{260ACD82-DF2B-35D6-83AC-FD35955EA8B2}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/c109728e6cb420197118120288bff491083b34849531a0c174d5db4355d98ea9/aspnetcore-targeting-pack-9.0.23-servicing.26523.13-win-arm64.msi

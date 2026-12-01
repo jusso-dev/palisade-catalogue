@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-4038b923-0fd7-3287-85ef-b3ae251b8555
+name: Microsoft .NET Framework 4.5.2 Multi-Targeting Pack
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4038B923-0FD7-3287-85EF-B3AE251B8555}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/d911c1a29f81cc20a386f3871f621a7361ce8d680f9f12eaebdef289ef7d0e10/netfx_452mtpack.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-8379c2da-f5b4-3779-9b7e-9c0ce4eba25d
+name: Visual C++ Library CRT X86 Store Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8379C2DA-F5B4-3779-9B7E-9C0CE4EBA25D}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/9e83f7cae3d4273aaebcf2f727551ed0a5e9f460ad2c5efaee446ad2c29ee954/VC_CRT.X86.Store.msi

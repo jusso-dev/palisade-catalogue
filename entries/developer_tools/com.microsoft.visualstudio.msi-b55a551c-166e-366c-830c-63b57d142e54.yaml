@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b55a551c-166e-366c-830c-63b57d142e54
+name: vs_Graphics_Singletonx86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B55A551C-166E-366C-830C-63B57D142E54}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/61a66c7d7a85c81e53689d01d9915d7d7f40731c9f868ed25acd775b083bd698/Microsoft.VisualStudio.Graphics.Msi.x86.msi

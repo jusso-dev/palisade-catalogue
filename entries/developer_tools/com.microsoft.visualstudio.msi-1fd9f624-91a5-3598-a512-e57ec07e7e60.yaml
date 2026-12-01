@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1fd9f624-91a5-3598-a512-e57ec07e7e60
+name: Visual C++ MSBuild ARM Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1FD9F624-91A5-3598-A512-E57EC07E7E60}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/6df05e2ff003419592345f4615f86b07938687d1432ff486ab792fb4927e4481/VC_Tools.MSBuild.ARM.msi

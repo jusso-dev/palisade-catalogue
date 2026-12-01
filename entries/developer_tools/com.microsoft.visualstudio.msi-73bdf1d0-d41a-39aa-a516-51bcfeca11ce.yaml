@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-73bdf1d0-d41a-39aa-a516-51bcfeca11ce
+name: Microsoft Workflow Debugger v1.0 for amd64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{73BDF1D0-D41A-39AA-A516-51BCFECA11CE}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/74f6f3f41401f7f8eeab857b3ae9041ea93956993359a5ecdb37de75fe3d7a99/WorkflowDebugger_Legacy.msi

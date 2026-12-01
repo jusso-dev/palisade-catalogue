@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-e9a94772-935d-3e6a-bdf1-3310f0bb20db
+name: Microsoft ASP.NET Core 3.1.10 Targeting Pack (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{E9A94772-935D-3E6A-BDF1-3310F0BB20DB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/94196b86-97d6-446e-8718-533f24feb3f4/95c883c38b35bf3118fb7ede1940d7b29216e2c85ceeddaea23d898f02cf1d35/aspnetcore-targeting-pack-3.1.10-servicing.20520.4-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-92eb809e-f05d-4c87-90da-4baf291f6d8c
+name: vs_FileTracker_Singleton
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{92EB809E-F05D-4C87-90DA-4BAF291F6D8C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/4bd3cabe5079315ca28596b89716a04b2cde6e2155143f0ecdbe15ad05d48298/Microsoft.Build.FileTracker.Msi.msi

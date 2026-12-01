@@ -15,7 +15,7 @@ def verify(evidence, package_id, path, pal, anchors):
     with path.open("rb") as stream:
         digest = hashlib.file_digest(stream, "sha256").hexdigest()
     if digest != row["sha256"]:
-        raise ValueError("file does not match the pinned WinGet manifest digest")
+        raise ValueError("file does not match the recorded release digest")
     run = subprocess.run([pal, "fileid", "inspect", "--json", "--tiers", "t0,t1,t2,t3,t5",
                           "--anchor-dir", str(anchors), str(path.resolve())],
                          capture_output=True, text=True, check=True)
@@ -33,6 +33,8 @@ def verify(evidence, package_id, path, pal, anchors):
         if not msi["signature_valid"]:
             raise ValueError("installer signature did not validate")
         check.update(upgrade_code=msi["upgrade_code"], product_code=msi["product_code"])
+        if "discovery_package" in row:
+            check.update(installer_product=msi["product_name"], version=msi["product_version"])
     elif row["kind"] == "signed_package":
         package = record["package"]["value"]
         if not package["signature_valid"]:
@@ -50,7 +52,7 @@ def verify(evidence, package_id, path, pal, anchors):
 
 if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("package_id", help="WinGet package identifier, for example Mozilla.VPN")
+    parser.add_argument("package_id", help="WinGet ID, or the release SHA-256 for the Visual Studio ledger")
     parser.add_argument("file", type=Path)
     parser.add_argument("--evidence", type=Path, default=Path(__file__).with_name("evidence.jsonl"))
     parser.add_argument("--pal", default="pal")

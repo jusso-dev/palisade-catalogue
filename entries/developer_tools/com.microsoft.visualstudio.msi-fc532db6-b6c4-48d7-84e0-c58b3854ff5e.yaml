@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-fc532db6-b6c4-48d7-84e0-c58b3854ff5e
+name: windows_toolscorepkg
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{FC532DB6-B6C4-48D7-84E0-C58B3854FF5E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/341102e1-cf84-4e20-a3ae-ed39c68284f6/14509cf95b0a89b74c2ae7c4dcf10b89aa0ee380f453cf00bd67f0249124f71c/Microsoft.VisualStudio.Windows.Tools.Msi.msi

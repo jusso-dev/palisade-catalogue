@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-2186c278-55b5-608a-036d-6bf539d6434f
+name: Microsoft .NET Standard Targeting Pack - 2.1.0 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{2186C278-55B5-608A-036D-6BF539D6434F}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/26138bea-1396-4e75-8ea1-77b93a01408e/d270e7f8f29ecf30bf4e06d21663ec1a36cfbd8d535cd1a4d011d693e646506f/netstandard-targeting-pack-2.1.0-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-39f5eb23-9635-4e50-9756-14a0fa3c9ae5
+name: Workflow Manager Tools 1.0 for Visual Studio
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{39F5EB23-9635-4E50-9756-14A0FA3C9AE5}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a598ff6d-373f-45b1-bee0-d0518ea3b9d3/d4f63e2a5d8bbd99ced9239d16674f45ad05fad0ca67640a9ff670d0f32f7502/WorkflowManagerTools_x64.msi

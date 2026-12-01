@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f50bacc4-5d9b-4946-891d-0ec8b051445e
+name: vs_minshellsharedmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F50BACC4-5D9B-4946-891D-0EC8B051445E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/0cc84bdab54cbc86d0e86731e395bc919b766037ec7f89af6e38ac9ac37b8a99/Microsoft.VisualStudio.MinShell.Shared.Msi.msi

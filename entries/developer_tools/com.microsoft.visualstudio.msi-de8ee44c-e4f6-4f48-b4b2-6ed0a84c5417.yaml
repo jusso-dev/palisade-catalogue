@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-de8ee44c-e4f6-4f48-b4b2-6ed0a84c5417
+name: IntelliTraceProfilerProxy
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DE8EE44C-E4F6-4F48-B4B2-6ED0A84C5417}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/18a24c82-eca2-4cdf-981e-7713ad6ce07c/fdd2d3d941144eabf0e4bc154b16513f7cb54d755a2c94f16fea11ab0ac3cce0/Microsoft.IntelliTrace.ProfilerProxy.Msi.msi

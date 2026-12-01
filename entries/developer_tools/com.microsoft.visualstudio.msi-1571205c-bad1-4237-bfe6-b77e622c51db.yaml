@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1571205c-bad1-4237-bfe6-b77e622c51db
+name: Microsoft Visual Studio Setup Configuration
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1571205C-BAD1-4237-BFE6-B77E622C51DB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/910a8983-18a1-4a8c-8ffe-57096e3592b4/098a8cffbc90d04c284f63039f90143be9d69502aeeeffaf37530381d0b14196/Microsoft.VisualStudio.Setup.Configuration.msi

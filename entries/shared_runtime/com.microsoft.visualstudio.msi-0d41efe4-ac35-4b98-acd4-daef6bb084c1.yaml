@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-0d41efe4-ac35-4b98-acd4-daef6bb084c1
+name: Microsoft Azure Libraries for .NET – v2.9
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0D41EFE4-AC35-4B98-ACD4-DAEF6BB084C1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/15104d07-0412-4a46-aff4-c9c9e87121e6/5ae25e6db3c902c4dcf31a9d39a270042457d342fb4799284ed1dd4bb2b64d78/MicrosoftAzureLibsForNet-x86.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-730e79c6-b237-3856-8146-4060095b1cd7
+name: Visual C++ Library CRT Desktop Appx Package
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{730E79C6-B237-3856-8146-4060095B1CD7}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/d2fa077f-a814-4fb2-b903-1fca7658d17e/e8ac73c00fdd7c38101c7fa370efdbeb7fb817c09f01846ea52726c60eecdfe5/VC_CRT.Desktop.Appx.110.msi

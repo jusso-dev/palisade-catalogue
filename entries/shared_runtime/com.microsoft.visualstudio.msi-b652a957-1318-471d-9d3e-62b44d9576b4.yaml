@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-b652a957-1318-471d-9d3e-62b44d9576b4
+name: Microsoft .NET Framework 4.7.2 Targeting Pack (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{B652A957-1318-471D-9D3E-62B44D9576B4}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/3e07aa44ec08cdc28ce56850eac805322e266b89fa95ab621a5173d99be7b95d/netfx_472mtpacklp.msi

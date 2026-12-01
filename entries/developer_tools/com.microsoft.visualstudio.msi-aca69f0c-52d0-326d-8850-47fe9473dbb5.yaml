@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-aca69f0c-52d0-326d-8850-47fe9473dbb5
+name: icecap_collection_x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{ACA69F0C-52D0-326D-8850-47FE9473DBB5}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/e4e9b4b5d8a411cdfe7952b2093217721ebcf46cb33b43527678b6589fc6fe70/Microsoft.Icecap.Collection.Msi.x64.msi

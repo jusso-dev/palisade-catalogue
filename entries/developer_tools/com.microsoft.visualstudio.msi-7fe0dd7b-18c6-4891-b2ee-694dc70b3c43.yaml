@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7fe0dd7b-18c6-4891-b2ee-694dc70b3c43
+name: VS Script Debugging Common
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7FE0DD7B-18C6-4891-B2EE-694DC70B3C43}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/940dedd5-7eea-4ef3-82ec-bee31e162ef0/2434c1c002b4a4fec33a67b2e52f9f141ae381c6f656e1401f33ceb7a42ae5ce/scriptdebugging_x86.msi

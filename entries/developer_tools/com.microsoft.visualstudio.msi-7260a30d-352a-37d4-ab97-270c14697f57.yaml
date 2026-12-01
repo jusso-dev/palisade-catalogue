@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7260a30d-352a-37d4-ab97-270c14697f57
+name: Visual C++ Library MFC Headers Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7260A30D-352A-37D4-AB97-270C14697F57}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/71fab29521b1030ef726bf72b583b51d7f3f0ce037015054f27871e323dd1c64/VC_MFC.Headers.msi

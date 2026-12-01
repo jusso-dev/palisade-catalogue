@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-cb16307a-e8c6-43bf-a66f-55a54e56e4d5
+name: vs_filehandler_x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{CB16307A-E8C6-43BF-A66F-55A54E56E4D5}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/2bfd2a7b48f51e3ccfafdbbe11feb8f2ca1e8bd022f6412283066cb71957d3a9/Microsoft.VisualStudio.FileHandler.Msi.x86.msi

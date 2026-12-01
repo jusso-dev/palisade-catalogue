@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-9e71d148-f617-4fbc-b85c-f1684e00e2a0
+name: vs_webtestrecordermsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9E71D148-F617-4FBC-B85C-F1684E00E2A0}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/be58853478fee8dac408b20c92e733e82fe7e788255a433b5530b2220fa088e9/Microsoft.VisualStudio.TestTools.WebLoadTest.WebTestRecorder.Msi.msi

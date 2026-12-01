@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-6273ebe8-cb42-4cab-a050-64865c45227f
+name: vs_minshellmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{6273EBE8-CB42-4CAB-A050-64865C45227F}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f55fba7b-3f02-49b7-9aca-a075049a807d/23b9138bbb464febf912dd549abdccb639a51d4711b1ae166be6cba96914abb9/Microsoft.VisualStudio.MinShell.Msi.msi

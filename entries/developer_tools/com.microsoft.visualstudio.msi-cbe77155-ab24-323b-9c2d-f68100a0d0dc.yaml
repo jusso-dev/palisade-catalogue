@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-cbe77155-ab24-323b-9c2d-f68100a0d0dc
+name: Visual C++ Compiler/Tools X64 Base Resource Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{CBE77155-AB24-323B-9C2D-F68100A0D0DC}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/8b94657b767c3069e0958b0590c92dd964aedb68d44837fe5e84de5df723e221/VC_Tools.X64.Base.Res.msi

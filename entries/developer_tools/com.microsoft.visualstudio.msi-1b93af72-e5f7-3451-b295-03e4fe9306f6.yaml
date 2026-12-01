@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1b93af72-e5f7-3451-b295-03e4fe9306f6
+name: Visual C++ Library MFC X86 Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1B93AF72-E5F7-3451-B295-03E4FE9306F6}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/6336e42c5159c19cea906a5ac6101096075baa1772370f235312a479e8e225c1/VC_MFC.X86.msi

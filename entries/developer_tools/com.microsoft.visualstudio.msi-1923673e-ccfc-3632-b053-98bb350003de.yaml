@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1923673e-ccfc-3632-b053-98bb350003de
+name: Microsoft ASP.NET Core 8.0.34 Targeting Pack (arm64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1923673E-CCFC-3632-B053-98BB350003DE}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/5df99330ad250576cc0ac15736d34aedfa954e463df6c4c86fa6efd87c81c809/aspnetcore-targeting-pack-8.0.34-servicing.26523.11-win-arm64.msi

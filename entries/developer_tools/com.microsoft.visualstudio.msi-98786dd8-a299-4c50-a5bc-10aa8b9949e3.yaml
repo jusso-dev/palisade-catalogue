@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-98786dd8-a299-4c50-a5bc-10aa8b9949e3
+name: vs_CoreEditorFonts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{98786DD8-A299-4C50-A5BC-10AA8B9949E3}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/0caaf501-2fa9-4ed3-a94a-0f0a4c540e73/5560e274926e7af37379ace6faaa146995b09e281ddb8980260b6496da310c9e/CoreEditorFonts.msi

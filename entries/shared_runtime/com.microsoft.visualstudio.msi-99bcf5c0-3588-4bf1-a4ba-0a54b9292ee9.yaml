@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-99bcf5c0-3588-4bf1-a4ba-0a54b9292ee9
+name: Microsoft .NET Framework 4.8.1 Targeting Pack (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{99BCF5C0-3588-4BF1-A4BA-0A54B9292EE9}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f33785ca-afdb-403b-a9aa-1465b7c2737c/866001f742bd06f73b6a64d93e336579ac4f596c61a425afcc6e20a49656c932/netfx_481mtpacklp.msi

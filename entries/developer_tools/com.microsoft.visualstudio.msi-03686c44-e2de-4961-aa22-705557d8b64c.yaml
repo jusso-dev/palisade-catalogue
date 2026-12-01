@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-03686c44-e2de-4961-aa22-705557d8b64c
+name: vs_communitymsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{03686C44-E2DE-4961-AA22-705557D8B64C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/277edaa68a4e5dce897d395f052e65690cf41e657c0cbc8f3546c3996924094e/Microsoft.VisualStudio.Community.Msi.msi

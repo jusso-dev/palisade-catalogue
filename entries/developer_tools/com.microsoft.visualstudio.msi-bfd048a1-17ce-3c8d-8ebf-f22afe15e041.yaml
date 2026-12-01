@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-bfd048a1-17ce-3c8d-8ebf-f22afe15e041
+name: Visual C++ Library MFC Source Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{BFD048A1-17CE-3C8D-8EBF-F22AFE15E041}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/9eadd9373b6d5fbc22556e6b892b04e2130fedc908c47454465bd79ced82b05a/VC_MFC.Source.msi

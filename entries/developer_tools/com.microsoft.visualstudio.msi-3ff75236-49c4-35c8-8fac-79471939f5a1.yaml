@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-3ff75236-49c4-35c8-8fac-79471939f5a1
+name: vs_filehandler_amd64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3FF75236-49C4-35C8-8FAC-79471939F5A1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/19fe4d477bb3f079c66cd779594644024dac33a710eecdce1bf5a72452ef0a04/Microsoft.VisualStudio.FileHandler.Msi.x64.msi

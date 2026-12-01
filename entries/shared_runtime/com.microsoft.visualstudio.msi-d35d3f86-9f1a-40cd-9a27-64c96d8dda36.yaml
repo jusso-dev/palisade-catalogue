@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d35d3f86-9f1a-40cd-9a27-64c96d8dda36
+name: Microsoft .NET Framework 4.7 Targeting Pack (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D35D3F86-9F1A-40CD-9A27-64C96D8DDA36}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/3a5f9ff220ff3400538994423b3d7a33e7a77d60c945519bc15dee48bbb63c74/netfx_47mtpacklp.msi

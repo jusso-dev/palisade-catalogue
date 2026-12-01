@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-cd577096-baac-33c0-9b43-f246697a3a7c
+name: Microsoft ASP.NET Core 3.1.32 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{CD577096-BAAC-33C0-9B43-F246697A3A7C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/e2b1b5a2-ddde-4fcb-8e44-37bc59f97d64/edc164de0200d2bc7f464679ec1a839347a6331a8bb2c6782b3d37b4e5846508/aspnetcore-runtime-3.1.32-servicing.22566.10-win-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-44cc9885-fa1c-4345-92fa-cbbd26b50d1b
+name: Microsoft Azure Authoring Tools - v2.9.7
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{44CC9885-FA1C-4345-92FA-CBBD26B50D1B}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1d2b7547-8e25-4bd1-b74a-b64fa58b8d2b/327d0dd0389d53d457ec1df28263c17d05dc3f378ef95fa0ab8835bc053cfca2/MicrosoftAzureAuthoringTools-x64.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-dcd18d82-604c-3235-b16d-502c445b2417
+name: icecap_collectionresources
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DCD18D82-604C-3235-B16D-502C445B2417}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/a129a36b4fc352f4d159416efc6daf70c98796e92aec752d5e8ee2b241bfd229/Microsoft.Icecap.Collection.Msi.Resources.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-aa01b09c-39d0-4651-b2bd-baa02637cce4
+name: vs_vswebprotocolselectormsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{AA01B09C-39D0-4651-B2BD-BAA02637CCE4}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/a7bc0581279b9ed0a94dbd1476373f7fe93740b6b3a9896d0ce0c434d11f627d/Microsoft.VisualStudio.VsWebProtocolSelector.Msi.msi

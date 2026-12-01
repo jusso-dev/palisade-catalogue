@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d3391f2a-28f5-3bf2-94a2-84b0c3ceb5cb
+name: Visual C++ Compiler/Tools X64 ARM Cross Resource Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D3391F2A-28F5-3BF2-94A2-84B0C3CEB5CB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/670848648f99d15c2c50a5e2dcd559846fe33a38fbce822b987dafc2db400b1b/VC_Tools.X64.ARM.Res.msi

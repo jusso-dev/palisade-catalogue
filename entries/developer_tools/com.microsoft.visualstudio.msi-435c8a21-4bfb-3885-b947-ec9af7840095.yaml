@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-435c8a21-4bfb-3885-b947-ec9af7840095
+name: Microsoft ASP.NET Core 5.0.0 Targeting Pack (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{435C8A21-4BFB-3885-B947-EC9AF7840095}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/97cc9af4-abef-443d-a8ae-a64b71c98c76/e292bb84344d1a2d29e4934e10e1f11d6e762bb296fd34778d5d1f1e5e147d6d/aspnetcore-targeting-pack-5.0.0-rtm.20526.5-win-x86.msi

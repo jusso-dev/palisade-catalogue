@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-4356dfdc-598c-4475-c1f5-554e2df941d1
+name: Microsoft Windows Desktop Targeting Pack - 5.0.0 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{4356DFDC-598C-4475-C1F5-554E2DF941D1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/97cc9af4-abef-443d-a8ae-a64b71c98c76/b43f89c374c10c5d2cd8ef4ac580af0d7b594debf5bc771cfe8367df82bbc9a7/windowsdesktop-targeting-pack-5.0.0-win-x86.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-8c27f2b4-9a95-48f3-af0e-94d3ccf62b36
+name: vs_communitysharedmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{8C27F2B4-9A95-48F3-AF0E-94D3CCF62B36}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/1746174d-ffcc-4d0b-b1f7-a37a5acfda25/2ddfd640a0b42c3ec22563c622f059c9988fa35c5f1ab2a2f30b825950e94cc0/Microsoft.VisualStudio.Community.Shared.Msi.msi

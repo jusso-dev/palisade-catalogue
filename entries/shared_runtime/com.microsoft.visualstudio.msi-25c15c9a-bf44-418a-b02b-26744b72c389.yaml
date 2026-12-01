@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-25c15c9a-bf44-418a-b02b-26744b72c389
+name: Entity Framework 6.5.0 Tools  for Visual Studio 2022
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{25C15C9A-BF44-418A-B02B-26744B72C389}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/26f443d4-683f-4538-99d0-f281d3c14762/12665cf8f752efca1f2d8fce1595b2b634882897ddb0a7891cf54e49d604a220/EF6Tools.msi

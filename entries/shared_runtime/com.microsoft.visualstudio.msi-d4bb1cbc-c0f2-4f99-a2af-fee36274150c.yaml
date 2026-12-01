@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d4bb1cbc-c0f2-4f99-a2af-fee36274150c
+name: ClickOnce Bootstrapper Package for Microsoft .NET Framework
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D4BB1CBC-C0F2-4F99-A2AF-FEE36274150C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a30b3737-77d0-4afc-9cee-34c41fa64a26/20e663ebab555493081c06f72c9c3553caaf5f4ba6fea103a27323cca0a8cd32/netfx_bootstrapper.msi

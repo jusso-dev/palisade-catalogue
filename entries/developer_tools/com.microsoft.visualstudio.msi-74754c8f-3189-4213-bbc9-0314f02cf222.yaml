@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-74754c8f-3189-4213-bbc9-0314f02cf222
+name: vs_tipsmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{74754C8F-3189-4213-BBC9-0314F02CF222}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/5411f6bbfb25a675077702e4c63a987c3f4928a9ca9e7c5f95c2fc797efe287f/Microsoft.VisualStudio.TestTools.TP.Legacy.Tips.Msi.msi

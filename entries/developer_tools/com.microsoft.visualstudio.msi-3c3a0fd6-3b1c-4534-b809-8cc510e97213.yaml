@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-3c3a0fd6-3b1c-4534-b809-8cc510e97213
+name: vs_networkemulationmsi_x64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{3C3A0FD6-3B1C-4534-B809-8CC510E97213}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/7aab37e1df3540367aae125348097f44d304d1f1cf95f6ca61fcde6ae0908e23/Microsoft.VisualStudio.TestTools.NetworkEmulation.Msi.x64.msi

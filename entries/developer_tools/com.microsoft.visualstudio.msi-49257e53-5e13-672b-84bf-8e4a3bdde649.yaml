@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-49257e53-5e13-672b-84bf-8e4a3bdde649
+name: Microsoft .NET Targeting Pack - 5.0.0 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{49257E53-5E13-672B-84BF-8E4A3BDDE649}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/97cc9af4-abef-443d-a8ae-a64b71c98c76/362dc914b4073f583adfca81b37e1b5620379b378a1dc6831beb858d0fd7e692/dotnet-targeting-pack-5.0.0-win-x86.msi

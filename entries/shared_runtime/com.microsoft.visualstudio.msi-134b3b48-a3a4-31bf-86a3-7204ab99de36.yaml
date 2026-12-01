@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-134b3b48-a3a4-31bf-86a3-7204ab99de36
+name: Microsoft ASP.NET Core 7.0.20 Shared Framework (x64)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{134B3B48-A3A4-31BF-86A3-7204AB99DE36}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bbd8c66f-821a-408d-b156-c99c30df3fed/6a71344cae4e185cdad022b758dded4b282c14bf14c83b10778d843b82807953/aspnetcore-runtime-7.0.20-servicing.24269.7-win-x64.msi

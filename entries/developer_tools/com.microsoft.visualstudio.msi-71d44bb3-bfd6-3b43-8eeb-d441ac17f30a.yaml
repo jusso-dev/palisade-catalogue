@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-71d44bb3-bfd6-3b43-8eeb-d441ac17f30a
+name: Visual C++ MSBuild Base Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{71D44BB3-BFD6-3B43-8EEB-D441AC17F30A}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/983b7ae262a80a18e267c2ef75d1021c164b0939d65a991c6a98d7f2a4a65dce/VC_Tools.MSBuild.Base.msi

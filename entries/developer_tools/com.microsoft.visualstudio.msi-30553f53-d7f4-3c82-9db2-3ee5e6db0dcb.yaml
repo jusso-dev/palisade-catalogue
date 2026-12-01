@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-30553f53-d7f4-3c82-9db2-3ee5e6db0dcb
+name: Microsoft HTML Help Workshop Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{30553F53-D7F4-3C82-9DB2-3EE5E6DB0DCB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/25fdf4b7-eb6a-4d83-8b6b-ae142bff1e07/26c9efe253635f82082d9c822205fdf38419a8bb5bb6dc7a7ac8cf8e8a4b9941/VC_HTML_Help_Workshop.msi

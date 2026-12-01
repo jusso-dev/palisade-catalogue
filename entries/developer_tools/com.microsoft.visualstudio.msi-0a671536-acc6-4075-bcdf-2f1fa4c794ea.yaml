@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-0a671536-acc6-4075-bcdf-2f1fa4c794ea
+name: Microsoft Visual Studio Setup WMI Provider
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{0A671536-ACC6-4075-BCDF-2F1FA4C794EA}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/d47d0244-02ee-46b3-ac69-1254845b9100/26d336221a4ed61d2720682e54e88340c1c0a3ef2b80494b540e9df3860b0bcc/Microsoft.VisualStudio.Setup.WMIProvider.msi

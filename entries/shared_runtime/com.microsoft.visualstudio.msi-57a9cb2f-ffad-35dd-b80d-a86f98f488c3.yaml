@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-57a9cb2f-ffad-35dd-b80d-a86f98f488c3
+name: Microsoft .NET Framework 4.6.1 SDK
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{57A9CB2F-FFAD-35DD-B80D-A86F98F488C3}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/d9e81293df5d9142299e1a5302d80f56427b3a7941ae67c4ce026663ce9b1e8f/sdk_tools461.msi

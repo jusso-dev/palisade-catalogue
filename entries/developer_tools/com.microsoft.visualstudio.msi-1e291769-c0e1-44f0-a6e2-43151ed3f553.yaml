@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-1e291769-c0e1-44f0-a6e2-43151ed3f553
+name: VS Immersive Activate Helper
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{1E291769-C0E1-44F0-A6E2-43151ED3F553}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/940dedd5-7eea-4ef3-82ec-bee31e162ef0/324078f9f6964edfba4a11c1e7940f0b4c5985b7a13a1e1be23abd2e383a2fa8/immersiveactivate.msi

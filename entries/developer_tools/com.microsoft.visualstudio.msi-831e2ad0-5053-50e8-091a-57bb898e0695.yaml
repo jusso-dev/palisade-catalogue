@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-831e2ad0-5053-50e8-091a-57bb898e0695
+name: Microsoft .NET Core Targeting Pack - 3.1.0 (x64)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{831E2AD0-5053-50E8-091A-57BB898E0695}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/07d6cb0b-1531-4618-b5d2-8d4aacbd1440/3d5db01fa2190c57b265d499fb5bd7d375e458878821bab4e0b878ce8f93ef5f/dotnet-targeting-pack-3.1.0-win-x64.msi

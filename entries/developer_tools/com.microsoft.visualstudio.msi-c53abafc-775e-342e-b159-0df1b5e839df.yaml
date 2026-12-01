@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-c53abafc-775e-342e-b159-0df1b5e839df
+name: Visual C++ MSBuild X86 Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{C53ABAFC-775E-342E-B159-0DF1B5E839DF}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/13c52f559442d2c9113eaa7e92bcbadf91f4689df1fe2d3e084043f95240da42/VC_Tools.MSBuild.X86.msi

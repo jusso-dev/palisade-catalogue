@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-dd9e896d-f9c8-3e3e-a1f4-987c19825081
+name: Visual C++ Library PGO Headers Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DD9E896D-F9C8-3E3E-A1F4-987C19825081}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/d3386414f498aa065e617f15a369b73ffc886a14094b7050cbaee0686023640b/VC_PGO.Headers.msi

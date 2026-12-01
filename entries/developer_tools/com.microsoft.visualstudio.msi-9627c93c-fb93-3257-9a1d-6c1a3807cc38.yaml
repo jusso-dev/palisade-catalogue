@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-9627c93c-fb93-3257-9a1d-6c1a3807cc38
+name: Visual C++ Extra Files
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9627C93C-FB93-3257-9A1D-6C1A3807CC38}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/f444ce6b4f442a95912f2e455adc984d0273d008d3030eb76a37c554cc69bd4b/VC_Extra_140.msi

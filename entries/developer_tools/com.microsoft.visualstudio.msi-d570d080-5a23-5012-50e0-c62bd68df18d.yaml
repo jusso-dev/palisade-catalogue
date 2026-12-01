@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-d570d080-5a23-5012-50e0-c62bd68df18d
+name: Microsoft Windows Desktop Targeting Pack - 3.1.0 (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{D570D080-5A23-5012-50E0-C62BD68DF18D}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/07d6cb0b-1531-4618-b5d2-8d4aacbd1440/4f880bff3fd4fcddae24dde684dc79b391a6d0a7b625c6f11ddbb15c3b176ec6/windowsdesktop-targeting-pack-3.1.0-win-x86.msi

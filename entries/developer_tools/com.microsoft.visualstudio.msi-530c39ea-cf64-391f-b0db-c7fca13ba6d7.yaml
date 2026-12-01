@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-530c39ea-cf64-391f-b0db-c7fca13ba6d7
+name: Visual C++ Compiler/Tools Premium ARM Base Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{530C39EA-CF64-391F-B0DB-C7FCA13BA6D7}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/cf44978ffecb058ea6dfa6db6cd6a5fa2f25cdae2fc8c0d9295f9d4aea7e116c/VC_PremTools.ARM.Base.msi

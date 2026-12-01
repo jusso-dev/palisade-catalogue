@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-6d21e493-b238-3f81-95df-f3b3e91c8958
+name: Visual C++ Extra Resource Files
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{6D21E493-B238-3F81-95DF-F3B3E91C8958}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/f2ea71a64fe13f3557d8ac14dc7387b8d54e59b7c23322e30f86d904a50fdc34/VC_Extra_140_Res.msi

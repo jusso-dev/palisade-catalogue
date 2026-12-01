@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-025e4a40-6446-3055-a4c4-e76cb7fbecf1
+name: Microsoft ASP.NET Core 9.0.23 Targeting Pack (x86)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{025E4A40-6446-3055-A4C4-E76CB7FBECF1}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/959c3bcdabc4d21040cf4bbd6d45d7f87334f20a6c5d2a0dc6cfcaf6b20f3f10/aspnetcore-targeting-pack-9.0.23-servicing.26523.13-win-x86.msi

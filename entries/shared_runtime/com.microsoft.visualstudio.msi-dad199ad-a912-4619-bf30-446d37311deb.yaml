@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-dad199ad-a912-4619-bf30-446d37311deb
+name: Microsoft .NET Framework 4.6.2 Targeting Pack (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{DAD199AD-A912-4619-BF30-446D37311DEB}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/978b6ff7d4ccc80b53fd34cb86ddd8465447c9986fd590e1b5125ed15f2b7eb6/netfx_462mtpacklp.msi

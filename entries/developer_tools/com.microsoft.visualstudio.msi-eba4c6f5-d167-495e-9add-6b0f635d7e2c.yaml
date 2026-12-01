@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-eba4c6f5-d167-495e-9add-6b0f635d7e2c
+name: Microsoft ASP.NET Diagnostic Pack for Visual Studio
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{EBA4C6F5-D167-495E-9ADD-6B0F635D7E2C}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/ede76913-25f7-456b-b275-2d0e26a01e48/4b1dc10ec4cc6d282568c189aae40347036efbcf1064dd863ed1519851a8f071/AspNetDiagnosticPack.msi

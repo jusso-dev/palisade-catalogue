@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-f83aae14-bed8-3d87-8d17-bdf7291351ba
+name: Microsoft Workflow Diagnostic Pack for x86
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{F83AAE14-BED8-3D87-8D17-BDF7291351BA}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/58af20f6-56e8-48a0-86d3-115fb110097b/6c109f2d2b0a1677aa1446b277264b5ae2768f8e686d673ffbee144e8d80936b/Microsoft.VisualStudio.WorkflowV2.Debugger.Msi.x86.msi

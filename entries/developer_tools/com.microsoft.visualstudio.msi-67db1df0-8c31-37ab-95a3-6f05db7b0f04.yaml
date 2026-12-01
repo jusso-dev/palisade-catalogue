@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-67db1df0-8c31-37ab-95a3-6f05db7b0f04
+name: vcpp_crt.redist.clickonce
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{67DB1DF0-8C31-37AB-95A3-6F05DB7B0F04}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/45d3b8dd-bced-4b37-9974-142f748d710c/b79d3f4eb3afacd77de548b87ea7451c328192be5d59e51fcbd8005c9ad0600c/vcpp_crt.redist.clickonce.msi

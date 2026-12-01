@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-ea61f657-0d81-456a-abf4-a9da36a7cea8
+name: VS WCF Debugging
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{EA61F657-0D81-456A-ABF4-A9DA36A7CEA8}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/940dedd5-7eea-4ef3-82ec-bee31e162ef0/116c736e267895edcd5258327660c377222d5071625535b537aabe68ff1c66ad/wcfdebug_x64.msi

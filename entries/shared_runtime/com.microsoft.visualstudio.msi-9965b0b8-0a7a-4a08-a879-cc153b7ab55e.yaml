@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-9965b0b8-0a7a-4a08-a879-cc153b7ab55e
+name: Microsoft .NET Framework 4.7.1 Doc Redirected Targeting Pack (ENU)
+vendor: Microsoft Corporation
+category: shared_runtime
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{9965B0B8-0A7A-4A08-A879-CC153B7AB55E}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/3e04be02-cc29-4ce0-aea5-2ad7c040b6f9/4506cb75b52493537770cb32efdc61dc0ea44e4da61b0e28b8e5292f9dc0e2f3/netfx_471mtpacklp_docredirected.msi

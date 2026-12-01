@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-cfcdd20d-abb2-3668-ab61-e643d03efaed
+name: Visual C++ Compiler/Tools X64 Native Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{CFCDD20D-ABB2-3668-AB61-E643D03EFAED}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f201226a-54ad-4c5b-b665-49d12a86a848/bf67c70b7dbdc094f32db6ff6e769037feeac96bd416c8f557a27f52a06eaac0/VC_Tools.X64.Nat.msi

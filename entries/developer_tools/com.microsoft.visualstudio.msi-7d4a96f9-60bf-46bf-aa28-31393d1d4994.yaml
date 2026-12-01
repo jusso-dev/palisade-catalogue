@@ -1,0 +1,14 @@
+id: com.microsoft.visualstudio.msi-7d4a96f9-60bf-46bf-aa28-31393d1d4994
+name: vs_helpconfigmsi
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Visual Studio installer component
+identification:
+  installers:
+  - upgrade_codes:
+    - '{7D4A96F9-60BF-46BF-AA28-31393D1D4994}'
+    publisher: Microsoft Corporation
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/bb2a0130-3d29-484b-a4a0-eea5313ed282/aae0a3e85a0138dea0befc2ed884450097afff36efb7251e72806829015532e6/Microsoft.VisualStudio.Help.Configuration.Msi.msi
