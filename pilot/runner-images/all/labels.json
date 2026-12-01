@@ -1,0 +1,266 @@
+[
+  {
+    "application": "tool:0c787f0678c348364561aaaf4aad26277b24c956277b9413c44b4dae1ee13d97",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.amazon-sessionmanagerplugin",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L101 reports AWS Session Manager CLI 1.2.896.0"
+  },
+  {
+    "application": "tool:ce487a7a66ea9c82daca62bd8593a70126b10067d233a7f399c8226c57e2f919",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.git-git",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L68 reports Git 2.56.1.windows.1"
+  },
+  {
+    "application": "tool:bff9aa40d1841be246ecd6a5c9072b06bd421757b02eba44a75088c2ae53d983",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.github-cli",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L104 reports GitHub CLI 2.105.0"
+  },
+  {
+    "application": "tool:10e32133b8644cd25a0de3a8a2e473b4cd12429e18d899c25e736b0a31fa1fb8",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.google-chrome",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L121 reports Google Chrome 158.0.8127.89"
+  },
+  {
+    "application": "tool:81db294fff81856b18bc6145f17b20e75dcc4481ca8e4bb11cc7333fcc6087cd",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-edge",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L123 reports Microsoft Edge 158.0.4370.33"
+  },
+  {
+    "application": "tool:3b85d3d1634039a38d88e7308566d32437ab3f55c26cf5725d4db4593cd6363e",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 10.0.11"
+  },
+  {
+    "application": "tool:284ef65d1f4f7a44bfec936adbcb4a0b66ad37d3105a05f5ba2785efc926d80d",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 10.0.15"
+  },
+  {
+    "application": "tool:6739851379e90ab98f8cd97699978ac11333ec758101d144101d409966fa1094",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 10.0.8"
+  },
+  {
+    "application": "tool:c0031f650e7d6984aafd005d273ecf7741daaa6e06c641b71d896df46da73a17",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 8.0.22"
+  },
+  {
+    "application": "tool:4a69b73156d08a49ee49521da4693b63732af3a0763fb541c46fbb8122eb7cea",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 8.0.34"
+  },
+  {
+    "application": "tool:ebd9d331ded77b1500922636dcbfb2d8710e7b2673e21ca2ea9067948e037c8f",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 8.0.6"
+  },
+  {
+    "application": "tool:ac959371746d62fdb00eb1d17ecd0febc5c6826d387e635bd274a0dfd73cbf91",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 9.0.23"
+  },
+  {
+    "application": "tool:61538e07fcd249d523f3aab68298cdf3b6f1bf86c4cb22ff3987f160df47ef39",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L489 reports Microsoft.NETCore.App 9.0.6"
+  },
+  {
+    "application": "tool:6a8ba2f8e64b35eea92f1b8931e0a12dc1efc25ed0a33d22df17318fd4713095",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L490 reports Microsoft.WindowsDesktop.App 10.0.11"
+  },
+  {
+    "application": "tool:f4c00984f85d6f38b44e395cab3a743a21eed3a48339085e6f719f62dca119b5",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L490 reports Microsoft.WindowsDesktop.App 10.0.15"
+  },
+  {
+    "application": "tool:35b9262ae4c29251703e730525da5d6a6c2a9af380840766ed1fd3e3d2d76375",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L490 reports Microsoft.WindowsDesktop.App 10.0.8"
+  },
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.python-python-3-12",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L177 reports Python 3.12.10"
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.python-python-3-14",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L179 reports Python 3.14.10"
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.python-python-3-15",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L180 reports Python 3.15.2"
+  },
+  {
+    "application": "tool:85cb6acf1ba01ba5cf862a3264d3049be5035f1b00c1d0e52bc9b56f89b562d1",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-sqlserver-oledbdriver-18",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L218 reports SQL OLEDB Driver 18 18.7.5.0"
+  },
+  {
+    "application": "tool:90e16d1545407b03683713c059a037a2cf0a627bb26889decb28a8dc9894b699",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-sqlserver-oledbdriver-19",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L219 reports SQL OLEDB Driver 19 19.4.1.0"
+  },
+  {
+    "application": "tool:6b007b0e04f19dfec9e67fc9b2de1cb82698d2dd67d996f69a34b9fe06738774",
+    "device": "win22/20261123.376",
+    "entry": "org.palisade.winget.microsoft-servicefabricsdk",
+    "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L86 reports Service Fabric SDK 8.7.157.1"
+  },
+  {
+    "application": "tool:0c787f0678c348364561aaaf4aad26277b24c956277b9413c44b4dae1ee13d97",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.amazon-sessionmanagerplugin",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L98 reports AWS Session Manager CLI 1.2.896.0"
+  },
+  {
+    "application": "tool:ce487a7a66ea9c82daca62bd8593a70126b10067d233a7f399c8226c57e2f919",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.git-git",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L69 reports Git 2.56.1.windows.1"
+  },
+  {
+    "application": "tool:bff9aa40d1841be246ecd6a5c9072b06bd421757b02eba44a75088c2ae53d983",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.github-cli",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L101 reports GitHub CLI 2.105.0"
+  },
+  {
+    "application": "tool:10e32133b8644cd25a0de3a8a2e473b4cd12429e18d899c25e736b0a31fa1fb8",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.google-chrome",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L114 reports Google Chrome 158.0.8127.89"
+  },
+  {
+    "application": "tool:81db294fff81856b18bc6145f17b20e75dcc4481ca8e4bb11cc7333fcc6087cd",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-edge",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L116 reports Microsoft Edge 158.0.4370.33"
+  },
+  {
+    "application": "tool:3b85d3d1634039a38d88e7308566d32437ab3f55c26cf5725d4db4593cd6363e",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 10.0.11"
+  },
+  {
+    "application": "tool:284ef65d1f4f7a44bfec936adbcb4a0b66ad37d3105a05f5ba2785efc926d80d",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 10.0.15"
+  },
+  {
+    "application": "tool:6739851379e90ab98f8cd97699978ac11333ec758101d144101d409966fa1094",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 10.0.8"
+  },
+  {
+    "application": "tool:c0031f650e7d6984aafd005d273ecf7741daaa6e06c641b71d896df46da73a17",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 8.0.22"
+  },
+  {
+    "application": "tool:4a69b73156d08a49ee49521da4693b63732af3a0763fb541c46fbb8122eb7cea",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 8.0.34"
+  },
+  {
+    "application": "tool:ebd9d331ded77b1500922636dcbfb2d8710e7b2673e21ca2ea9067948e037c8f",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 8.0.6"
+  },
+  {
+    "application": "tool:ac959371746d62fdb00eb1d17ecd0febc5c6826d387e635bd274a0dfd73cbf91",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 9.0.23"
+  },
+  {
+    "application": "tool:61538e07fcd249d523f3aab68298cdf3b6f1bf86c4cb22ff3987f160df47ef39",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L469 reports Microsoft.NETCore.App 9.0.6"
+  },
+  {
+    "application": "tool:6a8ba2f8e64b35eea92f1b8931e0a12dc1efc25ed0a33d22df17318fd4713095",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L470 reports Microsoft.WindowsDesktop.App 10.0.11"
+  },
+  {
+    "application": "tool:f4c00984f85d6f38b44e395cab3a743a21eed3a48339085e6f719f62dca119b5",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L470 reports Microsoft.WindowsDesktop.App 10.0.15"
+  },
+  {
+    "application": "tool:35b9262ae4c29251703e730525da5d6a6c2a9af380840766ed1fd3e3d2d76375",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-dotnet-desktopruntime-10",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L470 reports Microsoft.WindowsDesktop.App 10.0.8"
+  },
+  {
+    "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.python-python-3-12",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L170 reports Python 3.12.10"
+  },
+  {
+    "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.python-python-3-14",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L172 reports Python 3.14.10"
+  },
+  {
+    "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.python-python-3-15",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L173 reports Python 3.15.2"
+  },
+  {
+    "application": "tool:85cb6acf1ba01ba5cf862a3264d3049be5035f1b00c1d0e52bc9b56f89b562d1",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-sqlserver-oledbdriver-18",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L208 reports SQL OLEDB Driver 18 18.7.5.0"
+  },
+  {
+    "application": "tool:90e16d1545407b03683713c059a037a2cf0a627bb26889decb28a8dc9894b699",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-sqlserver-oledbdriver-19",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L209 reports SQL OLEDB Driver 19 19.4.1.0"
+  },
+  {
+    "application": "tool:6b007b0e04f19dfec9e67fc9b2de1cb82698d2dd67d996f69a34b9fe06738774",
+    "device": "win25/20261124.341",
+    "entry": "org.palisade.winget.microsoft-servicefabricsdk",
+    "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L85 reports Service Fabric SDK 8.7.157.1"
+  }
+]

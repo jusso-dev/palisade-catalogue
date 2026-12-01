@@ -1,0 +1,77 @@
+{
+  "catalogue_version": "0.1.0",
+  "observations": 35,
+  "matched": 6,
+  "ambiguous": 0,
+  "unlabelled_in_sample": 0,
+  "false_in_sample": 0,
+  "passed": false,
+  "sample": [
+    {
+      "device": "win25/20261124.341",
+      "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+      "matched_entry": "org.palisade.winget.python-python-3-12",
+      "label": {
+        "device": "win25/20261124.341",
+        "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+        "entry": "org.palisade.winget.python-python-3-12",
+        "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L170 reports Python 3.12.10"
+      }
+    },
+    {
+      "device": "win22/20261123.376",
+      "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+      "matched_entry": "org.palisade.winget.python-python-3-14",
+      "label": {
+        "device": "win22/20261123.376",
+        "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+        "entry": "org.palisade.winget.python-python-3-14",
+        "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L179 reports Python 3.14.10"
+      }
+    },
+    {
+      "device": "win25/20261124.341",
+      "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+      "matched_entry": "org.palisade.winget.python-python-3-15",
+      "label": {
+        "device": "win25/20261124.341",
+        "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+        "entry": "org.palisade.winget.python-python-3-15",
+        "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L173 reports Python 3.15.2"
+      }
+    },
+    {
+      "device": "win22/20261123.376",
+      "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+      "matched_entry": "org.palisade.winget.python-python-3-12",
+      "label": {
+        "device": "win22/20261123.376",
+        "application": "tool:70cdabcb3db65c88ed55af941186c296a35d83238bb44aac7dff3f71f5ca5be9",
+        "entry": "org.palisade.winget.python-python-3-12",
+        "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L177 reports Python 3.12.10"
+      }
+    },
+    {
+      "device": "win25/20261124.341",
+      "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+      "matched_entry": "org.palisade.winget.python-python-3-14",
+      "label": {
+        "device": "win25/20261124.341",
+        "application": "tool:09f41f1a32dc79070a677d511f943403cb2a9ce47ddb6d5897426539459fd365",
+        "entry": "org.palisade.winget.python-python-3-14",
+        "source": "https://github.com/actions/runner-images/blob/7be42daa38b7dc5342b0f323877078bb205d3803/images/windows/Windows2025-Readme.md#L172 reports Python 3.14.10"
+      }
+    },
+    {
+      "device": "win22/20261123.376",
+      "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+      "matched_entry": "org.palisade.winget.python-python-3-15",
+      "label": {
+        "device": "win22/20261123.376",
+        "application": "tool:7e2952f817af4ad85e458a3bd44b292b2a84f9069bb132dab6f7b8b9ad6cee75",
+        "entry": "org.palisade.winget.python-python-3-15",
+        "source": "https://github.com/actions/runner-images/blob/2de05d9dcc9c5a9f28c8810d78f80e8f3d717e57/images/windows/Windows2022-Readme.md#L180 reports Python 3.15.2"
+      }
+    }
+  ]
+}

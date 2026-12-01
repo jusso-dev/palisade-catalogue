@@ -1,14 +1,18 @@
 # Palisade Windows application catalogue
 
-This is a separately licensed, offline catalogue of Windows application and component identities. Each entry identifies a signed vendor release. An identity match supplies a suggestion for an administrator. All entries in 0.1.0 are marked `unassessed: true`. Risk and business ratings require independent research.
+This is a separately licensed, offline catalogue of Windows application and component identities and optional exact-file deny suggestions. An identity match supplies a suggestion for an administrator. All entries in 0.1.1 are marked `unassessed: true`. Risk and business ratings require independent research.
 
 Version 0.1.0 contains **191 entries across 22 categories**. It includes 136 signed MSI identities, 22 signed package families and 33 signed executable products. Examples include Chrome, Edge, SoftMaker FreeOffice, PDF-XChange Editor, WinRAR, Git, .NET, PuTTY and TeamViewer. The SHA-256 of `evidence.jsonl` is `04cf34d6c862ed94bd7ed64f133bd1d960a5be0d6d7111a6673375893e11cdb8`. The deterministic output of `palisade-server catalogue build .`, including its trailing newline, has SHA-256 `0ef4375c4978f3287b3b73027952d7b0e7a2e84ffa03919dcca6e618b6090212`.
+
+Version 0.1.1 adds one optional exact-hash deny template for a Royal ransomware specimen identified by the FBI and CISA. The 191 signed vendor identities retain their original measurements. The advisory entry contributes zero pilot application labels. The separate [advisory evidence ledger](advisories/deny-hashes.jsonl) records the published digest, source and page. Read the source report to verify the indicator. [FBI/CISA advisory AA23-061A, page 16](https://www.cisa.gov/sites/default/files/2023-11/aa23-061a-stopransomware-royal-ransomware-update.pdf#page=16)
+
+The compiled 0.1.1 catalogue has SHA-256 `78674e930a35ee9b7d5f21ca606165d1918b00688eac3c81dad8199291c87d0b`. The published Windows runner pilot records 296 observed tool versions across two images. Six yielded independently labelled matches. [Pilot inventory, labels, results and source licences](pilot/runner-images/README.md)
 
 ## Use the data
 
 The source version and date are in [catalogue.yaml](catalogue.yaml). Each [entry](entries/) contains the product, signing organisation, category and an exact identification rule. Its WinGet release reference points at an immutable source commit. Architectures describe the acquired specimen. A missing architecture denotes a neutral package or installer. Some vendors register separately installable runtimes, plugins, drivers or package editions. The entry count includes these components.
 
-The [provenance ledger](evidence.jsonl) has one row per entry. Each row records its WinGet ID, release version, manifest hash, vendor download URL, installer SHA-256 and size, signer common name, SHA-256 of the UTF-8 certificate subject, leaf fingerprint and TBS hash, trust-root fingerprint, and the observed strong identifier. Signed MSI rows preserve both the UpgradeCode and ProductCode. PE entries pin the certificate TBS digest and exact product name. Reviews can use the full file SHA-256 to distinguish the measured release from other versions.
+The [vendor provenance ledger](evidence.jsonl) has one row per signed vendor identity. Each row records its WinGet ID, release version, manifest hash, vendor download URL, installer SHA-256 and size, signer common name, SHA-256 of the UTF-8 certificate subject, leaf fingerprint and TBS hash, trust-root fingerprint, and the observed strong identifier. Signed MSI rows preserve both the UpgradeCode and ProductCode. PE entries pin the certificate TBS digest and exact product name. Reviews can use the full file SHA-256 to distinguish the measured release from other versions.
 
 ```sh
 palisade-server catalogue validate .
