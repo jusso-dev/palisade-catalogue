@@ -10,6 +10,8 @@ The discovery catalogues locate files. Their upstream advertised hashes differed
 
 Each signed setup carries a WiX Burn manifest. For each retained file the manifest names an MSI package, its payload path, length and SHA-1, and its ProductCode, version and related UpgradeCode. The vendor file's complete SHA-256 and valid MSI signature independently identify its bytes. The signed MSI tables supplied the displayed product name and confirmed both codes and the version. Seventeen signed files lacked a corresponding MSI registration in the setup chain. Two files failed signature verification. Eight more files belonged to two ambiguous UpgradeCode families. All 27 were excluded. [Installer and registration ledger](installers.jsonl)
 
+A separate retrospective evaluates the frozen definitions on the previously published image. [Native replay and limits](retrospective/README.md)
+
 ## Reproduce a component
 
 Download the setup and the MSI from their recorded Microsoft URLs. Obtain the published public root above independently and place its DER certificate in a directory of public anchors. From the data repository root, run the commands below, substituting the paths, file digest and local Palisade CLI. Python 3.11 or later and `bsdtar` are required.
@@ -20,6 +22,6 @@ python3 verify-release.py MSI_SHA256 component.msi --evidence windows-sdk/instal
   --pal /path/to/pal --anchors public-roots
 ```
 
-The first command verifies the setup signature and checks its recorded package references against the embedded manifest. The second checks the individual MSI bytes, signature, publisher and signed identity fields. The matcher requires the verified installer publisher and UpgradeCode. The independent registration labeller uses only a Microsoft Windows Installer registration's exact ProductCode and display version corroborated by the signed setup. Conflicting or ambiguous labels remain unresolved.
+The first command verifies the setup signature and checks its recorded package references against the embedded manifest. The second checks the individual MSI bytes, signature, publisher and signed identity fields. The matcher requires the verified installer publisher and UpgradeCode. The independent registration labeller uses only a Microsoft Windows Installer registration's exact ProductCode and display version corroborated by the signed setup. An ambiguous registration remains unresolved. A disagreement with an existing reference stops the labeller.
 
 Original factual measurements and verification code carry the [CC0 dedication](../LICENSE). The data repository distributes the observed facts and vendor URLs. Microsoft retains its rights to its binaries, manifests and trademarks.
