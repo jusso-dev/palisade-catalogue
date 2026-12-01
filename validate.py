@@ -44,6 +44,8 @@ def expected_identity(row):
 
 
 def validate(root):
+    schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
+    factors = set(schema["$defs"]["RiskFactors"]["properties"])
     entries = []
     ledger = {}
     advisories = {}
@@ -133,13 +135,15 @@ def validate(root):
         if entry.get("unassessed", False):
             if "risk" in entry or "business_value" in entry:
                 raise ValueError(f"{entry_id}: unassessed entries cannot have ratings")
-        elif "risk" not in entry or "business_value" not in entry:
-            raise ValueError(f"{entry_id}: reviewed entries require both ratings")
+        else:
+            if set(entry.get("risk", {})) != factors or "business_value" not in entry:
+                raise ValueError(f"{entry_id}: reviewed entries require every factor and business value")
+            if not entry.get("last_reviewed") or not entry.get("notes") or len(entry["references"]) < 2:
+                raise ValueError(f"{entry_id}: ratings require a review date, scope and supporting sources")
         entries.append(entry)
     if ledger or advisories or components or not entries:
         raise ValueError("entries and evidence must be nonempty and correspond one to one")
     header = read_yaml(root / "catalogue.yaml")
-    schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     Draft202012Validator.check_schema(schema)
     Draft202012Validator(schema).validate({**header, "entries": entries})
     assessed = sum(not entry.get("unassessed", False) for entry in entries)
