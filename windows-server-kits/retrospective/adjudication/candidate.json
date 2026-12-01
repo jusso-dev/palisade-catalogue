@@ -1,0 +1,122 @@
+{
+  "changes": [
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": null,
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:21efe9beebb19c5d80da17a402eb33ea85cba285547bc971644829d9ccba3693",
+        "entry": "com.microsoft.windowskit.msi-a2e2b335-ab27-5579-289b-af697684d70f",
+        "source": "Archived MSI SHA-256 and ARP ProductCode, version, title and publisher agree with Microsoft-signed MSI 591d41adeafaecea2c9394cecb1928b63fc68b8b4fa356bddcbe3a5b54a502cb from https://download.visualstudio.microsoft.com/download/pr/3a8febd8-208a-4476-9212-962d4ad671aa/Win11Sdk/Sept2026Servicing26100-2/WindowsSDK261009457-2/Installers/WPTx64%20%28OnecoreUAP%29-x86_en-us.msi"
+      }
+    },
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+        "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+      }
+    },
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": null,
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:8ca7b761754e708ee0d29f4f44e6fb1fd2832ea0f264e40138bd8391bbeabb91",
+        "entry": "com.microsoft.visualstudio.msi-c94381db-3c75-4efa-8544-7c23a9b9af14",
+        "source": "Archived MSI SHA-256 and ARP ProductCode, version, title and publisher agree with Microsoft-signed MSI d513f9d8e94f4c9a5da6ce76e77641a76bd804aa20b189fa7fa9dec2a32d4bb3 from https://download.visualstudio.microsoft.com/download/pr/c4b27e41-82a3-4588-81a8-bc08fb69eac0/d513f9d8e94f4c9a5da6ce76e77641a76bd804aa20b189fa7fa9dec2a32d4bb3/netfx_NETCoreUWP.msi"
+      }
+    },
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:a56e50cc98cbb288c4bc76a1e60b2e97dbc951d61f771fd8e7c67452fd912d59",
+        "entry": "com.microsoft.dotnet.msi-cd8b8569-5af2-78e7-d50e-6acbc6d9659c",
+        "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/bf30eeb2983cabadfe61571c52d450abd9a9d80db6d51e0f21079612dcda2447/dotnet-runtime-9.0.23-win-x64.msi"
+      }
+    },
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": "org.palisade.winget.microsoft-dotnet-runtime-9",
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:b38ad8652b6766395a01a21d6c96b334da980088ab27cfbc7b40a7caf2f5409b",
+        "entry": "com.microsoft.dotnet.msi-3a19f78e-5997-4567-d493-5a848029f01d",
+        "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/c4b05d476bc7ca829579cc53095fc31a898b0afea77ecf81426b0e2878361450/dotnet-runtime-9.0.23-win-x86.msi"
+      }
+    },
+    {
+      "host": "held-out-windows-2022",
+      "previous_entry": null,
+      "label": {
+        "device": "gha/win22/20261123.376.1/x64",
+        "application": "arp:e2f7d964ee5598886c8bf15780394d35a90d3edfa85d88a00c902298922f5387",
+        "entry": "com.microsoft.windowskit.msi-43158adb-4ae4-a83c-5fe8-293469d8feec",
+        "source": "Archived MSI SHA-256 and ARP ProductCode, version, title and publisher agree with Microsoft-signed MSI a786346686cf6f1a7f10b1c76c3f9d687bf69f6bedd047330c58779f925a8ede from https://download.visualstudio.microsoft.com/download/pr/3a8febd8-208a-4476-9212-962d4ad671aa/Win11Sdk/Sept2026Servicing26100-2/WindowsSDK261009457-2/Installers/WPT%20Redistributables-x86_en-us.msi"
+      }
+    },
+    {
+      "host": "development/x64",
+      "previous_entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+      "label": {
+        "device": "gha-46607389974-1-x64",
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+        "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+      }
+    },
+    {
+      "host": "development/arm64",
+      "previous_entry": "org.palisade.winget.microsoft-dotnet-runtime-8",
+      "label": {
+        "device": "gha-46607389974-1-arm64",
+        "application": "arp:3ef23e419058c40efe3d6ccfae00a62ed86053d1f12c7437d88d479d80f959c4",
+        "entry": "com.microsoft.dotnet.msi-e09f08ab-58a1-715b-0cc0-fd1a54bfba59",
+        "source": "Registered ProductCode, version, product name and Manufacturer equal signed MSI properties of 79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089 distributed at https://download.visualstudio.microsoft.com/download/pr/aad09a18-fd5d-45d3-91e5-9fc87e932d9f/79fc4e78eeea8581292d3009ff38d06c3f5340b12c89089aab772ef8db164089/dotnet-runtime-8.0.34-win-x86.msi"
+      }
+    }
+  ],
+  "results": {
+    "held-out-windows-2022": {
+      "catalogue_version": "0.6.0",
+      "observations": 707,
+      "matched": 506,
+      "ambiguous": 0,
+      "unlabelled_in_sample": 0,
+      "false_in_sample": 0,
+      "passed": true,
+      "sample": 200,
+      "all_matches_confirmed": 506,
+      "candidate_labels_sha256": "3b629b7d1817aa7d84dd466f0c2f01ea3e462281be8d4ac94494c63d55cb38bc"
+    },
+    "development/x64": {
+      "catalogue_version": "0.6.0",
+      "observations": 505,
+      "matched": 55,
+      "ambiguous": 0,
+      "unlabelled_in_sample": 0,
+      "false_in_sample": 0,
+      "passed": false,
+      "sample": 55,
+      "all_matches_confirmed": 55,
+      "candidate_labels_sha256": "860d73ae90ed50bc0684dd08c98adc38c830c49f9639792741937641d7d41220"
+    },
+    "development/arm64": {
+      "catalogue_version": "0.6.0",
+      "observations": 630,
+      "matched": 41,
+      "ambiguous": 0,
+      "unlabelled_in_sample": 0,
+      "false_in_sample": 0,
+      "passed": false,
+      "sample": 41,
+      "all_matches_confirmed": 41,
+      "candidate_labels_sha256": "3093983b8828f8f0c2d01ef9c3d45095bc779ac1951dc7b1214626b1bf9c94ed"
+    }
+  }
+}
