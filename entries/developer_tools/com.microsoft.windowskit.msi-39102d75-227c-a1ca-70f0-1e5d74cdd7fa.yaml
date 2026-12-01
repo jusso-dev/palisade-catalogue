@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-39102d75-227c-a1ca-70f0-1e5d74cdd7fa
+name: WinRT Intellisense PPI - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{39102D75-227C-A1CA-70F0-1E5D74CDD7FA}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/WinRT%20Intellisense%20PPI%20-%20en-us-x86_en-us.msi

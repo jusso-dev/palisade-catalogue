@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-770e0960-0df5-8a9b-cac7-5b82553825ea
+name: Windows Driver Kit SxS Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{770E0960-0DF5-8A9B-CAC7-5B82553825EA}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20SxS%20Content-x86_en-us.msi

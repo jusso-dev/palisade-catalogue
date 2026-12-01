@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-5de01a25-3e87-d64e-8ab9-b5a7d215a41f
+name: Windows Tools Versioned
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{5DE01A25-3E87-D64E-8AB9-B5A7D215A41F}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Tools%20Versioned-x86_en-us.msi

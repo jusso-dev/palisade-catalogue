@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-c9ef020c-739f-9806-3762-1aac9edf49fc
+name: Windows SDK Desktop Libs arm
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{C9EF020C-739F-9806-3762-1AAC9EDF49FC}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20Desktop%20Libs%20arm-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-61319de2-b363-0f6d-5aef-adf8839bc7df
+name: Universal CRT Headers Libraries and Sources
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{61319DE2-B363-0F6D-5AEF-ADF8839BC7DF}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Universal%20CRT%20Headers%20Libraries%20and%20Sources-x86_en-us.msi

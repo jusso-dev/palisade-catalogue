@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-d3a35d97-6d38-36ef-aac7-35fdc5a94551
+name: WPTarm64 (OnecoreUAP)
+vendor: Microsoft Windows Kits Publisher
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Windows Kits Publisher
+    upgrade_codes:
+    - '{D3A35D97-6D38-36EF-AAC7-35FDC5A94551}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/d05f36da-93d2-4b21-9f1a-555b094f7469/KIT_BUNDLE_WINDOWSSDK_MEDIACREATION/Installers/WPTarm64%20%28OnecoreUAP%29-arm64_en-us.msi

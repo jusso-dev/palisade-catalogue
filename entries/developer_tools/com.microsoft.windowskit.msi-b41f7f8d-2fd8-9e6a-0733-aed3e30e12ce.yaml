@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-b41f7f8d-2fd8-9e6a-0733-aed3e30e12ce
+name: OneCoreUap_ApiValidator_WDK_Kit_Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{B41F7F8D-2FD8-9E6A-0733-AED3E30E12CE}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/OneCoreUap_ApiValidator_WDK_Kit_Content-x86_en-us.msi

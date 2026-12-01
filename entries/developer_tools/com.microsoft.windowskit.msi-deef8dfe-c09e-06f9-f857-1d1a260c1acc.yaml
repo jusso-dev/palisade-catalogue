@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-deef8dfe-c09e-06f9-f857-1d1a260c1acc
+name: Application Verifier x64 External Package
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{DEEF8DFE-C09E-06F9-F857-1D1A260C1ACC}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Application%20Verifier%20x64%20External%20Package-x64_en-us.msi

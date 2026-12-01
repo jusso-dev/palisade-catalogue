@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-96333d75-0b0e-2e5a-f1f6-1f97b790878c
+name: Windows Driver Kit Headers and Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{96333D75-0B0E-2E5A-F1F6-1F97B790878C}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20Driver%20Kit%20Headers%20and%20Libs-x86_en-us.msi

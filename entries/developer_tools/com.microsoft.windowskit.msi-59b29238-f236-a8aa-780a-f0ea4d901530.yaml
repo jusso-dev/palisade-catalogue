@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-59b29238-f236-a8aa-780a-f0ea4d901530
+name: Windows SDK Modern Versioned Developer Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{59B29238-F236-A8AA-780A-F0EA4D901530}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20SDK%20Modern%20Versioned%20Developer%20Tools-x86_en-us.msi

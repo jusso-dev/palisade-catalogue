@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-1487d52d-6397-7a9a-5159-615c56c39630
+name: Windows SDK Desktop Tools arm64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1487D52D-6397-7A9A-5159-615C56C39630}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20Desktop%20Tools%20arm64-x86_en-us.msi

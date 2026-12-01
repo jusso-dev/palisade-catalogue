@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-adad1362-6173-1d1d-cf17-a58eda87973a
+name: Windows SDK ARM Headers Libs Metadata
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{ADAD1362-6173-1D1D-CF17-A58EDA87973A}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20SDK%20ARM%20Headers%20Libs%20Metadata-x86_en-us.msi

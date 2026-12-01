@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-85d83f8a-1e33-d531-94ec-a1ddc20e66f0
+name: Windows Driver Kit ARM Headers and Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{85D83F8A-1E33-D531-94EC-A1DDC20E66F0}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Driver%20Kit%20ARM%20Headers%20and%20Libs-x86_en-us.msi

@@ -1,0 +1,16 @@
+id: com.microsoft.windowskit.msi-98f9c766-14ea-d87e-02e4-7589024852f7
+name: SDK Debuggers
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{98F9C766-14EA-D87E-02E4-7589024852F7}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/SDK%20Debuggers-x86_en-us.msi
+- https://download.microsoft.com/download/d05f36da-93d2-4b21-9f1a-555b094f7469/KIT_BUNDLE_WINDOWSSDK_MEDIACREATION/Installers/SDK%20Debuggers-x86_en-us.msi
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/SDK%20Debuggers-x86_en-us.msi

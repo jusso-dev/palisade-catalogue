@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-46eb4278-b63f-3fd6-7090-a8c74bebc6a5
+name: MSI Development Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{46EB4278-B63F-3FD6-7090-A8C74BEBC6A5}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/MSI%20Development%20Tools-x86_en-us.msi

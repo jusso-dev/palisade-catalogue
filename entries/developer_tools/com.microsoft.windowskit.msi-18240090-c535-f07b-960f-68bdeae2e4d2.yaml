@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-18240090-c535-f07b-960f-68bdeae2e4d2
+name: Windows SDK Signing Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{18240090-C535-F07B-960F-68BDEAE2E4D2}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20Signing%20Tools-x86_en-us.msi

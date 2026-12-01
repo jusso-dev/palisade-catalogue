@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-61c3d6c2-0190-3602-5b88-7fba08cd655b
+name: Windows SDK Facade Windows WinMD Versioned
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{61C3D6C2-0190-3602-5B88-7FBA08CD655B}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20SDK%20Facade%20Windows%20WinMD%20Versioned-x86_en-us.msi

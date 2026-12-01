@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-15f619ba-9b78-2b24-e3c1-bb70bb5202ab
+name: Windows SDK for Windows Store Apps Legacy Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{15F619BA-9B78-2B24-E3C1-BB70BB5202AB}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Legacy%20Tools-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-d440f485-909f-dedb-78db-193d9447dabb
+name: Windows SDK Desktop Headers arm64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{D440F485-909F-DEDB-78DB-193D9447DABB}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/Windows%20SDK%20Desktop%20Headers%20arm64-x86_en-us.msi

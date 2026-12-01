@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-6081b03c-ddb3-3af5-ffe4-5b1d4c545e01
+name: Windows Driver Kit Logger
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{6081B03C-DDB3-3AF5-FFE4-5B1D4C545E01}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Kit%20Logger-x86_en-us.msi

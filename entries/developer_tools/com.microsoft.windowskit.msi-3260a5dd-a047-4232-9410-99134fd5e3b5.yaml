@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-3260a5dd-a047-4232-9410-99134fd5e3b5
+name: Universal CRT Redistributable
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{3260A5DD-A047-4232-9410-99134FD5E3B5}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Universal%20CRT%20Redistributable-x86_en-us.msi

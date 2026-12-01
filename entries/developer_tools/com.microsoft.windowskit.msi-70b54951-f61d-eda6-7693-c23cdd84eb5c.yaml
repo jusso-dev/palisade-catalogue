@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-70b54951-f61d-eda6-7693-c23cdd84eb5c
+name: Windows SDK EULA
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{70B54951-F61D-EDA6-7693-C23CDD84EB5C}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20EULA-x86_en-us.msi

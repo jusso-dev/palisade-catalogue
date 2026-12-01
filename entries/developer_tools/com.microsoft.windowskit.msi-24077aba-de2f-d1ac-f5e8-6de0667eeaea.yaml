@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-24077aba-de2f-d1ac-f5e8-6de0667eeaea
+name: WinRT Intellisense IoT - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{24077ABA-DE2F-D1AC-F5E8-6DE0667EEAEA}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/WinRT%20Intellisense%20IoT%20-%20Other%20Languages-x86_en-us.msi

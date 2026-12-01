@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-167777bd-6ae3-812a-cbb2-b23080885642
+name: Windows Driver Framework Headers and Libs OnecoreUAP
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{167777BD-6AE3-812A-CBB2-B23080885642}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/7e94e645-61e3-479b-811b-981b4c514d5d/KIT_BUNDLE_WDK_MEDIACREATION/Installers/Windows%20Driver%20Framework%20Headers%20and%20Libs%20OnecoreUAP-x86_en-us.msi

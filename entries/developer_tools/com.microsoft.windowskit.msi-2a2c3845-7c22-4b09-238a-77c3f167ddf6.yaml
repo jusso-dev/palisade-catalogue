@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-2a2c3845-7c22-4b09-238a-77c3f167ddf6
+name: Windows Driver Kit SxS Content
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{2A2C3845-7C22-4B09-238A-77C3F167DDF6}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Driver%20Kit%20SxS%20Content-x86_en-us.msi

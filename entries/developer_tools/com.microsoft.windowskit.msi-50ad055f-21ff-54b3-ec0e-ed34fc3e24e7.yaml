@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-50ad055f-21ff-54b3-ec0e-ed34fc3e24e7
+name: Windows SDK for Windows Store Apps DirectX x86 Remote
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{50AD055F-21FF-54B3-EC0E-ED34FC3E24E7}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20DirectX%20x86%20Remote-x86_en-us.msi

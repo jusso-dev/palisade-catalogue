@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-57f9c0a3-e5fc-33bd-e4e4-4239b252fea9
+name: WinRT Intellisense UAP - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{57F9C0A3-E5FC-33BD-E4E4-4239B252FEA9}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/5/C/3/5C3770A3-12B4-4DB4-BAE7-99C624EB32AD/windowssdk/Installers/WinRT%20Intellisense%20UAP%20-%20Other%20Languages-x86_en-us.msi

@@ -169,6 +169,41 @@ def visual_studio_dotnet_releases(root):
     return rows
 
 
+def server_kit_releases(root):
+    directory = root / "windows-server-kits"
+    bundles = {b["sha256"]: b for b in json.loads((directory / "sources.json").read_text())["bundles"]}
+    totals = json.loads((directory / "survey-totals.json").read_text())
+    new = [json.loads(line) for line in (directory / "installers.jsonl").read_text().splitlines()]
+    prior = [json.loads(line) for line in (directory / "existing-identities.jsonl").read_text().splitlines()]
+    excluded = [json.loads(line) for line in (directory / "exclusions.jsonl").read_text().splitlines()]
+    if (len(bundles) != 6 or len(new) != totals["new_files"] or len(prior) != totals["existing_files"]
+            or len({row["catalogue_id"] for row in new}) != totals["new_identities"]):
+        raise ValueError("incomplete Windows Server kit release cohort")
+    memberships = [(r["bundle_sha256"], r["bundle_package"]) for r in excluded]
+    for r in [*new, *prior]:
+        if (r["signer_cn"] not in {"Microsoft Corporation", "Microsoft Windows Kits Publisher"}
+                or r["root_sha256"] != "df545bf919a2439c36983b54cdfc903dfa4f37d3996d8d84b4c31eec6f3c163e"
+                or not r["manufacturer"].strip() or not re.fullmatch("[a-f0-9]{40}", r["payload_sha1"])
+                or not 0 < r["size"] <= 4 * 1024**2 or not r["memberships"]):
+            raise ValueError("invalid Windows kit signing or registration fields")
+        for member in r["memberships"]:
+            bundle = urlsplit(bundles[member["bundle_sha256"]]["url"])
+            url = urlsplit(member["url"])
+            if (url.scheme != "https" or url.netloc != "download.microsoft.com" or bundle.netloc != url.netloc
+                    or not url.path.startswith(bundle.path.rsplit("/", 1)[0] + "/") or not url.path.lower().endswith(".msi")):
+                raise ValueError("Windows kit MSI and signed bootstrapper release differ")
+            memberships.append((member["bundle_sha256"], member["bundle_package"]))
+    if len(set(memberships)) != len(memberships) or len(memberships) != totals["individual_package_references"]:
+        raise ValueError("missing or repeated Windows kit registration")
+    for row in new:
+        if row["catalogue_id"] != "com.microsoft.windowskit.msi-" + row["upgrade_code"].strip("{}").lower():
+            raise ValueError("invalid Windows kit installer identity")
+    for row in prior:
+        if not list((root / "entries").glob("*/" + row["catalogue_id"] + ".yaml")):
+            raise ValueError("missing existing Windows kit identity")
+    return new
+
+
 def validate(root):
     schema = json.loads((root / "schema" / "catalogue.schema.json").read_text(encoding="utf-8"))
     factors = set(schema["$defs"]["RiskFactors"]["properties"])
@@ -210,7 +245,7 @@ def validate(root):
         raise ValueError("duplicate or out-of-cohort MSI manufacturer evidence")
     python_rows = cpython_releases(root)
     python_count = len({row["catalogue_id"] for row in python_rows})
-    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root), *python_rows, *visual_studio_dotnet_releases(root)]:
+    for row in [*vs_rows, *sdk_rows, *dotnet_releases(root), *python_rows, *visual_studio_dotnet_releases(root), *server_kit_releases(root)]:
         entry_id = row["catalogue_id"]
         digest = row["sha256"]
         if row["id"] != digest or digest in digests or entry_id in ledger:

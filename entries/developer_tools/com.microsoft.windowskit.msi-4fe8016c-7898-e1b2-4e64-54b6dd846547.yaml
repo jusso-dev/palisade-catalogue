@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-4fe8016c-7898-e1b2-4e64-54b6dd846547
+name: Windows SDK for Windows Store Apps Headers
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{4FE8016C-7898-E1B2-4E64-54B6DD846547}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Headers-x86_en-us.msi

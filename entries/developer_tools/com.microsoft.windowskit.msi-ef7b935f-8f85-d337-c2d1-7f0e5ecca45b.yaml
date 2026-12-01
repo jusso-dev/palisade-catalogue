@@ -1,0 +1,15 @@
+id: com.microsoft.windowskit.msi-ef7b935f-8f85-d337-c2d1-7f0e5ecca45b
+name: Windows Debugging WDK Integration
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{EF7B935F-8F85-D337-C2D1-7F0E5ECCA45B}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/e/2/1/e2100c80-3148-4cee-8d67-610792a9ca97/wdk/Installers/Windows%20Debugging%20WDK%20Integration-x86_en-us.msi
+- https://download.microsoft.com/download/1/4/0/140EBDB7-F631-4191-9DC0-31C8ECB8A11F/wdk/Installers/Windows%20Debugging%20WDK%20Integration-x86_en-us.msi

@@ -1,0 +1,14 @@
+id: com.microsoft.windowskit.msi-a94bbd45-6477-0c3b-3156-96d9db10d557
+name: Windows SDK for Windows Store Apps Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK or Driver Kit installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{A94BBD45-6477-0C3B-3156-96D9DB10D557}'
+unassessed: true
+references:
+- https://download.microsoft.com/download/9/7/9/97982c1d-d687-41be-9dd3-6d01e52ceb68/windowssdk/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Contracts-x86_en-us.msi
