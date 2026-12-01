@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-e7baa936-abca-aab6-ca70-d5f12c5a67eb
+name: Windows SDK for Windows Store Apps Legacy Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{E7BAA936-ABCA-AAB6-CA70-D5F12C5A67EB}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/64fbcd86883cf9971974d19135d35980/windows%20sdk%20for%20windows%20store%20apps%20legacy%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

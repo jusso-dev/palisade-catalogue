@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-620ac2fc-fc2b-3bfd-42a8-357bb901fee6
+name: Windows SDK DirectX x86 Remote
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{620AC2FC-FC2B-3BFD-42A8-357BB901FEE6}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/af6d076f3da759b456cd4c0d0d94f4dc/windows%20sdk%20directx%20x86%20remote-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

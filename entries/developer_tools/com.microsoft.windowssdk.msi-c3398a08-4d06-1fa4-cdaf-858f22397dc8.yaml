@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-c3398a08-4d06-1fa4-cdaf-858f22397dc8
+name: Windows SDK for Windows Store Apps
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{C3398A08-4D06-1FA4-CDAF-858F22397DC8}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/65b990ade227e9b1853269d1feaa9f93/windows%20sdk%20for%20windows%20store%20apps-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

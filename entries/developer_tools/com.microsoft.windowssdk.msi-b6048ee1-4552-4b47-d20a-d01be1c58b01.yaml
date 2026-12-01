@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-b6048ee1-4552-4b47-d20a-d01be1c58b01
+name: Windows SDK ARM Desktop Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{B6048EE1-4552-4B47-D20A-D01BE1C58B01}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/da70401844428b6df7f641b31161b11e/windows%20sdk%20arm%20desktop%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

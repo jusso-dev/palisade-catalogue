@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-47e92adf-85b4-fdf1-b4ab-d522528e4daa
+name: Universal General MIDI DLS Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{47E92ADF-85B4-FDF1-B4AB-D522528E4DAA}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/ba225fa5330b7fa9431dd551a2d2087d/universal%20general%20midi%20dls%20extension%20sdk-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

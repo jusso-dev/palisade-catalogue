@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-650b52e9-38bf-85e2-12a7-11a0fa26c5e0
+name: WinRT Intellisense Mobile - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{650B52E9-38BF-85E2-12A7-11A0FA26C5E0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/9a638195224e19eb1c7abb620acbd258/winrt%20intellisense%20mobile%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

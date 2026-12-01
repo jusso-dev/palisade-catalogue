@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-d9dacb15-4d98-fafe-b5ca-c565a8f96fe9
+name: Application Verifier arm64 External Package (DesktopEditions)
+vendor: Microsoft Windows Kits Publisher
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Windows Kits Publisher
+    upgrade_codes:
+    - '{D9DACB15-4D98-FAFE-B5CA-C565A8F96FE9}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Application%20Verifier%20arm64%20External%20Package%20%28DesktopEditions%29-arm64_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/winsdksetup.exe

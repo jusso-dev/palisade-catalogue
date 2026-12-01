@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-1b8587a2-c3a4-b500-ed2b-5b64f2a4cc7d
+name: Windows SDK Desktop Headers arm
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1B8587A2-C3A4-B500-ED2B-5B64F2A4CC7D}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/c208ad200d3eb877fa245b0e2dc58fe1/windows%20sdk%20desktop%20headers%20arm-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

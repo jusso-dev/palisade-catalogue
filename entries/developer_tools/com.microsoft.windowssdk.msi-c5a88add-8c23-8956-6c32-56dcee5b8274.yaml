@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-c5a88add-8c23-8956-6c32-56dcee5b8274
+name: WinRT Intellisense Desktop - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{C5A88ADD-8C23-8956-6C32-56DCEE5B8274}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/f5dad833576c3d32930f0428e6ec2725/winrt%20intellisense%20desktop%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

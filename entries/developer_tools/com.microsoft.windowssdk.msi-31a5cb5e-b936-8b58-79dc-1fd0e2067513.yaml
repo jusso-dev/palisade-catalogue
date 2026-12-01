@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-31a5cb5e-b936-8b58-79dc-1fd0e2067513
+name: Windows SDK Desktop Libs arm64
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{31A5CB5E-B936-8B58-79DC-1FD0E2067513}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/e4e6cb23c073f71350e7134f7429f7dc/windows%20sdk%20desktop%20libs%20arm64-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

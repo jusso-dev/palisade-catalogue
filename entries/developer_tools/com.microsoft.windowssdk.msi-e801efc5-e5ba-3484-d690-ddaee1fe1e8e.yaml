@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-e801efc5-e5ba-3484-d690-ddaee1fe1e8e
+name: Windows Team Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{E801EFC5-E5BA-3484-D690-DDAEE1FE1E8E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/929e9380400a51f07a43ff18abae4f20/windows%20team%20extension%20sdk-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

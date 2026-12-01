@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-3cbf99f1-f074-27ab-7e31-05a122fd7e17
+name: Windows Team Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{3CBF99F1-F074-27AB-7E31-05A122FD7E17}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/816362183fc474bdcb153e9df2713405/windows%20team%20extension%20sdk%20contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-3ebf4ce3-d1ae-6185-b109-e88fa2a7f3df
+name: Universal CRT Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{3EBF4CE3-D1AE-6185-B109-E88FA2A7F3DF}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/91c4a0a0342a56fa006eb76977d2f07e/universal%20crt%20extension%20sdk-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

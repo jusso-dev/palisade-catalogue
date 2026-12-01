@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-e1823be4-b702-b971-8690-2eb2c9fed42d
+name: WinAppDeploy
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{E1823BE4-B702-B971-8690-2EB2C9FED42D}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/1a234ea11e6140270c7f08c1c9e7a683/winappdeploy-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

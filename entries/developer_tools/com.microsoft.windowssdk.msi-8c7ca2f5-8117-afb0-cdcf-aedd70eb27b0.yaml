@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-8c7ca2f5-8117-afb0-cdcf-aedd70eb27b0
+name: Windows SDK for Windows Store Managed Apps Libs
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{8C7CA2F5-8117-AFB0-CDCF-AEDD70EB27B0}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/9d846ce9345682e05b4e0fa4920e7632/windows%20sdk%20for%20windows%20store%20managed%20apps%20libs-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

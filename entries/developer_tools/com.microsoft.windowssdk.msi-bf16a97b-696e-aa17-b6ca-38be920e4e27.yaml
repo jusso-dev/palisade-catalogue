@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-bf16a97b-696e-aa17-b6ca-38be920e4e27
+name: Windows IoT Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{BF16A97B-696E-AA17-B6CA-38BE920E4E27}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/8172fe375e50008bcbcefe4537d8c6f7/windows%20iot%20extension%20sdk%20contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

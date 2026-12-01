@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-ea32ae0e-9e67-474b-c288-353bf49a3110
+name: Application Verifier x86 External Package (OnecoreUAP)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{EA32AE0E-9E67-474B-C288-353BF49A3110}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/e62710a239156a63d513fcaf9e37a366/application%20verifier%20x86%20external%20package%20%28onecoreuap%29-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

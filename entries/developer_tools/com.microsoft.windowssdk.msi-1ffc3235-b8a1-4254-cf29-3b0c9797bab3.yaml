@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-1ffc3235-b8a1-4254-cf29-3b0c9797bab3
+name: Windows SDK for Windows Store Apps Metadata
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{1FFC3235-B8A1-4254-CF29-3B0C9797BAB3}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Metadata-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

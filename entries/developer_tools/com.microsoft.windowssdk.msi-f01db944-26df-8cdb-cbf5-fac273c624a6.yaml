@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-f01db944-26df-8cdb-cbf5-fac273c624a6
+name: Windows Desktop Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{F01DB944-26DF-8CDB-CBF5-FAC273C624A6}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/93b4f2a89588fb92fe10431fca6f85a2/windows%20desktop%20extension%20sdk%20contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/f73df163-e044-4f0e-a289-d5f96314c45d/41ce275f6573840c2d642ad6d37c0b80/winsdksetup.exe

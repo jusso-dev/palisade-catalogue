@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-0a352159-a079-76dc-e26c-be3343ed246b
+name: Windows SDK for Windows Store Apps Tools
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{0A352159-A079-76DC-E26C-BE3343ED246B}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/d76d738fd55a0c638966c074d8dd584c/windows%20sdk%20for%20windows%20store%20apps%20tools-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-c0cd175a-a0e6-1517-128b-168e6556a0e5
+name: Universal CRT Headers Libraries and Sources
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{C0CD175A-A0E6-1517-128B-168E6556A0E5}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/970d91d7632d4c16b0389112c524eb6d/universal%20crt%20headers%20libraries%20and%20sources-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

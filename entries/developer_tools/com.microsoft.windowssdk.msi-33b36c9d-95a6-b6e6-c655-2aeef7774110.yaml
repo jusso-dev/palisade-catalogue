@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-33b36c9d-95a6-b6e6-c655-2aeef7774110
+name: Windows App Certification Kit x86 (OnecoreUAP)
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{33B36C9D-95A6-B6E6-C655-2AEEF7774110}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/815bdc09296e8785fda012d9aff68d92/windows%20app%20certification%20kit%20x86%20%28onecoreuap%29-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

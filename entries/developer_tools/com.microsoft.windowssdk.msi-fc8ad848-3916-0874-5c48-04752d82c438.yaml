@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-fc8ad848-3916-0874-5c48-04752d82c438
+name: Windows SDK Facade Windows WinMD Versioned
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FC8AD848-3916-0874-5C48-04752D82C438}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/Installers/Windows%20SDK%20Facade%20Windows%20WinMD%20Versioned-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/8d9439fc-b60d-44e9-88b6-bae33b111f88/Win11Sdk/Sept2026Servicing26100/WindowsSDK261009457/winsdksetup.exe

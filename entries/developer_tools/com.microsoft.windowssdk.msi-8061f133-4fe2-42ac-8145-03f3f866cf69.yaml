@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-8061f133-4fe2-42ac-8145-03f3f866cf69
+name: Windows SDK AddOn
+vendor: Microsoft Windows Kits Publisher
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Windows Kits Publisher
+    upgrade_codes:
+    - '{8061F133-4FE2-42AC-8145-03F3F866CF69}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Redistributable/10.1.0.0/UAPSDKAddOn-x86.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

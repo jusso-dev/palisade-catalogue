@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-64732013-b501-ecb8-079f-c43344f634fe
+name: Windows Mobile Extension SDK Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{64732013-B501-ECB8-079F-C43344F634FE}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/9173e3877ce66e7283bf61359fb8749c/windows%20mobile%20extension%20sdk%20contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

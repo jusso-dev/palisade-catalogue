@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-42092235-105e-46c0-cf75-eb39955e095e
+name: WinRT Intellisense IoT - Other Languages
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{42092235-105E-46C0-CF75-EB39955E095E}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/0defc3b1c65e9a3b29a9651875716db8/winrt%20intellisense%20iot%20-%20other%20languages-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

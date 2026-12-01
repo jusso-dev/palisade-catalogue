@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-fcf6753f-5cab-1f56-62c3-2ae009b99dd3
+name: Windows SDK for Windows Store Apps Contracts
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FCF6753F-5CAB-1F56-62C3-2AE009B99DD3}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/Installers/Windows%20SDK%20for%20Windows%20Store%20Apps%20Contracts-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/a309c8f7-0d5b-4052-926c-45f600b71bca/Win11Sdk/Sept2026Servicing28000/WindowsSDK2957/winsdksetup.exe

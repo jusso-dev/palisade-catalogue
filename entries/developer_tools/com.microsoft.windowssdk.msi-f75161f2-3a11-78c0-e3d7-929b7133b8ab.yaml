@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-f75161f2-3a11-78c0-e3d7-929b7133b8ab
+name: WinRT Intellisense Desktop - en-us
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{F75161F2-3A11-78C0-E3D7-929B7133B8AB}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/5e31f1d88a4956b6678a6a7e16735bf5/winrt%20intellisense%20desktop%20-%20en-us-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe

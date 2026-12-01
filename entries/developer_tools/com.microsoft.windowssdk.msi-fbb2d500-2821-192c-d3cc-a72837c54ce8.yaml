@@ -1,0 +1,15 @@
+id: com.microsoft.windowssdk.msi-fbb2d500-2821-192c-d3cc-a72837c54ce8
+name: Windows Mobile Extension SDK
+vendor: Microsoft Corporation
+category: developer_tools
+subcategories:
+- Windows SDK installer component
+identification:
+  installers:
+  - publisher: Microsoft Corporation
+    upgrade_codes:
+    - '{FBB2D500-2821-192C-D3CC-A72837C54CE8}'
+unassessed: true
+references:
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/2a31111c9146c7612590eb2a557973c9/windows%20mobile%20extension%20sdk-x86_en-us.msi
+- https://download.visualstudio.microsoft.com/download/pr/10d3c2ab-450a-44f7-84b4-a11b2bade847/fcea0dcba14b52b6528830fec6eb356e/winsdksetup.exe
