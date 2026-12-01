@@ -17,3 +17,5 @@ jobs:
         run: '"$RUNNER_TEMP/catalogue-env/bin/python" validate.py'
       - name: Verify native pilot archives and evaluation references
         run: python3 pilot/native/verify.py
+      - name: Verify installation-validation receipts and evaluator references
+        run: python3 pilot/winget-installation-validation/verify-archive.py

@@ -187,7 +187,12 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("sha256")
     parser.add_argument(
-        "--receipts", type=Path, default=Path(__file__).with_name("receipts.jsonl.gz")
+        "--receipts",
+        type=Path,
+        default=Path(__file__).parent
+        / "initial"
+        / "two-checks-held-out"
+        / "receipts.jsonl.gz",
     )
     args = parser.parse_args()
     with gzip.open(args.receipts, "rt", encoding="utf-8") as stream:

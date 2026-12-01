@@ -1,6 +1,14 @@
 {
+  "diversity": {
+    "distinct_labelled_products": 11,
+    "distinct_validation_check_runs": 39,
+    "distinct_products_in_labelled_sample": 7,
+    "explicit_completed_install_hash_receipts": 87
+  },
   "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
   "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "evaluator_executable_sha256": "505ef8a7e69ab55c0434ec403dcc9e41f6e88793cec7e0dd5d2173c2621d40c6",
+  "inspector_executable_sha256": "43005fa25391bfdce3856838fc4018d2aa4b1864e7a333a05e5e4757ccd77a44",
   "counts": {
     "validations": 127,
     "replayed": 103,

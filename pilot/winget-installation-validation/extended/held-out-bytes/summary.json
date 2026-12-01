@@ -1,0 +1,50 @@
+{
+  "diversity": {
+    "distinct_labelled_products": 63,
+    "distinct_validation_check_runs": 212,
+    "distinct_products_in_labelled_sample": 36,
+    "explicit_completed_install_hash_receipts": 265
+  },
+  "catalogue_commit": "bd0dee7b664e6b52849c020b2141a4c97959ac96",
+  "evaluator_commit": "5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3",
+  "evaluator_executable_sha256": "505ef8a7e69ab55c0434ec403dcc9e41f6e88793cec7e0dd5d2173c2621d40c6",
+  "inspector_executable_sha256": "43005fa25391bfdce3856838fc4018d2aa4b1864e7a333a05e5e4757ccd77a44",
+  "counts": {
+    "validations": 483,
+    "replayed": 287,
+    "seed_bytes_excluded": 79,
+    "unavailable": 86,
+    "pending": 31
+  },
+  "report": {
+    "catalogue_version": "0.2.0",
+    "observations": 404,
+    "matched": 204,
+    "ambiguous": 0,
+    "unlabelled_in_sample": 0,
+    "false_in_sample": 0,
+    "passed": false
+  },
+  "artifacts": {
+    "inventory.json.gz": {
+      "uncompressed_sha256": "f7b6c26ac5652b524dae7afc88f33a6ef6157657acffd3c7cea6265d00a32fe2",
+      "compressed_sha256": "dd56053b46836e2ecc9cb88c5a81b51ef3f15c13326d1696509d6e8227f262a5"
+    },
+    "labels.json.gz": {
+      "uncompressed_sha256": "29006169d218b24f48b9a584a3f6137b8d4d79d496367695198e5d37fdb9d760",
+      "compressed_sha256": "8a97f688d276a247dc7a6a3a45841e8790bdf8ac1b1a2b3eb7e21ec734c2bc4d"
+    },
+    "report.json.gz": {
+      "uncompressed_sha256": "8fa979c6ab4f4955e44d063634c677bd7cf72aa1d32f86107fb40bddba21b561",
+      "compressed_sha256": "00ee3d7e0dd5b877d2c39139bb7004afe4ff734ac52d7f6aa4b2e2a19164a8d9"
+    },
+    "receipts.jsonl.gz": {
+      "uncompressed_sha256": "1270e5163dd764fb7fbaa9bdf04fae2f9ec09363bd39e6cb782371e9f6aa895e",
+      "compressed_sha256": "4c1eff41a74bfabb734627ecd9b3ee3147af85570b01d3056c70d55c1477a3e9"
+    },
+    "labelled-sample-200.jsonl.gz": {
+      "uncompressed_sha256": "69f963372e8ceac6b473b9f6946edea6448db687a4ea3a09a0fdcd4cd490cd59",
+      "compressed_sha256": "49b7eff4198a705aadbf819b29e13808b8e7bd1eed09dc365abf0717667a5454"
+    }
+  }
+}

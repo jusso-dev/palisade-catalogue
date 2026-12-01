@@ -14,6 +14,8 @@ Two disposable GitHub-hosted Windows jobs collected 1,135 distinct Windows softw
 | Independent labels for the 0.2.0 catalogue | 91 | 89 |
 | Confirmed matches using strict 0.2.0 evaluator | 1 | 1 |
 
+The [x64 registration groups](x64/strata.json) and [ARM64 registration groups](arm64/strata.json) break out named top-level uninstall registrations, components, unspecified names, AppX frameworks and other AppX packages. Each registration appears in exactly one group.
+
 These native reads cover machine-wide and current-user uninstall registrations across both registry views and installed AppX main and framework packages. One installation can register several shared components. Runner tools without a registration and other users’ private uninstall registrations fall outside this denominator. Matching allows only a registered cached MSI or a manifest-declared application executable. Uninstall commands and loose display-icon file associations do not establish application identity.
 
 The legacy collector recorded native Windows signature verdicts and Palisade trusted signing records, but omitted the MSI-specific signature-valid flag from its exported fileid records. The [strict evaluator](https://github.com/jusso-dev/palisade/commit/5b1e6f2a2644ffe4cfc9c49ca3c9379f00489aa3) consequently confirms one match per image. Both have independent labels. A preliminary 0.2.0 evaluation accepted 88 x64 and 77 ARM64 registrations. Of those 165 candidates, 157 have corroborating labels, eight are unresolved, and all 165 have a related native Windows valid signature and Palisade trusted signer. The preliminary scores are diagnostic only. The two reports for 0.1.0 record 11 and eight preliminary candidates, or one each with the strict evaluator.

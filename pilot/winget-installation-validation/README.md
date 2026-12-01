@@ -2,6 +2,10 @@
 
 Microsoft’s Windows Package Manager validation service tests submitted installers in temporary Windows environments. It publishes the installer architecture, scope and type plus the post-installation registration fields that matched the submitted package. The test reports identify each targeted setup. Software unrelated to that test is outside its published inventory. These cases measure classifier precision on real, independently identified installations. Whole-image coverage is measured by the [native Windows pilot](../native/development/README.md). [Microsoft validation procedure](https://github.com/microsoft/winget-pkgs/blob/master/doc/Validation.md)
 
+## Extended survey snapshot
+
+A broader survey registered all 191 original WinGet catalogue families and up to 15 merged submissions per family over one year. This intermediate snapshot contains **200 independently labelled matches** from release files excluded from the catalogue seed bytes. The strict evaluator reported zero false matches in its deterministic sample. The source survey and remaining file replays are in progress. The [downloadable 200-case sample](extended/held-out-bytes/labelled-sample-200.jsonl.gz) contains each predicted catalogue ID, independent reference label, installer SHA-256 and immutable source links. The [snapshot counts and integrity digests](extended/held-out-bytes/summary.json) retain all pending and unavailable observations. These are targeted validation cases. Independently collected complete Windows images have their own denominators.
+
 ## Initial survey
 
 The first [sampling protocol](initial/winget-validations-protocol.json) named 24 software families and a five-month interval before matching. It selected 115 merged submissions. Across these submissions, 143 positive per-setup receipts represented 127 distinct installer digests. Palisade inspected 118 original release files after their SHA-256 matched the immutable WinGet installer manifests. Nine files were unavailable or had different bytes. Those nine observations remain in the denominator.
@@ -12,7 +16,7 @@ The first [sampling protocol](initial/winget-validations-protocol.json) named 24
 | After excluding bytes used in the catalogue seeds | 112 | 69 | 69 | 0 |
 | New bytes with a second exact-hash, completed installation receipt | 87 | 47 | 47 | 0 |
 
-The three rows overlap. A digest enters once per cohort despite repeat submissions. The matched sample consists of all matches when fewer than 200 exist. Release-specific failures remain visible in the receipts.
+The 112 independent release cases cover 11 product families and 39 validation check runs. The 69 matches cover seven product families. A validation check can cover multiple installer configurations. The service does not publish a count of distinct physical devices. The three rows overlap. A digest enters once per cohort despite repeat submissions. The matched sample consists of all matches when fewer than 200 exist. Release-specific failures remain visible in the receipts.
 
 ## Evidence
 
