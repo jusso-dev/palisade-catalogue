@@ -1,0 +1,78 @@
+{
+  "development/arm64": {
+    "complete": {
+      "correct": 34
+    },
+    "corroborated_flags": 33,
+    "cpython_matches": 33,
+    "evaluator-inventory.json.gz_sha256": "18e5abc6b7bb50f219dfa62e953010b0a96ba2f9d143b8df0d25bdcdac8c25c8",
+    "inventory_sha256": "342d9d5867117178c2524b5a8163b1ac69723fae2303454b938eda50162c0e84",
+    "labels": 122,
+    "labels_sha256": "500be292bf8eaf723864bd405d13e9f6615469bcbaca682fd76619e1f2ef9273",
+    "observations.jsonl.gz_sha256": "dc0b0cf6dc0954cfdc33466d83a6734d5ac3f5a358083a3211dfa37be5d3e957",
+    "previous_matches_retained": 1,
+    "raw_matches": 1,
+    "report": {
+      "ambiguous": 0,
+      "catalogue_version": "0.4.0",
+      "false_in_sample": 0,
+      "matched": 34,
+      "observations": 630,
+      "passed": false,
+      "unlabelled_in_sample": 0
+    },
+    "report_sha256": "70a9c4e575971bc730c79c004a07d0e39b38610e01d8e650d347062d867d47ad",
+    "sample": 34
+  },
+  "development/x64": {
+    "complete": {
+      "correct": 43
+    },
+    "corroborated_flags": 42,
+    "cpython_matches": 42,
+    "evaluator-inventory.json.gz_sha256": "4f6a881a4a9062781a5d404b024dd3b20f7faf13b225e375d8fde68f5c0669de",
+    "inventory_sha256": "9b2debedd7aad9d80da2cf752c976df9553eb0747ef50e85a5d72605b57a3f48",
+    "labels": 133,
+    "labels_sha256": "f45e4696960876e30cd1eb11de4d89c37c04bdeda847735ae8702b7ddfd9cca2",
+    "observations.jsonl.gz_sha256": "395535af345be5a98ccd4fb7a570b937c25327139f47bca2d07a97e8f988b0df",
+    "previous_matches_retained": 1,
+    "raw_matches": 1,
+    "report": {
+      "ambiguous": 0,
+      "catalogue_version": "0.4.0",
+      "false_in_sample": 0,
+      "matched": 43,
+      "observations": 505,
+      "passed": false,
+      "unlabelled_in_sample": 0
+    },
+    "report_sha256": "c7ec504b41ce6894efd762e6a15bc9adc1a3ef3148511a80f73a72e31cda1e28",
+    "sample": 43
+  },
+  "held-out-windows-2022": {
+    "complete": {
+      "correct": 353,
+      "unresolved": 2
+    },
+    "corroborated_flags": 0,
+    "cpython_matches": 83,
+    "evaluator-inventory.json.gz_sha256": "d7e83e9aaeb82779cb27046f9f52cd1a9c9c9ffeb195120e19859fd55fedc905",
+    "inventory_sha256": "005492ecbb389f3532237f568496093d16824851d95c9878bb187c34736ea91d",
+    "labels": 362,
+    "labels_sha256": "9815bdc713cd5929b2cbbef4b4ef337975a174345036a0ef70d47532d1423ad4",
+    "observations.jsonl.gz_sha256": "3a19922da29b3c5c72262fb2ab001e581932a11a652a7a1febb1dae767743123",
+    "previous_matches_retained": 272,
+    "raw_matches": 355,
+    "report": {
+      "ambiguous": 0,
+      "catalogue_version": "0.4.0",
+      "false_in_sample": 0,
+      "matched": 355,
+      "observations": 707,
+      "passed": false,
+      "unlabelled_in_sample": 0
+    },
+    "report_sha256": "46e50c1dda7fb4c6012538f4eab5765e335b3f3ee4b73bc88933315aedc7c769",
+    "sample": 200
+  }
+}
