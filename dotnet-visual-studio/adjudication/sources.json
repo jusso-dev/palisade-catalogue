@@ -1,0 +1,116 @@
+[
+  {
+    "dotnet_metadata_sha256": "c7d10f76a744c265ac121f1cc4c3da2cef710c732e290f7ae180a2a53028e4d8",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/8.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.8",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x64)",
+      "DisplayVersion": "8.0.34.36622",
+      "ProductCode": "{ad51a5f8-4382-41e1-b4fe-642823c0e79c}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-x64",
+    "sha256": "cd57fd46bed9134f61b735ebc94592fa3872c6ba2c3562326a8eb47cf139ca75",
+    "sha512": "88b85dd84f4061d593177a1bad1cfda6d1b260fb950de5dd4d8457b17a89fbfc0fedfe8e90878915c2f3632e9385bf7bb51e5c4a6a2af2c9f45656ce22b0ff5a",
+    "size": 28451136,
+    "url": "https://download.microsoft.com/download/d8dc2fbb-a1c3-4e7b-9af8-ecc8c7c71e3d/9696d119-c8d0-49ae-a7a0-1b12c118cb5e/dotnet-runtime-8.0.34-win-x64.exe",
+    "version": "8.0.34",
+    "winget_manifest_sha256": "c83ed90ef2e381a9dd5e8327816d5c4a6bf8e5aff94a43c87dc71ec9d885d54b",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/8/8.0.34/Microsoft.DotNet.Runtime.8.installer.yaml"
+  },
+  {
+    "dotnet_metadata_sha256": "c7d10f76a744c265ac121f1cc4c3da2cef710c732e290f7ae180a2a53028e4d8",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/8.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.8",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 8.0.34 (x86)",
+      "DisplayVersion": "8.0.34.36622",
+      "ProductCode": "{a592aea8-949e-49d6-8336-3c21d1e0670e}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-x86",
+    "sha256": "7309f41a395eacced0520801fbf0ec832bee108bba334f5a019cb3fc0efc0e7c",
+    "sha512": "a9a7a7f169ea8a8570b11f0cd60ea3d7eed840b2bd75afeb67332b54b840a36e7e7ab0682b35994337a34da475dc6f9c271edb539215f86aa1c40ea1949ef4df",
+    "size": 26163552,
+    "url": "https://download.microsoft.com/download/d8dc2fbb-a1c3-4e7b-9af8-ecc8c7c71e3d/829e7071-044d-4e2e-8eed-d157b56643e7/dotnet-runtime-8.0.34-win-x86.exe",
+    "version": "8.0.34",
+    "winget_manifest_sha256": "c83ed90ef2e381a9dd5e8327816d5c4a6bf8e5aff94a43c87dc71ec9d885d54b",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/8/8.0.34/Microsoft.DotNet.Runtime.8.installer.yaml"
+  },
+  {
+    "dotnet_metadata_sha256": "c7d10f76a744c265ac121f1cc4c3da2cef710c732e290f7ae180a2a53028e4d8",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/8.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.8",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 8.0.34 (arm64)",
+      "DisplayVersion": "8.0.34.36622",
+      "ProductCode": "{ba9303e2-c580-4cd6-8697-653a5a8e58f8}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-arm64",
+    "sha256": "5569a82cba262fa2b51b300c6e512d73b03958e5711758d063ef96a743ee707b",
+    "sha512": "d50faa89f043df439e2a67b7c27860c7568a68df8b60a173901cd80046887adcab8a8c8186a7ab44c2a6ddbbdf1199d77fef2fa28831743e398966a1e05d8bc8",
+    "size": 27755776,
+    "url": "https://download.microsoft.com/download/d8dc2fbb-a1c3-4e7b-9af8-ecc8c7c71e3d/a6e1eb12-1b80-4a0b-a29f-6841d9a65089/dotnet-runtime-8.0.34-win-arm64.exe",
+    "version": "8.0.34",
+    "winget_manifest_sha256": "c83ed90ef2e381a9dd5e8327816d5c4a6bf8e5aff94a43c87dc71ec9d885d54b",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/8/8.0.34/Microsoft.DotNet.Runtime.8.installer.yaml"
+  },
+  {
+    "dotnet_metadata_sha256": "c95a05eaa56df6d139f140d0675087ad4eb8f7129966e09ff84662c883538f89",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/9.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.9",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x64)",
+      "DisplayVersion": "9.0.23.36622",
+      "ProductCode": "{e78317c7-7063-4845-9b5f-7220851b2610}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-x64",
+    "sha256": "4b808b4c5e35ad8d2d3f5462fb6015a865c8123a265c642c25be3500d8cc79d9",
+    "sha512": "55ad102673177f6cc562e23c2dbc08aec6c83168bd0cef2f153c0fa5854e91248609568e3a2cd45c00902e286503094004c59e25938c5d7276e162ab7233de38",
+    "size": 29813856,
+    "url": "https://download.microsoft.com/download/e724b818-d50e-43ba-ba6e-0219dac3b858/15b7263a-d531-404b-8361-f2ef02426f9f/dotnet-runtime-9.0.23-win-x64.exe",
+    "version": "9.0.23",
+    "winget_manifest_sha256": "cd175705a22bd228d090967b5569fdf9f6ae6489d74f6fb8bffdf980a3d22720",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/9/9.0.23/Microsoft.DotNet.Runtime.9.installer.yaml"
+  },
+  {
+    "dotnet_metadata_sha256": "c95a05eaa56df6d139f140d0675087ad4eb8f7129966e09ff84662c883538f89",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/9.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.9",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 9.0.23 (x86)",
+      "DisplayVersion": "9.0.23.36622",
+      "ProductCode": "{dab5afdd-f340-4e5f-b97a-d96e725bc480}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-x86",
+    "sha256": "5eddbb8ede5f3839048304d1c927ee9f5c89a92377ac236b7bf0ec28554ab2f4",
+    "sha512": "7fb0ba3da68e36aac3c2d9e6640cbb0b338fa03b28fad49ae2d29c50586ccda0752b42675ad605aa27ffa00b24b6b640c9699d54689d1505258885832894d6e3",
+    "size": 27228432,
+    "url": "https://download.microsoft.com/download/e724b818-d50e-43ba-ba6e-0219dac3b858/a31b93f2-897e-44ad-b4a4-bed64627c574/dotnet-runtime-9.0.23-win-x86.exe",
+    "version": "9.0.23",
+    "winget_manifest_sha256": "cd175705a22bd228d090967b5569fdf9f6ae6489d74f6fb8bffdf980a3d22720",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/9/9.0.23/Microsoft.DotNet.Runtime.9.installer.yaml"
+  },
+  {
+    "dotnet_metadata_sha256": "c95a05eaa56df6d139f140d0675087ad4eb8f7129966e09ff84662c883538f89",
+    "dotnet_metadata_url": "https://raw.githubusercontent.com/dotnet/core/ff6107d71eb826353b4e577cfd0c88fe703aa5b5/release-notes/9.0/releases.json",
+    "id": "Microsoft.DotNet.Runtime.9",
+    "registration": {
+      "DisplayName": "Microsoft .NET Runtime - 9.0.23 (arm64)",
+      "DisplayVersion": "9.0.23.36622",
+      "ProductCode": "{871860da-c775-454b-a489-9426a3e81f94}",
+      "Publisher": "Microsoft Corporation"
+    },
+    "rid": "win-arm64",
+    "sha256": "2086b4b3d655cf79c892bf0f781a336b45ca952bb4a578b07ab655998f64ef70",
+    "sha512": "f6cba576e9ba9e8623e7a4876dd7c3d0460f93bbb523f725293e526e0a9d46bd579d0654dd85393c99c9283c05c86bda423dd47f9963c53e698ebaf551885735",
+    "size": 28867312,
+    "url": "https://download.microsoft.com/download/e724b818-d50e-43ba-ba6e-0219dac3b858/855c79cc-6542-462c-90a1-f30d1405c21c/dotnet-runtime-9.0.23-win-arm64.exe",
+    "version": "9.0.23",
+    "winget_manifest_sha256": "cd175705a22bd228d090967b5569fdf9f6ae6489d74f6fb8bffdf980a3d22720",
+    "winget_manifest_url": "https://raw.githubusercontent.com/microsoft/winget-pkgs/e2c4ea0f830dac62d001a4872e7e011c2539967f/manifests/m/Microsoft/DotNet/Runtime/9/9.0.23/Microsoft.DotNet.Runtime.9.installer.yaml"
+  }
+]
